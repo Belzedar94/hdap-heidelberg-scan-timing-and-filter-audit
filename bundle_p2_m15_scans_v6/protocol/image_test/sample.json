@@ -1,0 +1,1272 @@
+[
+{
+"group": "N",
+"rank": 0,
+"wanted": 8,
+"plate": "G594",
+"file": "part2/Wolf/FITS/G594.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 12450.261806,
+"corrected_middle_mjd": 12450.761806
+},
+{
+"group": "N",
+"rank": 1,
+"wanted": 8,
+"plate": "G531",
+"file": "part2/Wolf/FITS/G531.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 12339.407639,
+"corrected_middle_mjd": 12339.907639
+},
+{
+"group": "N",
+"rank": 2,
+"wanted": 8,
+"plate": "G597",
+"file": "part2/Wolf/FITS/G597.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 12450.5,
+"corrected_middle_mjd": 12451.0
+},
+{
+"group": "N",
+"rank": 3,
+"wanted": 8,
+"plate": "G502",
+"file": "part2/Wolf/FITS/G502.fits",
+"exposure_s": 6000.0,
+"recorded_middle_mjd": 12280.486806,
+"corrected_middle_mjd": 12280.986806
+},
+{
+"group": "N",
+"rank": 4,
+"wanted": 8,
+"plate": "G645",
+"file": "part2/Wolf/FITS/G645.fits",
+"exposure_s": 7800.0,
+"recorded_middle_mjd": 12478.395833,
+"corrected_middle_mjd": 12478.895833
+},
+{
+"group": "N",
+"rank": 5,
+"wanted": 8,
+"plate": "G714",
+"file": "part2/Wolf/FITS/G714.fits",
+"exposure_s": 9000.0,
+"recorded_middle_mjd": 12567.427083,
+"corrected_middle_mjd": 12567.927083
+},
+{
+"group": "N",
+"rank": 6,
+"wanted": 8,
+"plate": "G529",
+"file": "part2/Wolf/FITS/G529.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 12333.503681,
+"corrected_middle_mjd": 12334.003681
+},
+{
+"group": "N",
+"rank": 7,
+"wanted": 8,
+"plate": "G654",
+"file": "part2/Wolf/FITS/G654.fits",
+"exposure_s": 6240.0,
+"recorded_middle_mjd": 12481.527778,
+"corrected_middle_mjd": 12482.027778
+},
+{
+"group": "N",
+"rank": 8,
+"wanted": 8,
+"plate": "G706",
+"file": "part2/Wolf/FITS/G706.fits",
+"exposure_s": 15300.0,
+"recorded_middle_mjd": 12564.515625,
+"corrected_middle_mjd": 12565.015625
+},
+{
+"group": "N",
+"rank": 9,
+"wanted": 8,
+"plate": "G726",
+"file": "part2/Wolf/FITS/G726.fits",
+"exposure_s": 1800.0,
+"recorded_middle_mjd": 12588.395139,
+"corrected_middle_mjd": 12588.895139
+},
+{
+"group": "N",
+"rank": 10,
+"wanted": 8,
+"plate": "G510",
+"file": "part2/Wolf/FITS/G510.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 12294.4375,
+"corrected_middle_mjd": 12294.9375
+},
+{
+"group": "N",
+"rank": 11,
+"wanted": 8,
+"plate": "G730",
+"file": "part2/Wolf/FITS/G730.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 12588.466667,
+"corrected_middle_mjd": 12588.966667
+},
+{
+"group": "N",
+"rank": 12,
+"wanted": 8,
+"plate": "G525",
+"file": "part2/Wolf/FITS/G525.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 12332.501389,
+"corrected_middle_mjd": 12333.001389
+},
+{
+"group": "N",
+"rank": 13,
+"wanted": 8,
+"plate": "G658",
+"file": "part2/Wolf/FITS/G658.fits",
+"exposure_s": 10080.0,
+"recorded_middle_mjd": 12486.495833,
+"corrected_middle_mjd": 12486.995833
+},
+{
+"group": "N",
+"rank": 14,
+"wanted": 8,
+"plate": "G667",
+"file": "part2/Wolf/FITS/G667.fits",
+"exposure_s": 8160.0,
+"recorded_middle_mjd": 12500.382639,
+"corrected_middle_mjd": 12500.882639
+},
+{
+"group": "N",
+"rank": 15,
+"wanted": 8,
+"plate": "G649",
+"file": "part2/Wolf/FITS/G649.fits",
+"exposure_s": 8400.0,
+"recorded_middle_mjd": 12479.4375,
+"corrected_middle_mjd": 12479.9375
+},
+{
+"group": "N",
+"rank": 16,
+"wanted": 8,
+"plate": "G665",
+"file": "part2/Wolf/FITS/G665.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 12499.428472,
+"corrected_middle_mjd": 12499.928472
+},
+{
+"group": "N",
+"rank": 17,
+"wanted": 8,
+"plate": "G683",
+"file": "part2/Wolf/FITS/G683.fits",
+"exposure_s": 9000.0,
+"recorded_middle_mjd": 12543.414583,
+"corrected_middle_mjd": 12543.914583
+},
+{
+"group": "E Walz",
+"rank": 0,
+"wanted": 8,
+"plate": "D4994",
+"file": "part2/Walz/FITS/D4994.fits",
+"exposure_s": 3300.0,
+"recorded_middle_mjd": 28978.495,
+"corrected_middle_mjd": 28978.995
+},
+{
+"group": "E Walz",
+"rank": 1,
+"wanted": 8,
+"plate": "D2942",
+"file": "part2/Walz/FITS/D2942.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 24375.47235,
+"corrected_middle_mjd": 24375.97235
+},
+{
+"group": "E Walz",
+"rank": 2,
+"wanted": 8,
+"plate": "D4704",
+"file": "part2/Walz/FITS/D4704.fits",
+"exposure_s": 3360.0,
+"recorded_middle_mjd": 28304.477662,
+"corrected_middle_mjd": 28304.977662
+},
+{
+"group": "E Walz",
+"rank": 3,
+"wanted": 8,
+"plate": "D4837",
+"file": "part2/Walz/FITS/D4837.fits",
+"exposure_s": 1909.0,
+"recorded_middle_mjd": 28691.467344,
+"corrected_middle_mjd": 28691.967344
+},
+{
+"group": "E Walz",
+"rank": 4,
+"wanted": 8,
+"plate": "D4706",
+"file": "part2/Walz/FITS/D4706.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 28305.485486,
+"corrected_middle_mjd": 28305.985486
+},
+{
+"group": "E Walz",
+"rank": 5,
+"wanted": 8,
+"plate": "D5022",
+"file": "part2/Walz/FITS/D5022.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 29113.468403,
+"corrected_middle_mjd": 29113.968403
+},
+{
+"group": "E Walz",
+"rank": 6,
+"wanted": 8,
+"plate": "D5082",
+"file": "part2/Walz/FITS/D5082.fits",
+"exposure_s": 2880.0,
+"recorded_middle_mjd": 29230.491065,
+"corrected_middle_mjd": 29230.991065
+},
+{
+"group": "E Walz",
+"rank": 7,
+"wanted": 8,
+"plate": "D5079",
+"file": "part2/Walz/FITS/D5079.fits",
+"exposure_s": 1800.0,
+"recorded_middle_mjd": 29219.480706,
+"corrected_middle_mjd": 29219.980706
+},
+{
+"group": "E Walz",
+"rank": 8,
+"wanted": 8,
+"plate": "D2897",
+"file": "part2/Walz/FITS/D2897.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 24287.463889,
+"corrected_middle_mjd": 24287.963889
+},
+{
+"group": "E Walz",
+"rank": 9,
+"wanted": 8,
+"plate": "D4712",
+"file": "part2/Walz/FITS/D4712.fits",
+"exposure_s": 3360.0,
+"recorded_middle_mjd": 28313.463808,
+"corrected_middle_mjd": 28313.963808
+},
+{
+"group": "E Walz",
+"rank": 10,
+"wanted": 8,
+"plate": "D5135",
+"file": "part2/Walz/FITS/D5135.fits",
+"exposure_s": 3121.0,
+"recorded_middle_mjd": 29423.485654,
+"corrected_middle_mjd": 29423.985654
+},
+{
+"group": "E Walz",
+"rank": 11,
+"wanted": 8,
+"plate": "D2929",
+"file": "part2/Walz/FITS/D2929.fits",
+"exposure_s": 2700.0,
+"recorded_middle_mjd": 24348.465729,
+"corrected_middle_mjd": 24348.965729
+},
+{
+"group": "E Walz",
+"rank": 12,
+"wanted": 8,
+"plate": "D2931",
+"file": "part2/Walz/FITS/D2931.fits",
+"exposure_s": 1560.0,
+"recorded_middle_mjd": 24349.479965,
+"corrected_middle_mjd": 24349.979965
+},
+{
+"group": "E Walz",
+"rank": 13,
+"wanted": 8,
+"plate": "D4982",
+"file": "part2/Walz/FITS/D4982.fits",
+"exposure_s": 2700.0,
+"recorded_middle_mjd": 28961.465926,
+"corrected_middle_mjd": 28961.965926
+},
+{
+"group": "E Walz",
+"rank": 14,
+"wanted": 8,
+"plate": "D4746",
+"file": "part2/Walz/FITS/D4746.fits",
+"exposure_s": 3630.0,
+"recorded_middle_mjd": 28404.485567,
+"corrected_middle_mjd": 28404.985567
+},
+{
+"group": "E Walz",
+"rank": 15,
+"wanted": 8,
+"plate": "D4666",
+"file": "part2/Walz/FITS/D4666.fits",
+"exposure_s": 3000.0,
+"recorded_middle_mjd": 28211.487778,
+"corrected_middle_mjd": 28211.987778
+},
+{
+"group": "E Walz",
+"rank": 16,
+"wanted": 8,
+"plate": "D2922",
+"file": "part2/Walz/FITS/D2922.fits",
+"exposure_s": 3360.0,
+"recorded_middle_mjd": 24319.475069,
+"corrected_middle_mjd": 24319.975069
+},
+{
+"group": "E Walz",
+"rank": 17,
+"wanted": 8,
+"plate": "D4640",
+"file": "part2/Walz/FITS/D4640.fits",
+"exposure_s": 2700.0,
+"recorded_middle_mjd": 28077.489711,
+"corrected_middle_mjd": 28077.989711
+},
+{
+"group": "M",
+"rank": 0,
+"wanted": 8,
+"plate": "D4800",
+"file": "part2/Walz/FITS/D4800.fits",
+"exposure_s": 2970.0,
+"recorded_middle_mjd": 28602.014676,
+"corrected_middle_mjd": 28603.014676
+},
+{
+"group": "M",
+"rank": 1,
+"wanted": 8,
+"plate": "D5035",
+"file": "part2/Walz/FITS/D5035.fits",
+"exposure_s": 3000.0,
+"recorded_middle_mjd": 29142.008044,
+"corrected_middle_mjd": 29143.008044
+},
+{
+"group": "M",
+"rank": 2,
+"wanted": 8,
+"plate": "D4835",
+"file": "part2/Walz/FITS/D4835.fits",
+"exposure_s": 2160.0,
+"recorded_middle_mjd": 28688.998056,
+"corrected_middle_mjd": 28689.998056
+},
+{
+"group": "M",
+"rank": 3,
+"wanted": 8,
+"plate": "D4713",
+"file": "part2/Walz/FITS/D4713.fits",
+"exposure_s": 3360.0,
+"recorded_middle_mjd": 28313.003391,
+"corrected_middle_mjd": 28314.003391
+},
+{
+"group": "M",
+"rank": 4,
+"wanted": 8,
+"plate": "D4956",
+"file": "part2/Walz/FITS/D4956.fits",
+"exposure_s": 2550.0,
+"recorded_middle_mjd": 28949.99375,
+"corrected_middle_mjd": 28950.99375
+},
+{
+"group": "M",
+"rank": 5,
+"wanted": 8,
+"plate": "D4700",
+"file": "part2/Walz/FITS/D4700.fits",
+"exposure_s": 3000.0,
+"recorded_middle_mjd": 28301.008426,
+"corrected_middle_mjd": 28302.008426
+},
+{
+"group": "M",
+"rank": 6,
+"wanted": 8,
+"plate": "D4821",
+"file": "part2/Walz/FITS/D4821.fits",
+"exposure_s": 2520.0,
+"recorded_middle_mjd": 28654.004954,
+"corrected_middle_mjd": 28655.004954
+},
+{
+"group": "M",
+"rank": 7,
+"wanted": 8,
+"plate": "D4969",
+"file": "part2/Walz/FITS/D4969.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 28953.008345,
+"corrected_middle_mjd": 28954.008345
+},
+{
+"group": "M",
+"rank": 8,
+"wanted": 8,
+"plate": "D4661",
+"file": "part2/Walz/FITS/D4661.fits",
+"exposure_s": 2880.0,
+"recorded_middle_mjd": 28195.99559,
+"corrected_middle_mjd": 28196.99559
+},
+{
+"group": "M",
+"rank": 9,
+"wanted": 8,
+"plate": "D4810",
+"file": "part2/Walz/FITS/D4810.fits",
+"exposure_s": 1800.0,
+"recorded_middle_mjd": 28623.987072,
+"corrected_middle_mjd": 28624.987072
+},
+{
+"group": "M",
+"rank": 10,
+"wanted": 8,
+"plate": "D5009",
+"file": "part2/Walz/FITS/D5009.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 29022.014294,
+"corrected_middle_mjd": 29023.014294
+},
+{
+"group": "M",
+"rank": 11,
+"wanted": 8,
+"plate": "D4762",
+"file": "part2/Walz/FITS/D4762.fits",
+"exposure_s": 3450.0,
+"recorded_middle_mjd": 28421.996505,
+"corrected_middle_mjd": 28422.996505
+},
+{
+"group": "M",
+"rank": 12,
+"wanted": 8,
+"plate": "D5019",
+"file": "part2/Walz/FITS/D5019.fits",
+"exposure_s": 3000.0,
+"recorded_middle_mjd": 29100.997338,
+"corrected_middle_mjd": 29101.997338
+},
+{
+"group": "M",
+"rank": 13,
+"wanted": 8,
+"plate": "D5023",
+"file": "part2/Walz/FITS/D5023.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 29112.996516,
+"corrected_middle_mjd": 29113.996516
+},
+{
+"group": "M",
+"rank": 14,
+"wanted": 8,
+"plate": "D4877",
+"file": "part2/Walz/FITS/D4877.fits",
+"exposure_s": 1800.0,
+"recorded_middle_mjd": 28779.990856,
+"corrected_middle_mjd": 28780.990856
+},
+{
+"group": "M",
+"rank": 15,
+"wanted": 8,
+"plate": "D4962",
+"file": "part2/Walz/FITS/D4962.fits",
+"exposure_s": 2880.0,
+"recorded_middle_mjd": 28952.005891,
+"corrected_middle_mjd": 28953.005891
+},
+{
+"group": "M",
+"rank": 16,
+"wanted": 8,
+"plate": "D4976",
+"file": "part2/Walz/FITS/D4976.fits",
+"exposure_s": 2640.0,
+"recorded_middle_mjd": 28960.003993,
+"corrected_middle_mjd": 28961.003993
+},
+{
+"group": "M",
+"rank": 17,
+"wanted": 8,
+"plate": "D5113",
+"file": "part2/Walz/FITS/D5113.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 29309.005521,
+"corrected_middle_mjd": 29310.005521
+},
+{
+"group": "E Bruce",
+"rank": 0,
+"wanted": 4,
+"plate": "B7573a",
+"file": "part1/Bruceplatten/FITS/B7573a.fits",
+"exposure_s": 8160.0,
+"recorded_middle_mjd": 35757.473611,
+"corrected_middle_mjd": 35757.973611
+},
+{
+"group": "E Bruce",
+"rank": 1,
+"wanted": 4,
+"plate": "B9048a",
+"file": "part1/Bruceplatten/FITS/B9048a.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 37373.485266,
+"corrected_middle_mjd": 37373.985266
+},
+{
+"group": "E Bruce",
+"rank": 2,
+"wanted": 4,
+"plate": "B8104a",
+"file": "part1/Bruceplatten/FITS/B8104a.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 36307.517118,
+"corrected_middle_mjd": 36308.017118
+},
+{
+"group": "E Bruce",
+"rank": 3,
+"wanted": 4,
+"plate": "B8037b",
+"file": "part2/Bruceplatten/B8037b.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 36280.516354,
+"corrected_middle_mjd": 36281.016354
+},
+{
+"group": "E Bruce",
+"rank": 4,
+"wanted": 4,
+"plate": "B7703a",
+"file": "part1/Bruceplatten/FITS/B7703a.fits",
+"exposure_s": 3612.0,
+"recorded_middle_mjd": 35986.49478,
+"corrected_middle_mjd": 35986.99478
+},
+{
+"group": "E Bruce",
+"rank": 5,
+"wanted": 4,
+"plate": "B7457a",
+"file": "part1/Bruceplatten/FITS/B7457a.fits",
+"exposure_s": 6000.0,
+"recorded_middle_mjd": 35136.486794,
+"corrected_middle_mjd": 35136.986794
+},
+{
+"group": "E Bruce",
+"rank": 6,
+"wanted": 4,
+"plate": "B7251a",
+"file": "part1/Bruceplatten/FITS/B7251a.fits",
+"exposure_s": 6001.0,
+"recorded_middle_mjd": 33568.502818,
+"corrected_middle_mjd": 33569.002818
+},
+{
+"group": "E Bruce",
+"rank": 7,
+"wanted": 4,
+"plate": "B9440b_2",
+"file": "part1/Bruceplatten/FITS/B9440b_2.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 38169.496528,
+"corrected_middle_mjd": 38169.996528
+},
+{
+"group": "E Bruce",
+"rank": 8,
+"wanted": 4,
+"plate": "B7396b",
+"file": "part1/Bruceplatten/FITS/B7396b.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 34690.474444,
+"corrected_middle_mjd": 34690.974444
+},
+{
+"group": "E Bruce",
+"rank": 9,
+"wanted": 4,
+"plate": "B7226b",
+"file": "part1/Bruceplatten/FITS/B7226b.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 33479.498634,
+"corrected_middle_mjd": 33479.998634
+},
+{
+"group": "E Bruce",
+"rank": 10,
+"wanted": 4,
+"plate": "B8092b",
+"file": "part1/Bruceplatten/FITS/B8092b.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 36305.510914,
+"corrected_middle_mjd": 36306.010914
+},
+{
+"group": "E Bruce",
+"rank": 11,
+"wanted": 4,
+"plate": "B7472b",
+"file": "part1/Bruceplatten/FITS/B7472b.fits",
+"exposure_s": 1803.0,
+"recorded_middle_mjd": 35303.496291,
+"corrected_middle_mjd": 35303.996291
+},
+{
+"group": "E Bruce",
+"rank": 12,
+"wanted": 4,
+"plate": "B8141a",
+"file": "part1/Bruceplatten/FITS/B8141a.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 36316.496852,
+"corrected_middle_mjd": 36316.996852
+},
+{
+"group": "E Bruce",
+"rank": 13,
+"wanted": 4,
+"plate": "B7687a",
+"file": "part1/Bruceplatten/FITS/B7687a.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 35984.489063,
+"corrected_middle_mjd": 35984.989062
+},
+{
+"group": "S",
+"rank": 0,
+"wanted": 8,
+"plate": "G6899",
+"file": "part2/Wolf/FITS/G6899.fits",
+"exposure_s": 4800.0,
+"recorded_middle_mjd": 19486.822882,
+"corrected_middle_mjd": 19851.822882
+},
+{
+"group": "S",
+"rank": 1,
+"wanted": 8,
+"plate": "B418a",
+"file": "part2/Bruceplatten/B418a.fits",
+"exposure_s": 7800.0,
+"recorded_middle_mjd": 15814.057616,
+"corrected_middle_mjd": 15815.057616
+},
+{
+"group": "S",
+"rank": 2,
+"wanted": 8,
+"plate": "B4967a",
+"file": "part1/Bruceplatten/FITS/B4967a.fits",
+"exposure_s": 7859.0,
+"recorded_middle_mjd": 24242.105758,
+"corrected_middle_mjd": 24241.105758
+},
+{
+"group": "S",
+"rank": 3,
+"wanted": 8,
+"plate": "D4193",
+"file": "part2/Walz/FITS/D4193.fits",
+"exposure_s": 2700.0,
+"recorded_middle_mjd": 26742.942025,
+"corrected_middle_mjd": 26771.942025
+},
+{
+"group": "S",
+"rank": 4,
+"wanted": 8,
+"plate": "B4190b",
+"file": "part1/Bruceplatten/FITS/B4190b.fits",
+"exposure_s": 9600.0,
+"recorded_middle_mjd": 21630.799688,
+"corrected_middle_mjd": 21933.799688
+},
+{
+"group": "S",
+"rank": 5,
+"wanted": 8,
+"plate": "B906b",
+"file": "part1/Bruceplatten/FITS/B906b.fits",
+"exposure_s": 7200.0,
+"recorded_middle_mjd": 16489.061516,
+"corrected_middle_mjd": 16490.061516
+},
+{
+"group": "S",
+"rank": 6,
+"wanted": 8,
+"plate": "B5937b",
+"file": "part1/Bruceplatten/FITS/B5937b.fits",
+"exposure_s": 5397.0,
+"recorded_middle_mjd": 26900.008281,
+"corrected_middle_mjd": 26534.008281
+},
+{
+"group": "S",
+"rank": 7,
+"wanted": 8,
+"plate": "B2623a",
+"file": "part1/Bruceplatten/FITS/B2623a.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 18839.030937,
+"corrected_middle_mjd": 18869.030937
+},
+{
+"group": "S",
+"rank": 8,
+"wanted": 8,
+"plate": "B3815a",
+"file": "part1/Bruceplatten/FITS/B3815a.fits",
+"exposure_s": 5580.0,
+"recorded_middle_mjd": 21142.059178,
+"corrected_middle_mjd": 21143.059178
+},
+{
+"group": "S",
+"rank": 9,
+"wanted": 8,
+"plate": "B2740b",
+"file": "part1/Bruceplatten/FITS/B2740b.fits",
+"exposure_s": 10802.0,
+"recorded_middle_mjd": 19098.997523,
+"corrected_middle_mjd": 19118.997523
+},
+{
+"group": "S",
+"rank": 10,
+"wanted": 8,
+"plate": "D5046",
+"file": "part2/Walz/FITS/D5046.fits",
+"exposure_s": 2730.0,
+"recorded_middle_mjd": 29132.871424,
+"corrected_middle_mjd": 29163.871424
+},
+{
+"group": "S",
+"rank": 11,
+"wanted": 8,
+"plate": "B48b",
+"file": "part1/Bruceplatten/FITS/B48b.fits",
+"exposure_s": 11150.0,
+"recorded_middle_mjd": 15282.878796,
+"corrected_middle_mjd": 15292.878796
+},
+{
+"group": "S",
+"rank": 12,
+"wanted": 8,
+"plate": "G5646",
+"file": "part2/Wolf/FITS/G5646.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 18530.031296,
+"corrected_middle_mjd": 18531.031296
+},
+{
+"group": "S",
+"rank": 13,
+"wanted": 8,
+"plate": "B4400b",
+"file": "part1/Bruceplatten/FITS/B4400b.fits",
+"exposure_s": 10800.0,
+"recorded_middle_mjd": 22553.999884,
+"corrected_middle_mjd": 22552.999884
+},
+{
+"group": "S",
+"rank": 14,
+"wanted": 8,
+"plate": "B2617a",
+"file": "part1/Bruceplatten/FITS/B2617a.fits",
+"exposure_s": 9000.0,
+"recorded_middle_mjd": 18834.986736,
+"corrected_middle_mjd": 18864.986736
+},
+{
+"group": "S",
+"rank": 15,
+"wanted": 8,
+"plate": "B9745b",
+"file": "part1/Bruceplatten/FITS/B9745b.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 46296.097384,
+"corrected_middle_mjd": 46327.097384
+},
+{
+"group": "S",
+"rank": 16,
+"wanted": 8,
+"plate": "G794",
+"file": "part2/Wolf/FITS/G794.fits",
+"exposure_s": 7200.0,
+"recorded_middle_mjd": 12919.878623,
+"corrected_middle_mjd": 12888.878623
+},
+{
+"group": "S",
+"rank": 17,
+"wanted": 8,
+"plate": "B875a",
+"file": "part1/Bruceplatten/FITS/B875a.fits",
+"exposure_s": 7200.0,
+"recorded_middle_mjd": 16414.074329,
+"corrected_middle_mjd": 16415.074329
+},
+{
+"group": "control Wolf",
+"rank": 0,
+"wanted": 4,
+"plate": "G374",
+"file": "part2/Wolf/FITS/G374.fits",
+"exposure_s": 4200.0,
+"recorded_middle_mjd": 12125.958484,
+"corrected_middle_mjd": 12125.958484
+},
+{
+"group": "control Wolf",
+"rank": 1,
+"wanted": 4,
+"plate": "G1126",
+"file": "part2/Wolf/FITS/G1126.fits",
+"exposure_s": 1800.0,
+"recorded_middle_mjd": 13630.854317,
+"corrected_middle_mjd": 13630.854317
+},
+{
+"group": "control Wolf",
+"rank": 2,
+"wanted": 4,
+"plate": "G448",
+"file": "part2/Wolf/FITS/G448.fits",
+"exposure_s": 4800.0,
+"recorded_middle_mjd": 12189.953472,
+"corrected_middle_mjd": 12189.953472
+},
+{
+"group": "control Wolf",
+"rank": 3,
+"wanted": 4,
+"plate": "G1026",
+"file": "part2/Wolf/FITS/G1026.fits",
+"exposure_s": 4800.0,
+"recorded_middle_mjd": 13340.951539,
+"corrected_middle_mjd": 13340.951539
+},
+{
+"group": "control Wolf",
+"rank": 4,
+"wanted": 4,
+"plate": "G410",
+"file": "part2/Wolf/FITS/G410.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 12174.834873,
+"corrected_middle_mjd": 12174.834873
+},
+{
+"group": "control Wolf",
+"rank": 5,
+"wanted": 4,
+"plate": "G853",
+"file": "part2/Wolf/FITS/G853.fits",
+"exposure_s": 1200.0,
+"recorded_middle_mjd": 12954.948067,
+"corrected_middle_mjd": 12954.948067
+},
+{
+"group": "control Wolf",
+"rank": 6,
+"wanted": 4,
+"plate": "G1044",
+"file": "part2/Wolf/FITS/G1044.fits",
+"exposure_s": 1800.0,
+"recorded_middle_mjd": 13382.923067,
+"corrected_middle_mjd": 13382.923067
+},
+{
+"group": "control Wolf",
+"rank": 7,
+"wanted": 4,
+"plate": "G422",
+"file": "part2/Wolf/FITS/G422.fits",
+"exposure_s": 7200.0,
+"recorded_middle_mjd": 12177.868206,
+"corrected_middle_mjd": 12177.868206
+},
+{
+"group": "control Wolf",
+"rank": 8,
+"wanted": 4,
+"plate": "G1141",
+"file": "part2/Wolf/FITS/G1141.fits",
+"exposure_s": 8400.0,
+"recorded_middle_mjd": 13651.935081,
+"corrected_middle_mjd": 13651.935081
+},
+{
+"group": "control Wolf",
+"rank": 9,
+"wanted": 4,
+"plate": "G421",
+"file": "part2/Wolf/FITS/G421.fits",
+"exposure_s": 7200.0,
+"recorded_middle_mjd": 12177.868206,
+"corrected_middle_mjd": 12177.868206
+},
+{
+"group": "control Wolf",
+"rank": 10,
+"wanted": 4,
+"plate": "G460",
+"file": "part2/Wolf/FITS/G460.fits",
+"exposure_s": 12000.0,
+"recorded_middle_mjd": 12211.938194,
+"corrected_middle_mjd": 12211.938194
+},
+{
+"group": "control Wolf",
+"rank": 11,
+"wanted": 4,
+"plate": "G941",
+"file": "part2/Wolf/FITS/G941.fits",
+"exposure_s": 7200.0,
+"recorded_middle_mjd": 13155.01647,
+"corrected_middle_mjd": 13155.01647
+},
+{
+"group": "control Wolf",
+"rank": 12,
+"wanted": 4,
+"plate": "G1034",
+"file": "part2/Wolf/FITS/G1034.fits",
+"exposure_s": 7200.0,
+"recorded_middle_mjd": 13357.958669,
+"corrected_middle_mjd": 13357.958669
+},
+{
+"group": "control Wolf",
+"rank": 13,
+"wanted": 4,
+"plate": "G416",
+"file": "part2/Wolf/FITS/G416.fits",
+"exposure_s": 6300.0,
+"recorded_middle_mjd": 12175.949803,
+"corrected_middle_mjd": 12175.949803
+},
+{
+"group": "control Walz",
+"rank": 0,
+"wanted": 4,
+"plate": "D3683",
+"file": "part2/Walz/FITS/D3683.fits",
+"exposure_s": 3360.0,
+"recorded_middle_mjd": 26000.823299,
+"corrected_middle_mjd": 26000.823299
+},
+{
+"group": "control Walz",
+"rank": 1,
+"wanted": 4,
+"plate": "D4272",
+"file": "part2/Walz/FITS/D4272.fits",
+"exposure_s": 2160.0,
+"recorded_middle_mjd": 26831.071667,
+"corrected_middle_mjd": 26831.071667
+},
+{
+"group": "control Walz",
+"rank": 2,
+"wanted": 4,
+"plate": "D3692",
+"file": "part2/Walz/FITS/D3692.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 26003.878843,
+"corrected_middle_mjd": 26003.878843
+},
+{
+"group": "control Walz",
+"rank": 3,
+"wanted": 4,
+"plate": "D5109",
+"file": "part2/Walz/FITS/D5109.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 29308.793275,
+"corrected_middle_mjd": 29308.793275
+},
+{
+"group": "control Walz",
+"rank": 4,
+"wanted": 4,
+"plate": "D3475",
+"file": "part2/Walz/FITS/D3475.fits",
+"exposure_s": 1800.0,
+"recorded_middle_mjd": 25494.879062,
+"corrected_middle_mjd": 25494.879062
+},
+{
+"group": "control Walz",
+"rank": 5,
+"wanted": 4,
+"plate": "D5108",
+"file": "part2/Walz/FITS/D5108.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 29308.76478,
+"corrected_middle_mjd": 29308.76478
+},
+{
+"group": "control Walz",
+"rank": 6,
+"wanted": 4,
+"plate": "D4138",
+"file": "part2/Walz/FITS/D4138.fits",
+"exposure_s": 3180.0,
+"recorded_middle_mjd": 26718.913414,
+"corrected_middle_mjd": 26718.913414
+},
+{
+"group": "control Walz",
+"rank": 7,
+"wanted": 4,
+"plate": "D3820",
+"file": "part2/Walz/FITS/D3820.fits",
+"exposure_s": 1800.0,
+"recorded_middle_mjd": 26213.870544,
+"corrected_middle_mjd": 26213.870544
+},
+{
+"group": "control Walz",
+"rank": 8,
+"wanted": 4,
+"plate": "D5172",
+"file": "part2/Walz/FITS/D5172.fits",
+"exposure_s": 3779.0,
+"recorded_middle_mjd": 30462.883571,
+"corrected_middle_mjd": 30462.883571
+},
+{
+"group": "control Walz",
+"rank": 9,
+"wanted": 4,
+"plate": "D4747",
+"file": "part2/Walz/FITS/D4747.fits",
+"exposure_s": 2640.0,
+"recorded_middle_mjd": 28405.901609,
+"corrected_middle_mjd": 28405.901609
+},
+{
+"group": "control Walz",
+"rank": 10,
+"wanted": 4,
+"plate": "D4255",
+"file": "part2/Walz/FITS/D4255.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 26821.856366,
+"corrected_middle_mjd": 26821.856366
+},
+{
+"group": "control Walz",
+"rank": 11,
+"wanted": 4,
+"plate": "D5071",
+"file": "part2/Walz/FITS/D5071.fits",
+"exposure_s": 1440.0,
+"recorded_middle_mjd": 29213.795428,
+"corrected_middle_mjd": 29213.795428
+},
+{
+"group": "control Walz",
+"rank": 12,
+"wanted": 4,
+"plate": "D4297",
+"file": "part2/Walz/FITS/D4297.fits",
+"exposure_s": 1800.0,
+"recorded_middle_mjd": 26929.947014,
+"corrected_middle_mjd": 26929.947014
+},
+{
+"group": "control Walz",
+"rank": 13,
+"wanted": 4,
+"plate": "D4771",
+"file": "part2/Walz/FITS/D4771.fits",
+"exposure_s": 3900.0,
+"recorded_middle_mjd": 28459.828183,
+"corrected_middle_mjd": 28459.828183
+},
+{
+"group": "control Bruce",
+"rank": 0,
+"wanted": 3,
+"plate": "B7462b",
+"file": "part1/Bruceplatten/FITS/B7462b.fits",
+"exposure_s": 7200.0,
+"recorded_middle_mjd": 35216.949444,
+"corrected_middle_mjd": 35216.949444
+},
+{
+"group": "control Bruce",
+"rank": 1,
+"wanted": 3,
+"plate": "B8124a",
+"file": "part1/Bruceplatten/FITS/B8124a.fits",
+"exposure_s": 1200.0,
+"recorded_middle_mjd": 36314.861817,
+"corrected_middle_mjd": 36314.861817
+},
+{
+"group": "control Bruce",
+"rank": 2,
+"wanted": 3,
+"plate": "B9080b",
+"file": "part1/Bruceplatten/FITS/B9080b.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 37402.85,
+"corrected_middle_mjd": 37402.85
+},
+{
+"group": "control Bruce",
+"rank": 3,
+"wanted": 3,
+"plate": "B8025a",
+"file": "part1/Bruceplatten/FITS/B8025a.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 36279.944873,
+"corrected_middle_mjd": 36279.944873
+},
+{
+"group": "control Bruce",
+"rank": 4,
+"wanted": 3,
+"plate": "B8946b",
+"file": "part1/Bruceplatten/FITS/B8946b.fits",
+"exposure_s": 2340.0,
+"recorded_middle_mjd": 37202.93081,
+"corrected_middle_mjd": 37202.93081
+},
+{
+"group": "control Bruce",
+"rank": 5,
+"wanted": 3,
+"plate": "B7868b",
+"file": "part1/Bruceplatten/FITS/B7868b.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 36158.791366,
+"corrected_middle_mjd": 36158.791366
+},
+{
+"group": "control Bruce",
+"rank": 6,
+"wanted": 3,
+"plate": "B9328b",
+"file": "part1/Bruceplatten/FITS/B9328b.fits",
+"exposure_s": 1800.0,
+"recorded_middle_mjd": 37704.941667,
+"corrected_middle_mjd": 37704.941667
+},
+{
+"group": "control Bruce",
+"rank": 7,
+"wanted": 3,
+"plate": "B7412b",
+"file": "part1/Bruceplatten/FITS/B7412b.fits",
+"exposure_s": 5520.0,
+"recorded_middle_mjd": 34765.810816,
+"corrected_middle_mjd": 34765.810816
+},
+{
+"group": "control Bruce",
+"rank": 8,
+"wanted": 3,
+"plate": "B8158b",
+"file": "part1/Bruceplatten/FITS/B8158b.fits",
+"exposure_s": 4440.0,
+"recorded_middle_mjd": 36319.087465,
+"corrected_middle_mjd": 36319.087465
+},
+{
+"group": "control Bruce",
+"rank": 9,
+"wanted": 3,
+"plate": "B7662a",
+"file": "part2/Bruceplatten/B7662a.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 35962.057616,
+"corrected_middle_mjd": 35962.057616
+},
+{
+"group": "control Bruce",
+"rank": 10,
+"wanted": 3,
+"plate": "B8215b",
+"file": "part2/Bruceplatten/B8215b.fits",
+"exposure_s": 1500.0,
+"recorded_middle_mjd": 36377.95849,
+"corrected_middle_mjd": 36377.95849
+},
+{
+"group": "control Bruce",
+"rank": 11,
+"wanted": 3,
+"plate": "B9141b",
+"file": "part1/Bruceplatten/FITS/B9141b.fits",
+"exposure_s": 1800.0,
+"recorded_middle_mjd": 37523.023056,
+"corrected_middle_mjd": 37523.023056
+},
+{
+"group": "control Bruce",
+"rank": 12,
+"wanted": 3,
+"plate": "B9161b",
+"file": "part1/Bruceplatten/FITS/B9161b.fits",
+"exposure_s": 1800.0,
+"recorded_middle_mjd": 37550.108681,
+"corrected_middle_mjd": 37550.108681
+}
+]

@@ -1,0 +1,133 @@
+plate,file,date,archive_filter,archive_filter_is,corrected_filter,corrected_band,corrected_emulsion,archive_emulsion,observers,extra_names,filter_name_in_the_header_field_COLOR,wavelength_from_the_stars_um,error_um,verdict_of_the_stars
+A19,part2/Schmidtplatten/FITS/A19.fits,1983-02-04,IIIaF,emulsion,RG610,R,IIIaF, K.Birkle,"T.Vives, K.Birkle",1,yes,0.7238,0.0320,answer
+A34,part2/Schmidtplatten/FITS/A34.fits,1983-05-09,IIaO,emulsion,no,B,IIaO, U.Haug,"K.Birkle, U.Haug",1,yes,,,
+A54,part2/Schmidtplatten/FITS/A54.fits,1983-12-23,IIIaF,emulsion,RG610,R,IIIaF, K.Birkle,"U.Thiele, K.Birkle",1,yes,,,
+A165,part2/Schmidtplatten/FITS/A165.fits,1986-01-13,IIIaJ,emulsion,GG385,B,IIIaJ, G.Lingenfelder,"K.Birkle, G.Lingenfelder",1,yes,,,
+A173,part2/Schmidtplatten/FITS/A173.fits,1986-05-09,IIIaJ,emulsion,no,B,IIIaJ, K.Birkle,"G.Lingenfelder, K.Birkle",1,yes,,,
+A175,part2/Schmidtplatten/FITS/A175.fits,1986-05-12,IIIaJ,emulsion,no,B,IIIaJ, G.Lingenfelder,"K.Birkle, G.Lingenfelder",1,yes,,,
+A177,part2/Schmidtplatten/FITS/A177.fits,1986-05-14,IIIaJ,emulsion,no,B,IIIaJ, G.Lingenfelder,"K.Birkle, G.Lingenfelder",1,yes,,,
+A178,part2/Schmidtplatten/FITS/A178.fits,1986-05-26,IIIaJ,emulsion,no,B,IIIaJ, G.Lingenfelder,"K.Birkle, G.Lingenfelder",1,yes,,,
+A182,part2/Schmidtplatten/FITS/A182.fits,1986-05-27,IIIaJ,emulsion,no,B,IIIaJ, G.Lingenfelder,"K.Birkle, G.Lingenfelder",1,yes,,,
+A188,part2/Schmidtplatten/FITS/A188.fits,1986-06-24,IIIaF,emulsion,no,,IIIaF, G.Lingenfelder,"K.Birkle, G.Lingenfelder",1,yes,,,
+A191,part2/Schmidtplatten/FITS/A191.fits,1986-07-15,IIaO,emulsion,UG1,U,IIaO, J.Becker,"K.Birkle, J.Becker",1,yes,0.3722,0.0049,answer
+A192,part2/Schmidtplatten/FITS/A192.fits,1986-07-16,098-04,emulsion,GG475+BG18,V,098-04, J.Becker,"K.Birkle, J.Becker",1,yes,,,
+A192a,part2/Schmidtplatten/FITS/A192a.fits,1986-07-17,098-04,emulsion,GG475+BG18,V,098-04, J.Becker,"K.Birkle, J.Becker",1,yes,,,
+A264,part2/Schmidtplatten/FITS/A264.fits,1987-11-15,IIaO,emulsion,no,B,IIaO, Th.Neckel,"K.Birkle, Th.Neckel",1,yes,,,
+A265,part2/Schmidtplatten/FITS/A265.fits,1987-11-16,IIIaF,emulsion,no,,IIIaF, K.Birkle,"Th.Neckel, K.Birkle",1,yes,,,
+A268,part2/Schmidtplatten/FITS/A268.fits,1987-11-18,IIIaF,emulsion,RG610,R,IIIaF, Th.Neckel,"K.Birkle, Th.Neckel",1,yes,0.6837,0.0128,answer
+A269,part2/Schmidtplatten/FITS/A269.fits,1987-11-19,IIIaF,emulsion,RG610,R,IIIaF, Th.Neckel,"K.Birkle, Th.Neckel",1,yes,,,
+A272,part2/Schmidtplatten/FITS/A272.fits,1987-11-19,IIIaJ,emulsion,no,B,IIIaJ, K.Birkle,"Th.Neckel, K.Birkle",1,yes,,,
+A273,part2/Schmidtplatten/FITS/A273.fits,1987-11-19,IIIaF,emulsion,RG610,R,IIIaF, Th.Neckel,"K.Birkle, Th.Neckel",1,yes,0.6744,0.0185,answer
+A274,part2/Schmidtplatten/FITS/A274.fits,1987-11-20,IIIaJ,emulsion,no,B,IIIaJ, Th.Neckel,"K.Birkle, Th.Neckel",1,yes,,,
+A277,part2/Schmidtplatten/FITS/A277.fits,1987-11-21,IIIaF,emulsion,no,,IIIaF, G.Lingenfelder,"Th.Neckel, G.Lingenfelder",1,yes,,,
+A286,part2/Schmidtplatten/FITS/A286.fits,1989-06-21,IIIaJ,emulsion,no,B,IIIaJ, U.Thiele,"U.Hopp, U.Thiele",1,yes,,,
+A340,part2/Schmidtplatten/FITS/A340.fits,1990-07-03,IIIaF,emulsion,RG630,R,IIIaF, K.Birkle,"A.Quesada, K.Birkle",1,yes,,,
+A341,part2/Schmidtplatten/FITS/A341.fits,1990-07-04,IIIaF,emulsion,RG630,R,IIIaF, K.Birkle,"A.Quesada, K.Birkle",1,yes,,,
+A351,part2/Schmidtplatten/FITS/A351.fits,1990-08-17,IIIaF,emulsion,RG630,R,IIIaF, K.Birkle,"A.Quesada, K.Birkle",1,yes,0.6939,0.0278,answer
+A354,part2/Schmidtplatten/FITS/A354.fits,1990-08-27,IIIaF,emulsion,RG630,R,IIIaF, K.Birkle,"A.Aguirre, K.Birkle",1,yes,0.6605,0.0123,answer
+A358,part2/Schmidtplatten/FITS/A358.fits,1990-09-20,IIIaF,emulsion,RG630,R,IIIaF, K.Birkle,"A.Quesada, K.Birkle",1,yes,0.6611,0.0150,answer
+A361,part2/Schmidtplatten/FITS/A361.fits,1990-12-12,IIIaF,emulsion,RG630,R,IIIaF, K.Birkle,"J.A.Quesada, K.Birkle",1,yes,0.6638,0.0142,answer
+A362,part2/Schmidtplatten/FITS/A362.fits,1990-12-12,IIIaJ,emulsion,UG1,U,IIIaJ, J.A.Quesada,"K.Birkle, J.A.Quesada",1,yes,0.3658,0.0012,answer
+A367,part2/Schmidtplatten/FITS/A367.fits,1991-01-18,IIIaF,emulsion,RG610,R,IIIaF, K.Birkle,"U.Thiele, K.Birkle",1,yes,,,
+A370,part2/Schmidtplatten/FITS/A370.fits,1991-02-07, U.Thiele,name of an observer,GG385,,IIIaF, U.Hopp,"K.Birkle, U.Hopp, U.Thiele",2,no,,,
+A375,part2/Schmidtplatten/FITS/A375.fits,1991-02-15, U.Thiele,name of an observer,GG385,B,IIIaJ, U.Hopp,"K.Birkle, U.Hopp, U.Thiele",2,no,,,
+A420,part2/Schmidtplatten/FITS/A420.fits,1992-02-07,IIIaF,emulsion,RG630,R,IIIaF, U.Hopp,"K.Birkle, U.Hopp",1,yes,,,
+A421,part2/Schmidtplatten/FITS/A421.fits,1992-02-08,IIIaF,emulsion,RG610,R,IIIaF, U.Hopp,"K.Birkle, U.Hopp",1,yes,0.6738,0.0551,no answer
+A426,part2/Schmidtplatten/FITS/A426.fits,1992-02-09,IIIaF,emulsion,RG610,R,IIIaF, U.Hopp,"K.Birkle, U.Hopp",1,yes,,,
+A427,part2/Schmidtplatten/FITS/A427.fits,1992-02-11,IIIaF,emulsion,no,,IIIaF, U.Hopp,"K.Birkle, U.Hopp",1,yes,,,
+A430,part2/Schmidtplatten/FITS/A430.fits,1992-02-12,IIIaF,emulsion,no,,IIIaF, U.Hopp,"K.Birkle, U.Hopp",1,yes,,,
+A432,part2/Schmidtplatten/FITS/A432.fits,1992-02-15,IIIaF,emulsion,GG385,,IIIaF, U.Hopp,"K.Birkle, U.Hopp",1,yes,,,
+A463,part2/Schmidtplatten/FITS/A463.fits,1992-11-23,IIIaF,emulsion,RG630,R,IIIaF, K.Birkle,"L.Cordis, K.Birkle",1,yes,,,
+A469,part2/Schmidtplatten/FITS/A469.fits,1992-11-26,IIIaJ,emulsion,no,UB,IIIaJ, L.Cordis,"K.Birkle, L.Cordis",1,yes,,,
+A470,part2/Schmidtplatten/FITS/A470.fits,1992-11-26,IIIaJ,emulsion,GG385,B,IIIaJ, L.Cordis,"K.Birkle, L.Cordis",1,yes,,,
+A478,part2/Schmidtplatten/FITS/A478.fits,1993-02-19, K.Birkle,name of an observer,RG630,R,IIIaF, B.Dauphole,"C.Ducourant, B.Dauphole, K.Birkle",2,no,0.6622,0.0271,answer
+A480,part2/Schmidtplatten/FITS/A480.fits,1993-02-20, K.Birkle,name of an observer,RG630,R,IIIaF, B.Dauphole,"C.Ducourant, B.Dauphole, K.Birkle",2,no,,,
+A481,part2/Schmidtplatten/FITS/A481.fits,1993-02-21, K.Birkle,name of an observer,GG475+BG18,V,IIIaF, B.Dauphole,"C.Ducourant, B.Dauphole, K.Birkle",2,no,,,
+A482,part2/Schmidtplatten/FITS/A482.fits,1993-02-21, K.Birkle,name of an observer,RG630,R,IIIaF, B.Dauphole,"C.Ducourant, B.Dauphole, K.Birkle",2,no,,,
+A583,part2/Schmidtplatten/FITS/A583.fits,1995-02-21,IIIaJ,emulsion,UG1,U,IIIaJ, K.Birkle,"H.-J.Tucholke, K.Birkle",1,yes,0.3618,0.0045,answer
+B9527b,part1/Bruceplatten/FITS/B9527b.fits,1963-10-15,103aE,emulsion,red,,103aE,blue sensitive,"Kleinknecht, Schmolz",1,yes,0.6358,0.0077,answer
+B9528a,part1/Bruceplatten/FITS/B9528a.fits,1963-10-15,103aO,emulsion,,,103aO,blue sensitive,"Kleinknecht, Schmolz",1,no,0.4607,0.0077,answer
+B9529a,part1/Bruceplatten/FITS/B9529a.fits,1963-10-15,103aO,emulsion,,,103aO,blue sensitive,"Kleinknecht, Schmolz",1,no,,,
+B9530a,part1/Bruceplatten/FITS/B9530a.fits,1963-10-15,Agfa Astro,emulsion,,,Agfa Astro,blue sensitive,"Kleinknecht, Schmolz",1,no,0.4530,0.0039,answer
+B9531a,part1/Bruceplatten/FITS/B9531a.fits,1963-10-15,Agfa Astro,emulsion,,,Agfa Astro,blue sensitive,"Kleinknecht, Schmolz",1,no,,,
+B9651b,part1/Bruceplatten/FITS/B9651b.fits,1977-03-09, L.Schmadel,name of an observer,,,,blue sensitive,"G.Klare, G.Lingenfelder, L.Schmadel",2,no,,,
+B9652b,part1/Bruceplatten/FITS/B9652b.fits,1977-03-09, L.Schmadel,name of an observer,,,,blue sensitive,"G.Klare, G.Lingenfelder, L.Schmadel",2,no,,,
+B9745b,part1/Bruceplatten/FITS/B9745b.fits,1985-08-19, H.J.Schiffer,name of an observer,,,,blue sensitive,"U.Goerze, H.Mandel, H.J.Schiffer",2,no,,,
+B9746b,part1/Bruceplatten/FITS/B9746b.fits,1985-09-19, U.Goerze,name of an observer,,,,blue sensitive,"H.Mandel, H.J.Schiffer, U.Goerze",2,no,,,
+B9751b,part1/Bruceplatten/FITS/B9751b.fits,1985-11-06, P.Kiefer,name of an observer,,,,blue sensitive,"H.Mandel, H.J.Schiffer, P.Kiefer",2,no,,,
+B9752b,part1/Bruceplatten/FITS/B9752b.fits,1985-11-06, P.Kiefer,name of an observer,,,,blue sensitive,"H.Mandel, H.J.Schiffer, P.Kiefer",2,no,,,
+B9755b,part1/Bruceplatten/FITS/B9755b.fits,1985-12-12, U.Mandel,name of an observer,,,,blue sensitive,"H.Mandel, H.J.Schiffer, U.Mandel, P.Kiefer",3,no,,,
+B9757b,part1/Bruceplatten/FITS/B9757b.fits,1987-11-04, H.Mandel,name of an observer,,,,blue sensitive,"S.Doebereiner, J.Heidt, H.Mandel",2,no,,,
+B9762b,part1/Bruceplatten/FITS/B9762b.fits,1988-01-13, H.Mandel,name of an observer,,,,blue sensitive,"S.Doebereiner, J.Heidt, H.Mandel",2,no,,,
+B9763b,part1/Bruceplatten/FITS/B9763b.fits,1988-01-13, H.Mandel,name of an observer,,,,blue sensitive,"S.Doebereiner, J.Heidt, H.Mandel",2,no,,,
+C368,part2/MPIA/FITS/C368.fits,1976-11-21,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, B.Wolf,"J.Krautter, B.Wolf",1,yes,,,
+C369,part2/MPIA/FITS/C369.fits,1976-11-22,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, B.Wolf,"J.Krautter, B.Wolf",1,yes,,,
+C370,part2/MPIA/FITS/C370.fits,1976-11-22,Kodak IIaO,emulsion,,,Kodak IIaO, B.Wolf,"J.Krautter, B.Wolf",1,no,,,
+C371,part2/MPIA/FITS/C371.fits,1976-11-22,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, J.Krautter,"B.Wolf, J.Krautter",1,yes,,,
+C375,part2/MPIA/FITS/C375.fits,1976-11-24,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, J.Krautter,"B.Wolf, J.Krautter",1,yes,,,
+C376,part2/MPIA/FITS/C376.fits,1976-11-26,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, J.Krautter,"B.Wolf, J.Krautter",1,yes,,,
+C377,part2/MPIA/FITS/C377.fits,1976-11-26,Kodak IIaD,emulsion,GG 495,V,Kodak IIaD, J.Krautter,"B.Wolf, J.Krautter",1,yes,,,
+C378,part2/MPIA/FITS/C378.fits,1976-11-27,Kodak IIaD,emulsion,GG 495,V,Kodak IIaD, J.Krautter,"B.Wolf, J.Krautter",1,yes,0.5363,0.0515,no answer
+C379,part2/MPIA/FITS/C379.fits,1976-11-27,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, J.Krautter,"B.Wolf, J.Krautter",1,yes,,,
+C380,part2/MPIA/FITS/C380.fits,1976-11-27,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, J.Krautter,"B.Wolf, J.Krautter",1,yes,,,
+C381a,part2/MPIA/FITS/C381a.fits,1976-11-27,Kodak IIaD,emulsion,GG 495,V,Kodak IIaD, J.Krautter,"B.Wolf, J.Krautter",1,yes,,,
+C381b,part2/MPIA/FITS/C381b.fits,1976-11-28,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, J.Krautter,"B.Wolf, J.Krautter",1,yes,,,
+C382,part2/MPIA/FITS/C382.fits,1976-11-29,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, J.Krautter,"B.Wolf, J.Krautter",1,yes,,,
+C383,part2/MPIA/FITS/C383.fits,1976-11-29,Kodak IIaD,emulsion,GG 495,V,Kodak IIaD, J.Krautter,"B.Wolf, J.Krautter",1,yes,0.5648,0.0453,no answer
+C384,part2/MPIA/FITS/C384.fits,1976-12-11,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, C.Moellenhoff,"C.Bertout, C.Moellenhoff",1,yes,,,
+C386,part2/MPIA/FITS/C386.fits,1976-12-13,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, C.Moellenhoff,"C.Bertout, C.Moellenhoff",1,yes,,,
+C387a,part2/MPIA/FITS/C387a.fits,1976-12-13,Kodak IIaD,emulsion,GG 495,V,Kodak IIaD, C.Moellenhoff,"C.Bertout, C.Moellenhoff",1,yes,0.5658,0.0342,uncertain
+C453,part2/MPIA/FITS/C453.fits,1977-08-06,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, Iglesias,"K.Birkle, Iglesias",1,yes,0.4360,0.0447,no answer
+C454,part2/MPIA/FITS/C454.fits,1977-08-07,098-02,emulsion,,,098-02, Iglesias,"K.Birkle, Iglesias",1,no,,,
+C455,part2/MPIA/FITS/C455.fits,1977-08-08,Kodak IIaD,emulsion,GG 495,V,Kodak IIaD, Iglesias,"K.Birkle, Iglesias",1,yes,0.5813,0.0319,answer
+C456,part2/MPIA/FITS/C456.fits,1977-08-08,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, Iglesias,"K.Birkle, Iglesias",1,yes,,,
+C458,part2/MPIA/FITS/C458.fits,1977-08-10,Kodak 103aF,emulsion,,,Kodak 103aF, Iglesias,"K.Birkle, Iglesias",1,no,,,
+C459,part2/MPIA/FITS/C459.fits,1977-08-10,Kodak IIaD,emulsion,GG 495,V,Kodak IIaD, Iglesias,"K.Birkle, Iglesias",1,yes,,,
+C460,part2/MPIA/FITS/C460.fits,1977-08-11,098-02,emulsion,,,098-02, Iglesias,"K.Birkle, Iglesias",1,no,,,
+C461,part2/MPIA/FITS/C461.fits,1977-08-11,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, Iglesias,"K.Birkle, Iglesias",1,yes,,,
+C462,part2/MPIA/FITS/C462.fits,1977-09-06, Iglesias,name of an observer,GG 495,V,Kodak IIaD, H.Elsaesser,"K.Birkle, H.Elsaesser, Iglesias",2,no,0.5630,0.0062,answer
+C463,part2/MPIA/FITS/C463.fits,1977-09-06, Iglesias,name of an observer,GG 385,B,Kodak IIaO, H.Elsaesser,"K.Birkle, H.Elsaesser, Iglesias",2,no,,,
+C464,part2/MPIA/FITS/C464.fits,1977-09-06, Iglesias,name of an observer,GG 495,V,Kodak IIaD, H.Elsaesser,"K.Birkle, H.Elsaesser, Iglesias",2,no,,,
+C586,part2/MPIA/FITS/C586.fits,1977-10-04,Kodak IIaO,emulsion,,,Kodak IIaO, Iglesias,"K.Birkle, Iglesias",1,no,,,
+C587,part2/MPIA/FITS/C587.fits,1977-10-04,Kodak IIaO,emulsion,,,Kodak IIaO, Iglesias,"K.Birkle, Iglesias",1,no,,,
+C1067,part2/MPIA/FITS/C1067.fits,1979-07-16,098-02,emulsion,RG 630,R,098-02, G.Lingenfelder,"K.Birkle, G.Lingenfelder",1,yes,,,
+C1068,part2/MPIA/FITS/C1068.fits,1979-08-16,098-02,emulsion,RG 630,R,098-02, G.Lingenfelder,"K.Birkle, G.Lingenfelder",1,yes,0.6397,0.0171,answer
+C1615,part2/MPIA/FITS/C1615.fits,1982-07-19,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, J.A.Quesada,"K.Birkle, J.A.Quesada",1,yes,,,
+C1617,part2/MPIA/FITS/C1617.fits,1982-07-21,098-04,emulsion,RG 610,R,098-04, K.Birkle,"J.A.Quesada, K.Birkle",1,yes,,,
+C1619,part2/MPIA/FITS/C1619.fits,1982-07-21,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, J.A.Quesada,"K.Birkle, J.A.Quesada",1,yes,,,
+C1677,part2/MPIA/FITS/C1677.fits,1983-05-03,Kodak IIIaF,emulsion,RG 610,R,Kodak IIIaF, J.A.Quesada,"K.Birkle, J.A.Quesada",1,yes,,,
+C1678,part2/MPIA/FITS/C1678.fits,1983-05-05,Kodak IIIaF,emulsion,RG 610,R,Kodak IIIaF, J.A.Quesada,"K.Birkle, J.A.Quesada",1,yes,0.6966,0.0602,no answer
+C1679,part2/MPIA/FITS/C1679.fits,1983-05-05,Kodak IIIaF,emulsion,RG 610,R,Kodak IIIaF, K.Birkle,"J.A.Quesada, K.Birkle",1,yes,,,
+C1680,part2/MPIA/FITS/C1680.fits,1983-05-06,098-04,emulsion,RG 610,R,098-04, K.Birkle,"J.A.Quesada, K.Birkle",1,yes,0.6206,0.0702,no answer
+C2135,part2/MPIA/FITS/C2135.fits,1985-11-08,Kodak IIIaJ,emulsion,GG 475,,Kodak IIIaJ, G.Muench,"K.Birkle, G.Muench",1,yes,,,
+C2136,part2/MPIA/FITS/C2136.fits,1985-11-08,Kodak IIIaJ,emulsion,OG 530,V,Kodak IIIaJ, G.Muench,"K.Birkle, G.Muench",1,yes,,,
+C2143,part2/MPIA/FITS/C2143.fits,1986-03-15, A.Quesada,name of an observer,GG 385,B,Kodak 103aO, Alises,"Sanchez, Alises, A.Quesada",2,no,,,
+E8,part2/MPIA/FITS/E8.fits,1979-07-20,Kodak IIaF,emulsion,,,Kodak IIaF, G.Lingenfelder,"K.Birkle, G.Lingenfelder",1,no,,,
+E9,part2/MPIA/FITS/E9.fits,1979-07-21,098-04,emulsion,,,098-04, G.Lingenfelder,"K.Birkle, G.Lingenfelder",1,no,,,
+E11,part2/MPIA/FITS/E11.fits,1979-07-22,098-02,emulsion,RG 610,R,098-02, G.Lingenfelder,"K.Birkle, G.Lingenfelder",1,yes,,,
+E12,part2/MPIA/FITS/E12.fits,1979-07-22,098-04,emulsion,RG 610,R,098-04, G.Lingenfelder,"K.Birkle, G.Lingenfelder",1,yes,,,
+E64,part2/MPIA/FITS/E64.fits,1980-04-22,098-04,emulsion,GG 385,B,098-04, K.Birkle,"W.Mueller, K.Birkle",1,yes,,,
+E162,part2/MPIA/FITS/E162.fits,1980-08-15,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, Ojeso,"Kunkel, Ojeso",1,yes,,,
+E163,part2/MPIA/FITS/E163.fits,1980-08-16,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, Ojeso,"Kunkel, Ojeso",1,yes,,,
+E179,part2/MPIA/FITS/E179.fits,1980-09-10,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, Sanchez,"K.Birkle, Sanchez",1,yes,0.4868,0.0196,answer
+E180,part2/MPIA/FITS/E180.fits,1980-09-10,098-04,emulsion,RG 610,R,098-04, Sanchez,"K.Birkle, Sanchez",1,yes,0.6614,0.0695,no answer
+E267,part2/MPIA/FITS/E267.fits,1981-02-27,Kodak IIaO,emulsion,GG 385,B,Kodak IIaO, Sanchez,"Kunkel, Sanchez",1,yes,,,
+E268,part2/MPIA/FITS/E268.fits,1981-02-27,Kodak IIaD,emulsion,GG 495,B,Kodak IIaD, Sanchez,"Kunkel, Sanchez",1,yes,,,
+E643,part2/MPIA/FITS/E643.fits,1984-07-17,098-04,emulsion,RG 610,R,098-04, K.Birkle,"U.Hopp, K.Birkle",1,yes,,,
+E644,part2/MPIA/FITS/E644.fits,1984-07-18,Kodak 103aO,emulsion,GG 385,B,Kodak 103aO, K.Birkle,"U.Hopp, K.Birkle",1,yes,,,
+E5906,part2/MPIA/FITS/E5906.fits,1986-06-27,Kodak IIIaF,emulsion,RG 610,R,Kodak IIIaF, G.Lingenfelder,"K.Birkle, G.Lingenfelder",1,yes,0.6685,0.1031,no answer
+E5907,part2/MPIA/FITS/E5907.fits,1986-06-28,Kodak IIIaF,emulsion,RG 610,R,Kodak IIIaF, K.Birkle,"J.A.Quesada, K.Birkle",1,yes,,,
+E5909,part2/MPIA/FITS/E5909.fits,1986-06-29,Kodak 103aO,emulsion,GG 385,B,Kodak 103aO, K.Birkle,"J.A.Quesada, K.Birkle",1,yes,,,
+E5910,part2/MPIA/FITS/E5910.fits,1986-06-30,Kodak 103aO,emulsion,GG 385,B,Kodak 103aO, K.Birkle,"J.A.Quesada, K.Birkle",1,yes,,,
+E5911,part2/MPIA/FITS/E5911.fits,1986-06-30,Kodak 103aO,emulsion,GG 385,B,Kodak 103aO, K.Birkle,"J.A.Quesada, K.Birkle",1,yes,0.4283,0.1163,no answer
+F1000,part2/MPIA/FITS/F1000.fits,1985-02-13, Wolf,name of an observer,RG 610,R,098-04, U.Thiele,"U.Hopp, U.Thiele, Wolf",2,no,,,
+F1107,part2/MPIA/FITS/F1107.fits,1985-10-30,Kodak IIIaJ,emulsion,,,Kodak IIIaJ, U.Thiele,"U.Hopp, U.Thiele",1,no,,,
+F7078,part2/MPIA/FITS/F7078.fits,1991-05-07,Kodak IIaD,emulsion,,,Kodak IIaD, U.Thiele,"K.Birkle, U.Thiele",1,no,,,
+F7082,part2/MPIA/FITS/F7082.fits,1991-05-12,Kodak IIIaJ,emulsion,GG 385,B,Kodak IIIaJ, U.Thiele,"K.Birkle, U.Thiele",1,yes,,,
+F7083,part2/MPIA/FITS/F7083.fits,1991-05-13,Kodak IIIaJ,emulsion,GG 385,B,Kodak IIIaJ, U.Thiele,"K.Birkle, U.Thiele",1,yes,,,
+F7084,part2/MPIA/FITS/F7084.fits,1991-05-14,Kodak IIIaJ,emulsion,GG 385,B,Kodak IIIaJ, U.Thiele,"K.Birkle, U.Thiele",1,yes,,,
+F7087,part2/MPIA/FITS/F7087.fits,1991-05-15,Kodak IIIaF,emulsion,RG 610,R,Kodak IIIaF, U.Thiele,"K.Birkle, U.Thiele",1,yes,,,
+F7089,part2/MPIA/FITS/F7089.fits,1991-05-16,Kodak IIIaF,emulsion,RG 610,R,Kodak IIIaF, U.Thiele,"K.Birkle, U.Thiele",1,yes,,,
+F7090,part2/MPIA/FITS/F7090.fits,1991-05-16,Kodak IIIaF,emulsion,RG 610,R,Kodak IIIaF, U.Thiele,"K.Birkle, U.Thiele",1,yes,,,
+F7096,part2/MPIA/FITS/F7096.fits,1991-05-18, K.Birkle,name of an observer,RG 610,R,098-04, U.Thiele,"H.Elsaesser, U.Thiele, K.Birkle",2,no,,,
+F7098,part2/MPIA/FITS/F7098.fits,1991-05-19, U.Thiele,name of an observer,RG 610,R,TechPan, H.Elsaesser,"K.Birkle, H.Elsaesser, U.Thiele",2,no,0.6375,0.0875,no answer

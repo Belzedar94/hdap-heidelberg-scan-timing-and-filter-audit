@@ -1,0 +1,322 @@
+[
+{
+"group": "control Bruce, asteroids measured",
+"rank": 0,
+"wanted": 3,
+"plate": "B5981b",
+"file": "part1/Bruceplatten/FITS/B5981b.fits",
+"exposure_s": 7801.0,
+"recorded_middle_mjd": 26630.981869,
+"corrected_middle_mjd": 26630.981869
+},
+{
+"group": "control Bruce, asteroids measured",
+"rank": 1,
+"wanted": 3,
+"plate": "B4476b",
+"file": "part1/Bruceplatten/FITS/B4476b.fits",
+"exposure_s": 10200.0,
+"recorded_middle_mjd": 22758.927708,
+"corrected_middle_mjd": 22758.927708
+},
+{
+"group": "control Bruce, asteroids measured",
+"rank": 2,
+"wanted": 3,
+"plate": "B5246b",
+"file": "part1/Bruceplatten/FITS/B5246b.fits",
+"exposure_s": 7198.0,
+"recorded_middle_mjd": 24934.981875,
+"corrected_middle_mjd": 24934.981875
+},
+{
+"group": "control Bruce, asteroids measured",
+"rank": 3,
+"wanted": 3,
+"plate": "B5659b",
+"file": "part1/Bruceplatten/FITS/B5659b.fits",
+"exposure_s": 8998.0,
+"recorded_middle_mjd": 25862.938079,
+"corrected_middle_mjd": 25862.938079
+},
+{
+"group": "control Bruce, asteroids measured",
+"rank": 4,
+"wanted": 3,
+"plate": "B5860a",
+"file": "part1/Bruceplatten/FITS/B5860a.fits",
+"exposure_s": 10333.0,
+"recorded_middle_mjd": 26351.921661,
+"corrected_middle_mjd": 26351.921661
+},
+{
+"group": "control Bruce, asteroids measured",
+"rank": 5,
+"wanted": 3,
+"plate": "B6113b",
+"file": "part1/Bruceplatten/FITS/B6113b.fits",
+"exposure_s": 7205.0,
+"recorded_middle_mjd": 27059.833559,
+"corrected_middle_mjd": 27059.833559
+},
+{
+"group": "control Bruce, asteroids measured",
+"rank": 6,
+"wanted": 3,
+"plate": "B5895b",
+"file": "part1/Bruceplatten/FITS/B5895b.fits",
+"exposure_s": 12481.0,
+"recorded_middle_mjd": 26419.978397,
+"corrected_middle_mjd": 26419.978397
+},
+{
+"group": "control Bruce, asteroids measured",
+"rank": 7,
+"wanted": 3,
+"plate": "B5614b",
+"file": "part1/Bruceplatten/FITS/B5614b.fits",
+"exposure_s": 9597.0,
+"recorded_middle_mjd": 25687.039705,
+"corrected_middle_mjd": 25687.039705
+},
+{
+"group": "control Bruce, asteroids measured",
+"rank": 8,
+"wanted": 3,
+"plate": "B4475a",
+"file": "part1/Bruceplatten/FITS/B4475a.fits",
+"exposure_s": 10200.0,
+"recorded_middle_mjd": 22758.927569,
+"corrected_middle_mjd": 22758.927569
+},
+{
+"group": "control Bruce, asteroids measured",
+"rank": 9,
+"wanted": 3,
+"plate": "B6391b",
+"file": "part1/Bruceplatten/FITS/B6391b.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 28071.944352,
+"corrected_middle_mjd": 28071.944352
+},
+{
+"group": "control Bruce, asteroids measured",
+"rank": 10,
+"wanted": 3,
+"plate": "B5226a",
+"file": "part1/Bruceplatten/FITS/B5226a.fits",
+"exposure_s": 9598.0,
+"recorded_middle_mjd": 24874.820394,
+"corrected_middle_mjd": 24874.820394
+},
+{
+"group": "control Wolf, asteroids measured",
+"rank": 0,
+"wanted": 3,
+"plate": "G2348",
+"file": "part2/Wolf/FITS/G2348.fits",
+"exposure_s": 10800.0,
+"recorded_middle_mjd": 15670.961736,
+"corrected_middle_mjd": 15670.961736
+},
+{
+"group": "control Wolf, asteroids measured",
+"rank": 1,
+"wanted": 3,
+"plate": "G2243",
+"file": "part2/Wolf/FITS/G2243.fits",
+"exposure_s": 6660.0,
+"recorded_middle_mjd": 15605.025486,
+"corrected_middle_mjd": 15605.025486
+},
+{
+"group": "control Wolf, asteroids measured",
+"rank": 2,
+"wanted": 3,
+"plate": "G2339",
+"file": "part2/Wolf/FITS/G2339.fits",
+"exposure_s": 10200.0,
+"recorded_middle_mjd": 15669.025463,
+"corrected_middle_mjd": 15669.025463
+},
+{
+"group": "control Wolf, asteroids measured",
+"rank": 3,
+"wanted": 3,
+"plate": "G2281",
+"file": "part2/Wolf/FITS/G2281.fits",
+"exposure_s": 4800.0,
+"recorded_middle_mjd": 15619.952315,
+"corrected_middle_mjd": 15619.952315
+},
+{
+"group": "control Wolf, asteroids measured",
+"rank": 4,
+"wanted": 3,
+"plate": "G1295",
+"file": "part2/Wolf/FITS/G1295.fits",
+"exposure_s": 7796.0,
+"recorded_middle_mjd": 14599.945937,
+"corrected_middle_mjd": 14599.945937
+},
+{
+"group": "control Wolf, asteroids measured",
+"rank": 5,
+"wanted": 3,
+"plate": "G2777",
+"file": "part2/Wolf/FITS/G2777.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 16074.837662,
+"corrected_middle_mjd": 16074.837662
+},
+{
+"group": "control Wolf, asteroids measured",
+"rank": 6,
+"wanted": 3,
+"plate": "G2677",
+"file": "part2/Wolf/FITS/G2677.fits",
+"exposure_s": 9000.0,
+"recorded_middle_mjd": 15968.981377,
+"corrected_middle_mjd": 15968.981377
+},
+{
+"group": "control Wolf, asteroids measured",
+"rank": 7,
+"wanted": 3,
+"plate": "G2136",
+"file": "part2/Wolf/FITS/G2136.fits",
+"exposure_s": 6000.0,
+"recorded_middle_mjd": 15542.942361,
+"corrected_middle_mjd": 15542.942361
+},
+{
+"group": "control Wolf, asteroids measured",
+"rank": 8,
+"wanted": 3,
+"plate": "G2042",
+"file": "part2/Wolf/FITS/G2042.fits",
+"exposure_s": 6480.0,
+"recorded_middle_mjd": 15432.876389,
+"corrected_middle_mjd": 15432.876389
+},
+{
+"group": "control Wolf, asteroids measured",
+"rank": 9,
+"wanted": 3,
+"plate": "G1248",
+"file": "part2/Wolf/FITS/G1248.fits",
+"exposure_s": 7020.0,
+"recorded_middle_mjd": 14543.947384,
+"corrected_middle_mjd": 14543.947384
+},
+{
+"group": "control Wolf, asteroids measured",
+"rank": 10,
+"wanted": 3,
+"plate": "G2571",
+"file": "part2/Wolf/FITS/G2571.fits",
+"exposure_s": 4800.0,
+"recorded_middle_mjd": 15880.904525,
+"corrected_middle_mjd": 15880.904525
+},
+{
+"group": "control Walz, asteroids measured",
+"rank": 0,
+"wanted": 2,
+"plate": "D4846",
+"file": "part2/Walz/FITS/D4846.fits",
+"exposure_s": 1820.0,
+"recorded_middle_mjd": 28720.933102,
+"corrected_middle_mjd": 28720.933102
+},
+{
+"group": "control Walz, asteroids measured",
+"rank": 1,
+"wanted": 2,
+"plate": "D3658",
+"file": "part2/Walz/FITS/D3658.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 25980.889282,
+"corrected_middle_mjd": 25980.889282
+},
+{
+"group": "control Walz, asteroids measured",
+"rank": 2,
+"wanted": 2,
+"plate": "D4763",
+"file": "part2/Walz/FITS/D4763.fits",
+"exposure_s": 3420.0,
+"recorded_middle_mjd": 28427.863137,
+"corrected_middle_mjd": 28427.863137
+},
+{
+"group": "control Walz, asteroids measured",
+"rank": 3,
+"wanted": 2,
+"plate": "D4077",
+"file": "part2/Walz/FITS/D4077.fits",
+"exposure_s": 2640.0,
+"recorded_middle_mjd": 26619.945475,
+"corrected_middle_mjd": 26619.945475
+},
+{
+"group": "control Walz, asteroids measured",
+"rank": 4,
+"wanted": 2,
+"plate": "D4966",
+"file": "part2/Walz/FITS/D4966.fits",
+"exposure_s": 2700.0,
+"recorded_middle_mjd": 28953.913021,
+"corrected_middle_mjd": 28953.913021
+},
+{
+"group": "control Walz, asteroids measured",
+"rank": 5,
+"wanted": 2,
+"plate": "D3889",
+"file": "part2/Walz/FITS/D3889.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 26333.956042,
+"corrected_middle_mjd": 26333.956042
+},
+{
+"group": "control Walz, asteroids measured",
+"rank": 6,
+"wanted": 2,
+"plate": "D4697",
+"file": "part2/Walz/FITS/D4697.fits",
+"exposure_s": 3780.0,
+"recorded_middle_mjd": 28251.866678,
+"corrected_middle_mjd": 28251.866678
+},
+{
+"group": "control Walz, asteroids measured",
+"rank": 7,
+"wanted": 2,
+"plate": "D4960",
+"file": "part2/Walz/FITS/D4960.fits",
+"exposure_s": 2640.0,
+"recorded_middle_mjd": 28952.937477,
+"corrected_middle_mjd": 28952.937477
+},
+{
+"group": "control Walz, asteroids measured",
+"rank": 8,
+"wanted": 2,
+"plate": "D3850",
+"file": "part2/Walz/FITS/D3850.fits",
+"exposure_s": 3000.0,
+"recorded_middle_mjd": 26221.024722,
+"corrected_middle_mjd": 26221.024722
+},
+{
+"group": "control Walz, asteroids measured",
+"rank": 9,
+"wanted": 2,
+"plate": "D3139",
+"file": "part2/Walz/FITS/D3139.fits",
+"exposure_s": 4200.0,
+"recorded_middle_mjd": 24828.878669,
+"corrected_middle_mjd": 24828.878669
+}
+]

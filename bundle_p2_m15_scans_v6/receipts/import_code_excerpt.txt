@@ -1,0 +1,17 @@
+Excerpt from the import code of the archive, file lswscans/res/positions.rd in the public repository of the GAVO Data Center
+(http://svn.ari.uni-heidelberg.de/svn/gavo/hdinputs/lswscans/res/positions.rd, tree revision 9526, file revision 9299), read on 28 December 2026.
+Authors: GAVO Data Center, Markus Demleitner. Only the lines on times are quoted, with their line numbers.
+
+ 216  tMin="(to_char(startTime, 'J')::double precision-2400000.5)"
+ 217  tMax="(to_char(endTime, 'J')::double precision-2400000.5)"
+ 286  <var name="dateObs">parseTimestamp(@DATE_OBS, "%Y-%m-%d") if @DATE_OBS!="--" else None</var>
+ 287  <var name="startTime">parseTime(@TM_START)</var>
+ 288  <var name="endTime">parseTime(@TM_END)</var>
+ 304  <bind key="dateObs">vars["dateObs"]+vars["startTime"]+(
+ 305  vars["endTime"]-vars["startTime"])/2</bind>
+ 335  <map key="startTime">@dateObs+@startTime</map>
+ 336  <map key="endTime">@dateObs+@endTime</map>
+
+What they do: start and end get the same calendar date (@dateObs). If the end is written as 00:30 after a start at 22:50, the end comes out before the start.
+The official date is the start plus half of (end minus start), here a negative span, so it lands 12 hours too early.
+In the search table (first two lines) the times are written as whole Julian day numbers. The hours are lost.

@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 802" width="860" height="802" role="img" aria-label="Dot chart of fitted colour-proxy wavelengths for qualifying shifted, control, 1963 Bruce, and old plates." font-family="system-ui, 'Segoe UI', Arial, sans-serif">
+<title>Effective stellar-colour proxy from Gaia DR3 GSPC fits</title>
+<rect width="860" height="802" fill="#ffffff"/>
+<text x="24.0" y="36.0" font-size="20" fill="#191919" text-anchor="start" font-weight="600">Effective stellar-colour proxy from Gaia DR3 GSPC fits</text>
+<text x="24.0" y="60.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Each dot is one plate with a qualifying answer or uncertain fit (40-99 stars): minimum-scatter wavelength proxy.</text>
+<text x="24.0" y="78.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Decisive shifted red (9/9) and UG1 (3/3) answers match the r9476 filter rather than the bare emulsion.</text>
+<circle cx="30" cy="101" r="4.5" fill="#f47230"/>
+<text x="42.0" y="105.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">filter entry shifted</text>
+<circle cx="195" cy="101" r="4.5" fill="#257de0"/>
+<text x="207.0" y="105.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">filter entry right (control)</text>
+<circle cx="400" cy="101" r="4.5" fill="#b4b4b4"/>
+<text x="412.0" y="105.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">old plates, no filter named</text>
+<circle cx="600" cy="101" r="4" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+<text x="612.0" y="105.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">40 to 99 stars (uncertain)</text>
+<line x1="354.0" y1="138.0" x2="354.0" y2="724.0" stroke="#666666" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="474.3" y1="138.0" x2="474.3" y2="724.0" stroke="#666666" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="609.6" y1="138.0" x2="609.6" y2="724.0" stroke="#666666" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="308.0" y="132.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">ultraviolet (U)</text>
+<text x="414.1" y="132.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">blue (B)</text>
+<text x="541.9" y="132.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">yellow green (V)</text>
+<text x="719.8" y="132.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">red (R)</text>
+<line x1="24.0" y1="142.0" x2="830.0" y2="142.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="24.0" y="159.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">No filter, red sensitive emulsion</text>
+<text x="24.0" y="175.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">entry "no", right, 4 plates</text>
+<circle cx="498.4" cy="156.5" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>A108: 0.515 um, error 0.009 um, 1982 stars</title></circle>
+<circle cx="505.3" cy="167.5" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>A433: 0.520 um, error 0.006 um, 485 stars</title></circle>
+<circle cx="518.3" cy="156.5" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>A105: 0.529 um, error 0.008 um, 1499 stars</title></circle>
+<circle cx="520.2" cy="167.5" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>A114: 0.531 um, error 0.011 um, 329 stars</title></circle>
+<line x1="24.0" y1="182.0" x2="830.0" y2="182.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="24.0" y="208.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Red filter in the catalogue</text>
+<text x="24.0" y="224.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">entry shifted: emulsion or a name, 9 plates</text>
+<circle cx="667.3" cy="194.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>C1068: 0.640 um, error 0.017 um, 424 stars</title></circle>
+<circle cx="695.4" cy="194.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>A354: 0.660 um, error 0.012 um, 1272 stars</title></circle>
+<circle cx="696.2" cy="205.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>A358: 0.661 um, error 0.015 um, 1481 stars</title></circle>
+<circle cx="697.7" cy="216.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>A478: 0.662 um, error 0.027 um, 799 stars</title></circle>
+<circle cx="699.9" cy="227.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>A361: 0.664 um, error 0.014 um, 1358 stars</title></circle>
+<circle cx="714.2" cy="194.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>A273: 0.674 um, error 0.018 um, 1887 stars</title></circle>
+<circle cx="726.8" cy="194.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>A268: 0.684 um, error 0.013 um, 1859 stars</title></circle>
+<circle cx="740.6" cy="194.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>A351: 0.694 um, error 0.028 um, 1445 stars</title></circle>
+<circle cx="781.0" cy="194.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>A19: 0.724 um, error 0.032 um, 1157 stars</title></circle>
+<line x1="24.0" y1="240.0" x2="830.0" y2="240.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="24.0" y="257.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Red filter</text>
+<text x="24.0" y="273.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">entry right, 5 plates</text>
+<circle cx="686.5" cy="254.5" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>A109: 0.654 um, error 0.008 um, 2391 stars</title></circle>
+<circle cx="695.8" cy="265.5" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>A91: 0.661 um, error 0.016 um, 1596 stars</title></circle>
+<circle cx="703.8" cy="254.5" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>A570: 0.667 um, error 0.010 um, 1588 stars</title></circle>
+<circle cx="726.4" cy="254.5" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>H47: 0.683 um, error 0.016 um, 356 stars</title></circle>
+<circle cx="727.6" cy="265.5" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>H16: 0.684 um, error 0.038 um, 193 stars</title></circle>
+<line x1="24.0" y1="280.0" x2="830.0" y2="280.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="24.0" y="297.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">No filter, blue emulsion</text>
+<text x="24.0" y="313.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">entry "no", right, 3 plates</text>
+<circle cx="409.4" cy="300.0" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>A673: 0.449 um, error 0.009 um, 1883 stars</title></circle>
+<circle cx="422.0" cy="300.0" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>A170: 0.458 um, error 0.019 um, 729 stars</title></circle>
+<circle cx="454.0" cy="300.0" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>A628: 0.482 um, error 0.031 um, 428 stars</title></circle>
+<line x1="24.0" y1="320.0" x2="830.0" y2="320.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="24.0" y="337.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">UG1 filter in the catalogue</text>
+<text x="24.0" y="353.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">entry shifted: emulsion, 3 plates</text>
+<circle cx="291.5" cy="334.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>A583: 0.362 um, error 0.004 um, 123 stars</title></circle>
+<circle cx="296.9" cy="345.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>A362: 0.366 um, error 0.001 um, 1873 stars</title></circle>
+<circle cx="305.5" cy="334.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>A191: 0.372 um, error 0.005 um, 1305 stars</title></circle>
+<line x1="24.0" y1="360.0" x2="830.0" y2="360.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="24.0" y="377.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">UG1 filter</text>
+<text x="24.0" y="393.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">entry right, 3 plates</text>
+<circle cx="291.2" cy="374.5" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>C1520: 0.362 um, error 0.010 um, 327 stars</title></circle>
+<circle cx="299.1" cy="385.5" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>A586a: 0.367 um, error 0.007 um, 126 stars</title></circle>
+<circle cx="301.8" cy="374.5" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>C1523: 0.369 um, error 0.009 um, 320 stars</title></circle>
+<line x1="24.0" y1="400.0" x2="830.0" y2="400.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="24.0" y="417.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">GG385 filter in the catalogue</text>
+<text x="24.0" y="433.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">entry shifted: emulsion or a name, 1 plate</text>
+<circle cx="460.5" cy="420.0" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>E179: 0.487 um, error 0.020 um, 131 stars</title></circle>
+<line x1="24.0" y1="440.0" x2="830.0" y2="440.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="24.0" y="457.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Yellow filter in the catalogue</text>
+<text x="24.0" y="473.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">entry shifted: emulsion or a name, 3 plates</text>
+<circle cx="563.6" cy="454.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>C462: 0.563 um, error 0.006 um, 545 stars</title></circle>
+<circle cx="567.4" cy="465.5" r="4" fill="#ffffff" stroke="#f47230" stroke-width="2"><title>C387a: 0.566 um, error 0.034 um, 92 stars</title></circle>
+<circle cx="588.3" cy="454.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>C455: 0.581 um, error 0.032 um, 240 stars</title></circle>
+<line x1="24.0" y1="480.0" x2="830.0" y2="480.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="24.0" y="497.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Yellow filter</text>
+<text x="24.0" y="513.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">entry right, 2 plates</text>
+<circle cx="570.6" cy="500.0" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>C1618: 0.568 um, error 0.014 um, 500 stars</title></circle>
+<circle cx="585.4" cy="500.0" r="4.75" fill="#257de0" stroke="#ffffff" stroke-width="1"><title>A63: 0.579 um, error 0.018 um, 2767 stars</title></circle>
+<line x1="24.0" y1="520.0" x2="830.0" y2="520.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="24.0" y="537.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">One night in 1963, two cameras</text>
+<text x="24.0" y="553.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">overlapping intervals, diff. emulsions, 3 plates</text>
+<circle cx="414.8" cy="534.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>B9530a: 0.453 um, error 0.004 um, 7130 stars</title></circle>
+<circle cx="425.2" cy="545.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>B9528a: 0.461 um, error 0.008 um, 10535 stars</title></circle>
+<circle cx="662.0" cy="534.5" r="4.75" fill="#f47230" stroke="#ffffff" stroke-width="1"><title>B9527b: 0.636 um, error 0.008 um, 5544 stars</title></circle>
+<line x1="24.0" y1="560.0" x2="830.0" y2="560.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="24.0" y="639.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Old Heidelberg plates</text>
+<text x="24.0" y="655.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400">no filter named, 81 plates</text>
+<circle cx="349.5" cy="570.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G374: 0.405 um, error 0.004 um, 504 stars</title></circle>
+<circle cx="356.1" cy="570.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4956: 0.410 um, error 0.020 um, 142 stars</title></circle>
+<circle cx="356.5" cy="576.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B418a: 0.410 um, error 0.007 um, 405 stars</title></circle>
+<circle cx="363.0" cy="570.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B2623a: 0.415 um, error 0.006 um, 476 stars</title></circle>
+<circle cx="364.4" cy="576.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B1712a: 0.416 um, error 0.006 um, 445 stars</title></circle>
+<circle cx="366.1" cy="582.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D2897: 0.417 um, error 0.009 um, 505 stars</title></circle>
+<circle cx="366.1" cy="588.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D3658: 0.417 um, error 0.004 um, 1342 stars</title></circle>
+<circle cx="366.3" cy="594.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D3692: 0.417 um, error 0.004 um, 791 stars</title></circle>
+<circle cx="366.3" cy="600.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4706: 0.417 um, error 0.004 um, 762 stars</title></circle>
+<circle cx="367.2" cy="606.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B7703a: 0.418 um, error 0.003 um, 994 stars</title></circle>
+<circle cx="367.4" cy="612.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4800: 0.418 um, error 0.007 um, 407 stars</title></circle>
+<circle cx="367.9" cy="618.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4704: 0.418 um, error 0.007 um, 602 stars</title></circle>
+<circle cx="368.6" cy="624.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4835: 0.419 um, error 0.009 um, 859 stars</title></circle>
+<circle cx="368.7" cy="630.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B5981b: 0.419 um, error 0.004 um, 430 stars</title></circle>
+<circle cx="369.8" cy="570.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B2168b: 0.420 um, error 0.004 um, 867 stars</title></circle>
+<circle cx="370.1" cy="636.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4700: 0.420 um, error 0.005 um, 582 stars</title></circle>
+<circle cx="370.9" cy="576.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G594: 0.420 um, error 0.002 um, 791 stars</title></circle>
+<circle cx="372.2" cy="642.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G999: 0.421 um, error 0.009 um, 154 stars</title></circle>
+<circle cx="372.9" cy="582.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4969: 0.422 um, error 0.012 um, 151 stars</title></circle>
+<circle cx="373.4" cy="588.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4994: 0.422 um, error 0.005 um, 894 stars</title></circle>
+<circle cx="374.2" cy="594.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D5082: 0.423 um, error 0.011 um, 381 stars</title></circle>
+<circle cx="374.9" cy="600.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G1608: 0.423 um, error 0.002 um, 575 stars</title></circle>
+<circle cx="375.2" cy="606.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G1435: 0.424 um, error 0.010 um, 121 stars</title></circle>
+<circle cx="375.6" cy="612.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D3475: 0.424 um, error 0.008 um, 563 stars</title></circle>
+<circle cx="375.9" cy="618.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D3683: 0.424 um, error 0.004 um, 733 stars</title></circle>
+<circle cx="375.9" cy="624.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G1247: 0.424 um, error 0.003 um, 675 stars</title></circle>
+<circle cx="376.4" cy="570.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4272: 0.425 um, error 0.005 um, 1531 stars</title></circle>
+<circle cx="377.4" cy="576.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D5028: 0.425 um, error 0.008 um, 400 stars</title></circle>
+<circle cx="378.0" cy="630.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4193: 0.426 um, error 0.006 um, 482 stars</title></circle>
+<circle cx="378.3" cy="636.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D2942: 0.426 um, error 0.004 um, 500 stars</title></circle>
+<circle cx="378.4" cy="642.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4846: 0.426 um, error 0.011 um, 463 stars</title></circle>
+<circle cx="378.4" cy="648.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D5108: 0.426 um, error 0.004 um, 613 stars</title></circle>
+<circle cx="378.6" cy="654.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D5109: 0.426 um, error 0.004 um, 590 stars</title></circle>
+<circle cx="379.0" cy="660.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4138: 0.426 um, error 0.003 um, 847 stars</title></circle>
+<circle cx="379.4" cy="582.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B5409a: 0.427 um, error 0.004 um, 798 stars</title></circle>
+<circle cx="379.5" cy="666.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G645: 0.427 um, error 0.002 um, 490 stars</title></circle>
+<circle cx="380.1" cy="588.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G6899: 0.427 um, error 0.006 um, 123 stars</title></circle>
+<circle cx="380.5" cy="594.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G654: 0.428 um, error 0.004 um, 421 stars</title></circle>
+<circle cx="380.6" cy="672.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B1971a: 0.428 um, error 0.004 um, 659 stars</title></circle>
+<circle cx="381.0" cy="678.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B906b: 0.428 um, error 0.004 um, 525 stars</title></circle>
+<circle cx="381.3" cy="600.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G502: 0.428 um, error 0.006 um, 1124 stars</title></circle>
+<circle cx="381.6" cy="606.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G2243: 0.428 um, error 0.002 um, 595 stars</title></circle>
+<circle cx="381.8" cy="612.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B1681b: 0.429 um, error 0.007 um, 725 stars</title></circle>
+<circle cx="382.0" cy="684.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4821: 0.429 um, error 0.009 um, 407 stars</title></circle>
+<circle cx="382.4" cy="618.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G1253: 0.429 um, error 0.014 um, 145 stars</title></circle>
+<circle cx="383.0" cy="570.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G529: 0.429 um, error 0.013 um, 164 stars</title></circle>
+<circle cx="383.4" cy="624.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B1713b: 0.430 um, error 0.006 um, 444 stars</title></circle>
+<circle cx="383.6" cy="576.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4712: 0.430 um, error 0.004 um, 1034 stars</title></circle>
+<circle cx="383.6" cy="690.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G597: 0.430 um, error 0.005 um, 1153 stars</title></circle>
+<circle cx="383.7" cy="696.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G2339: 0.430 um, error 0.009 um, 128 stars</title></circle>
+<circle cx="384.3" cy="630.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4837: 0.430 um, error 0.004 um, 941 stars</title></circle>
+<circle cx="384.4" cy="702.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B4476b: 0.430 um, error 0.005 um, 228 stars</title></circle>
+<circle cx="384.4" cy="708.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D5029: 0.430 um, error 0.007 um, 348 stars</title></circle>
+<circle cx="384.7" cy="636.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D5022: 0.431 um, error 0.002 um, 1095 stars</title></circle>
+<circle cx="384.7" cy="642.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G2348: 0.431 um, error 0.011 um, 125 stars</title></circle>
+<circle cx="385.1" cy="648.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B4967a: 0.431 um, error 0.004 um, 419 stars</title></circle>
+<circle cx="385.1" cy="654.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G1026: 0.431 um, error 0.002 um, 1013 stars</title></circle>
+<circle cx="385.2" cy="660.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G1446: 0.431 um, error 0.008 um, 404 stars</title></circle>
+<circle cx="385.3" cy="714.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B5246b: 0.431 um, error 0.007 um, 655 stars</title></circle>
+<circle cx="386.7" cy="582.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G1126: 0.432 um, error 0.006 um, 721 stars</title></circle>
+<circle cx="387.2" cy="588.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G448: 0.433 um, error 0.003 um, 464 stars</title></circle>
+<circle cx="388.0" cy="594.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B5480b: 0.433 um, error 0.006 um, 823 stars</title></circle>
+<circle cx="388.6" cy="600.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D5035: 0.434 um, error 0.012 um, 225 stars</title></circle>
+<circle cx="388.6" cy="606.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G1613: 0.434 um, error 0.007 um, 520 stars</title></circle>
+<circle cx="389.0" cy="612.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4763: 0.434 um, error 0.008 um, 790 stars</title></circle>
+<circle cx="389.3" cy="570.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G714: 0.434 um, error 0.003 um, 366 stars</title></circle>
+<circle cx="389.9" cy="576.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B4190b: 0.435 um, error 0.006 um, 437 stars</title></circle>
+<circle cx="390.1" cy="618.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>G531: 0.435 um, error 0.016 um, 133 stars</title></circle>
+<circle cx="390.6" cy="624.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4077: 0.435 um, error 0.004 um, 517 stars</title></circle>
+<circle cx="391.2" cy="630.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4713: 0.435 um, error 0.003 um, 957 stars</title></circle>
+<circle cx="391.6" cy="636.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B5853b: 0.436 um, error 0.003 um, 653 stars</title></circle>
+<circle cx="391.8" cy="642.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B5937b: 0.436 um, error 0.007 um, 540 stars</title></circle>
+<circle cx="393.0" cy="582.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B9080b: 0.437 um, error 0.004 um, 671 stars</title></circle>
+<circle cx="395.5" cy="570.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B1532b: 0.439 um, error 0.008 um, 755 stars</title></circle>
+<circle cx="395.8" cy="588.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B5260b: 0.439 um, error 0.003 um, 588 stars</title></circle>
+<circle cx="396.3" cy="576.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B9048a: 0.439 um, error 0.010 um, 331 stars</title></circle>
+<circle cx="397.8" cy="594.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>D4849: 0.440 um, error 0.010 um, 470 stars</title></circle>
+<circle cx="403.1" cy="570.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B8025a: 0.444 um, error 0.007 um, 222 stars</title></circle>
+<circle cx="405.5" cy="576.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B8037b: 0.446 um, error 0.005 um, 676 stars</title></circle>
+<circle cx="414.8" cy="570.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B8124a: 0.453 um, error 0.006 um, 696 stars</title></circle>
+<circle cx="422.5" cy="570.0" r="2.9" fill="#b4b4b4" stroke="#ffffff" stroke-width="0.4"><title>B7274b: 0.459 um, error 0.007 um, 676 stars</title></circle>
+<line x1="24.0" y1="724.0" x2="830.0" y2="724.0" stroke="#9c9c9c" stroke-width="1"/>
+<text x="275.5" y="742.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.35</text>
+<text x="343.1" y="742.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.40</text>
+<text x="410.8" y="742.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.45</text>
+<text x="478.4" y="742.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.50</text>
+<text x="546.0" y="742.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.55</text>
+<text x="613.6" y="742.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.60</text>
+<text x="681.2" y="742.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.65</text>
+<text x="748.9" y="742.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.70</text>
+<text x="816.5" y="742.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.75</text>
+<text x="546.0" y="762.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">effective colour-proxy wavelength in micrometres</text>
+<text x="24.0" y="786.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Frozen band cuts (0.408, 0.497, 0.597 um); 14 main reads and 5 old plates gave no answer. G374 (0.405 um) lies outside B.</text>
+</svg>

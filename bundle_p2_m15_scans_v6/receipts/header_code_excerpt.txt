@@ -1,0 +1,31 @@
+Excerpt from the program that fills the headers of the scans, file lswscans/bin/calibrate.py in the public repository of the GAVO Data Center
+(http://svn.ari.uni-heidelberg.de/svn/gavo/hdinputs/lswscans/bin/calibrate.py, tree revision 9526), read on 28 December 2026.
+SHA-256 of the file as read: c9a5f59bae185cd7266a9fffd74686348a187ca19216e3fa03183e8c9bcb2707
+Authors: GAVO Data Center, Markus Demleitner. Only the lines on the fields in question are quoted, with their line numbers.
+
+  90    'B': [
+  94      ('EMULSION', "blue sensitive"),
+  98      ('INSTRUME', lambda hdr, rec: "Camera "+rec["Camera"]),],
+  99    'C': [
+ 103      ('EMULSION', lambda hdr, rec: rec["Emulsion"]),
+ 222    header.set("OBJECT", clean8Bit(record["Object"]),
+ 223      "Special object on plate")
+ 232    header.set("COLOR", record["Colour"])
+ 250    header.set("FILTER", record["Filter"])
+ 251    header.set("OBSERVER", clean8Bit(record["Observer"]))
+ 254    header.set("REMARKS", record["Remark"])
+ 402      rdr = csv.reader(
+ 403        open(os.path.join(
+ 404          dd.rd.resdir,
+ 405          "res/plattenkatalog.csv"),
+ 406          encoding="utf-8"),
+ 407        delimiter=";")
+ 408  
+ 409      fieldNames = next(rdr)
+ 410      self.plateCat = dict([(d["Plate"], d) for d in
+ 411        [dict(list(zip(fieldNames, rec))) for rec in rdr]])
+
+What it does: the plate catalogue is cut at semicolons, the first line gives the names of the columns, and each header field is filled from the column with its name.
+This is correct. So the shift of the columns must have been in the catalogue file that was used when the headers were written. Older files are not in the repository
+(the first one there is revision 9476 of 30 October 2026, in which the columns are right).
+For the plates of the Bruce telescope the emulsion is a fixed text and does not come from the catalogue.

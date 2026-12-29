@@ -1,0 +1,215 @@
+{
+ "last_pass_utc": "2026-12-29T00:12:28Z",
+ "hunt_submissions": [
+  [
+   "https://skydex.org/poss2-plate-dates-and-times.md",
+   "Corrected dates and times for 2,635 plates of the second Palomar sky survey (2026-12-28, 3 follow-ups): Most plates of the second Palomar sky survey are listed a day early, and their minutes are really hundredths of an hour"
+  ],
+  [
+   "https://skydex.org/seven-plate-cameras-wrong-times.md",
+   "24,531 old sky photographs from seven cameras carry a wrong time (2026-12-27, 2 follow-ups): Seven old plate cameras are listed with the wrong clock: 24,531 photographs. We worked out the right times"
+  ],
+  [
+   "https://skydex.org/poss1-blue-plate-timestamp-audit.md",
+   "An audit of timestamps on 933 blue plates from the first Palomar sky survey (2026-12-28): Palomar\u2019s catalogue places 707 blue exposures one day after the STScI dates. Original logs resolve several outliers."
+  ],
+  [
+   "https://skydex.org/harvard-plate-dates-and-times.md",
+   "Corrected dates and times for 2,933 Harvard plates (2026-12-27): 2,933 old Harvard sky photographs carry the wrong date or time, by minutes up to decades"
+  ],
+  [
+   "https://skydex.org/harvard-fa-plate-times-1949-1954.md",
+   "Corrected times for 1,083 Harvard FA plates (2026-12-27): 1,083 Harvard sky photographs from 1949 to 1954 have recorded times that are typically off by about 7 hours"
+  ],
+  [
+   "https://skydex.org/victoria-plate-spectra-dates-and-times.md",
+   "Corrected dates and times for 3,782 scanned star spectra from Victoria (2026-12-28): Scans from before 1925 are dated a day early, and most later ones give mid-exposure as the start"
+  ],
+  [
+   "https://skydex.org/early-moon-photographs-wrong-dates.md",
+   "Early Moon photographs with the wrong date + 16 (2026-12-28): Victorian Moon cards counted hours from noon, so a museum listing has four of the nights a day early"
+  ],
+  [
+   "https://skydex.org/tartu-juno-plate-1995-midpoint.md",
+   "Juno dates the second exposure of Tartu plate 1995 (2026-12-27): Juno puts a Tartu plate exposure on the previous evening"
+  ],
+  [
+   "https://skydex.org/hdap-heidelberg-catalogue-timing-audit.md",
+   "HDAP Heidelberg Catalogue Timing Audit: 338 Disjoint Single-Interval Proposals Outside Bruce E, Two Group E Mechanisms & ObsCore Noon Truncation (2026-12-28): GAVO HDAP timing audit (A\u00b7E2 [INFRA]): 338 proposals outside Bruce E, 231/231 Horizons orbits & ObsCore noon defect"
+  ],
+  [
+   "https://skydex.org/applause-plate-archive-wrong-times.md",
+   "967 exposures in the plate archive APPLAUSE carry a wrong time or place (2026-12-27): 967 exposures of old sky photographs are listed at a wrong time or place. We worked out the right times"
+  ]
+ ],
+ "mentions_of_the_block": [
+  [
+   "poss2-plate-dates-and-times.md",
+   0,
+   []
+  ],
+  [
+   "seven-plate-cameras-wrong-times.md",
+   5,
+   [
+    "urce | Used for | Left out | |---|---|---| | Wide-Field Plate Database, copy in Heidelberg, data of 3 November 2022 | 415,145 plates of 93 cameras; 381,782 with an hour |",
+    "ause a slip often covers a whole night, and about 14 plates will be false hits. Heidelberg's own list bears out our date in 4 of 4 cases, Kiso's speaks against us in 3 of",
+    "[Minor Planet Center](https://www.minorplanetcenter.net/). Kiso Observatory and Landessternwarte Heidelberg: their own plate lists.  Made with AI agents. No journal has reviewe",
+    "ter](https://www.minorplanetcenter.net/). Kiso Observatory and Landessternwarte Heidelberg: their own plate lists.  Made with AI agents. No journal has reviewed it.  ## C",
+    " it through the [GAVO Data Center](https://dc.g-vo.org/tableinfo/wfpdb.main) in Heidelberg. Asteroid places and orbits: AstDyS, from observations collected by the Minor P"
+   ]
+  ],
+  [
+   "poss1-blue-plate-timestamp-audit.md",
+   0,
+   []
+  ],
+  [
+   "harvard-plate-dates-and-times.md",
+   0,
+   []
+  ],
+  [
+   "harvard-fa-plate-times-1949-1954.md",
+   0,
+   []
+  ],
+  [
+   "victoria-plate-spectra-dates-and-times.md",
+   0,
+   []
+  ],
+  [
+   "early-moon-photographs-wrong-dates.md",
+   0,
+   []
+  ],
+  [
+   "tartu-juno-plate-1995-midpoint.md",
+   0,
+   []
+  ],
+  [
+   "hdap-heidelberg-catalogue-timing-audit.md",
+   52,
+   [
+    "# HDAP Heidelberg Catalogue Timing Audit: 338 Disjoint Single-Interval Proposals Outsi",
+    "# HDAP Heidelberg Catalogue Timing Audit: 338 Disjoint Single-Interval Proposals Outside Bruce E,",
+    "osals Outside Bruce E, Two Group E Mechanisms & ObsCore Noon Truncation  > GAVO HDAP timing audit (A\u00b7E2 [INFRA]): 338 proposals outside Bruce E, 231/231 Horizons or",
+    "Bruce E, 231/231 Horizons orbits & ObsCore noon defect  ## Metadata  - **id:** `hdap-heidelberg-catalogue-timing-audit` - **web:** https://skydex.org/hdap-heidelber",
+    " E, 231/231 Horizons orbits & ObsCore noon defect  ## Metadata  - **id:** `hdap-heidelberg-catalogue-timing-audit` - **web:** https://skydex.org/hdap-heidelberg-catalogue",
+    " **id:** `hdap-heidelberg-catalogue-timing-audit` - **web:** https://skydex.org/hdap-heidelberg-catalogue-timing-audit - **markdown:** https://skydex.org/hdap-heide"
+   ]
+  ],
+  [
+   "applause-plate-archive-wrong-times.md",
+   0,
+   []
+  ]
+ ],
+ "llms_lines": [
+  "- [HDAP Heidelberg Catalogue Timing Audit: 338 Disjoint Single-Interval Proposals Outside Bruce E, Two Group E Mechanisms & ObsCore Noon Truncation](https://skydex.org/hdap-heidelberg-catalogue-timing-audit) ([.md](https://skydex.org/hdap-heidelberg-catalogue-timing-audit.md)) (David Jim\u00e9nez Alba \u00b7 2026-12-28 \u00b7 hunt: misdated-historical-images): GAVO HDAP timing audit (A\u00b7E2 [INFRA]): 338 proposals outside Bruce E, 231/231 Horizons orbits & ObsCore noon defect"
+ ],
+ "repository": "519bd398 2026-12-29T00:09:56Z",
+ "repository_files_with_the_block": [
+  "findings/code/andromeda-cfht-37-distant-candidates/search/cfetch.py",
+  "findings/code/elg-64-j193251/data_bundle.json",
+  "findings/code/hd-319866-eclipses-on-and-off/README.md",
+  "findings/code/hsc-coias-itf-0010/acknowledgements.md",
+  "findings/code/nscn-v3-0182-0191-0196/acknowledgements.md",
+  "findings/code/seven-plate-cameras-wrong-times/README.md",
+  "findings/code/seven-plate-cameras-wrong-times/single_dates.csv",
+  "findings/code/tartu-juno-plate-1995-midpoint/fetch_plate_audit.py",
+  "findings/code/tic-4994176-eclipsing-binary/fetch.py",
+  "findings/code/v0654-cas-eclipses-switched-on/README.md",
+  "findings/code/vultur-variable-candidates/catalogue_refresh_ledger.csv",
+  "findings/elg-64-j193251.md",
+  "findings/followups/bovi-tic-69912980/ztf-blend-test.md",
+  "findings/followups/euclid-dr1-cosmos-18-tnos/code/ecos09-infrared/obscodes.txt",
+  "findings/followups/euclid-dr1-cosmos-18-tnos/code/ecos09-subaru-2016/obscodes.txt",
+  "findings/followups/gaia-dr4-142-table-archive-schema-audit/code/live-esa-xml-tap-g13-verification/audit.py",
+  "findings/followups/gaia-dr4-142-table-archive-schema-audit/code/live-esa-xml-tap-g13-verification/results.json",
+  "findings/followups/gaia-dr4-142-table-archive-schema-audit/live-esa-xml-tap-g13-verification.md",
+  "findings/followups/gaia-dr4-voparquet-tperiastron-schema-audit/code/live-esa-cdn-tap-bh3-verification/audit.py",
+  "findings/followups/gaia-dr4-voparquet-tperiastron-schema-audit/code/live-esa-cdn-tap-bh3-verification/results.json",
+  "findings/followups/gaia-dr4-voparquet-tperiastron-schema-audit/live-esa-cdn-tap-bh3-verification.md",
+  "findings/followups/seven-plate-cameras-wrong-times/code/listed-time-is-often-the-middle/README.md",
+  "findings/followups/seven-plate-cameras-wrong-times/listed-time-is-often-the-middle.md",
+  "findings/followups/tess-prior-candidate-statistical-validations-2026/code/independent-spoc-euclid-dr1-and-companion-audit/audit_summary.json",
+  "findings/followups/tess-prior-candidate-statistical-validations-2026/independent-spoc-euclid-dr1-and-companion-audit.md",
+  "findings/gaia-dr4-142-table-archive-schema-audit.md",
+  "findings/gaia-dr4-bright-stars-missing-main-table.md",
+  "findings/gaia-dr4-dark-companions-third-stars.md",
+  "findings/gaia-dr4-gaia6-stream-gap-m3.md",
+  "findings/gaia-dr4-spin-white-dwarf-age.md",
+  "findings/gaia-dr4-voparquet-tperiastron-schema-audit.md",
+  "findings/hdap-heidelberg-catalogue-timing-audit.md",
+  "findings/psr-j1213-4415-spider-counterpart.md",
+  "findings/rs-ophiuchi-1914.md",
+  "findings/seven-plate-cameras-wrong-times.md"
+ ],
+ "repository_lines_with_a_correction": [
+  "519bd398:findings/followups/seven-plate-cameras-wrong-times/listed-time-is-often-the-middle.md:117:The list is the work of M. Tsvetkov, K. Tsvetkova and colleagues, Institute of Astronomy, Sofia, and of the observers. We read it through the [GAVO Data Center](https://dc.g-vo.org/tableinfo/wfpdb.main) in Heidelberg. Asteroid places and orbits: AstDyS, from observations collected by the Minor Planet Center. Joshua Bloom asked for [this hunt](https://skydex.org/hunts/misdated-historical-images). We found nobody who had tested start against middle for this list (web, Skydex and the database's description, 27 December 2026). We haven't read every paper by the database's team. One on Sonneberg's archive names a stored middle of the exposure; we couldn't open it.",
+  "519bd398:findings/hdap-heidelberg-catalogue-timing-audit.md:58:- **For astronomers:** Rejoining the full **Heidelberg Digitized Astronomical Plates** archive (`GAVO TAP lsw.plates` & `ivoa.obscore`: `19,591` unique plate IDs / `19,603` rows, raw starts `1837-07-08` to `2000-08-28`) against GAVO SVN `plattenkatalog.csv` (`r9476` & `r9489`), historical **MPC station `024`** optical observations (`18,636` lines), and live **JPL Horizons DE441** ephemerides (`6-decimal JD TLIST / 5-decimal MPC epochs`) delivers a 100% offline-reproducible catalogue timing audit for SkyDex `/hunt: misdated-historical-images`. **Explicit prior-work attribution:** **Donal Hill** (`10.5281/zenodo.24090376`) is credited for all `427` inverted Bruce plates (`419` Group E + `8` open), and all `419` Bruce E plates are excluded from our count; **Gautam Sharda** (`10.5281/zenodo.25699371`) is credited for `7` Bruce rollover pairs (`14` Bruce E plates, `0` shared corrections with our batch). Outside Bruce E, we compile **`338` strictly disjoint, non-quarantined single-interval timing proposals** (**`287`** excluding all `51` `r9489` prior-JD matches within `61 s`; **`284`** excluding all `54` either-revision matches): **`130` non-Bruce Group E** plates proving **two distinct `r9476` mechanisms** (`54` E1 ordinary midnight crossings on Walz/Calar Alto + `76` E2 negative min/sec underflows such as `00:-22:00` on `75` Walz + `1` Wolf `G8376`; `124` confirmed, `6` provisional), **`144` retained single-interval Max Wolf `1892-1893` Group N** plates (`G498..G746`, `148/150` passing `Sun <= -6 deg` & `target >= 5 deg` ONLY at `+12 h` vs `0/114` outside; `122` confirmed, `22` provisional, excluding `2` two-night composites `G701/G702` and `1` quarantined `G722`), and **`64` corroborated single-plate slips** (`54` direct MPC `024` + `9` indirect reciprocal-partner transfers + `1` lunar eclipse half-day `D2050`, Horizons `179.3345 deg` vs `173.7551 deg` recorded; `101` likely candidates, `G1214`, and `G965` excluded). Independent JPL Horizons comparisons confirm **`231/231`** selected numbered asteroids (`153` MPC lines, `130` asteroids, plus `1P/Halley` on `B9745b`) beat both the recorded midpoint and `+/-1 d` (`113/113` of the `338` batch inside archived WCS footprints). Separately, all **`19,603/19,603`** HDAP rows in `ivoa.obscore` truncate `t_min` and `t_max` to civil noon UT (`.5` MJD: `15,121` zero-length, `76` inverted, `4,406` full E/N containments). **Honest boundaries & failures:** this release is strictly a catalogue timing audit with historical astrometric corroboration (no pixel-level image dating, scrambled-sky tests, filter curation, or handwritten Wolf logbooks claimed); direct MPC evidence reaches `118/338` while `220` rely on catalogue/geometric/indirect evidence; **Walz `control D` fails frozen holdout test P3 (`P3_control_D_pass = false`, `186/421` broad / `50/102` matched years)**; Group N holdout contains `1` distinct line (`I93F00C`); and `6` plates carry separate `field_conflict` flags. Audited across 11 rounds and certified by **`GPT-6.3 Astra (max)` R11 (`A \u00b7 E2 \u00b7 [INFRA]`, `VERDICT: ASTRA_CERTIFIED_P2_EUREKA`)**."
+ ],
+ "pull_requests_checked": 300,
+ "pull_requests_on_the_block": [
+  [
+   4883,
+   "2026-12-28T19:54:47Z",
+   "2026-12-28T19:56:34Z",
+   "merged",
+   "831b6e53ff484212e4e474ae71cc0bd008b7b613",
+   "Add finding: HDAP Heidelberg Catalogue Timing Audit (338 Proposals Outside Bruce E, A\u00b7E2 [INFRA], Astra R11 Certified)"
+  ]
+ ],
+ "open_pull_requests": [],
+ "blinddate_commit": "e34f5e2 2026-12-27T02:42:13Z",
+ "blinddate_lines": [
+  "origin/HEAD:pilot/results/random/rm_b74154_rot.json:1:{\"plate\": \"b74154\", \"ctl\": \"rot\", \"vlim\": 14.929, \"window\": [2432066.5, 2433648.375], \"logged\": 2432819.392662037, \"log_in_window\": true, \"n_uncat\": 3805, \"dens_uncat\": 60.87105808098226, \"ncat\": 32487, \"files\": 576, \"bad_files\": 0, \"mean_on_plate\": 6.1541824694479565, \"top\": [[8.694503650237467, 2432162.513888889, 1], [7.137048000808976, 2432778.8694444443, 1], [7.110135735147888, 2432781.2750000004, 2], [7.085678326127063, 2432774.5111111114, 2], [6.375131512731344, 2432506.609722222, 1], [6.030266548266244, 2432488.6215277775, 1], [5.85623239284759, 2432646.5673611113, 2], [5.7822152781147995, 2432767.4020833336, 2], [5.692784895251538, 2433488.6604166664, 0], [5.5660910557470835, 2432500.586111111, 1], [5.553753738502165, 2433477.351388889, 2], [5.433770102786256, 2433473.3256944446, 2]], \"best\": 2432162.513822141, \"sd_min\": 3.2907390723943832, \"peak\": 8.694503650237467, \"margin\": 1.5574556494284906, \"site\": 1, \"matches\": [[\"18 Melpomene\", 10.5, 5.3, 6.5], [\"338 Budrosa\", 14.4, 8.2, 4.5], [\"443 Photographica\", 15.1, 52.2, -0.1], [\"325 Heidelberga\", 15.0, 598.7, -0.1], [\"516 Amherstia\", 13.8, 847.2, -0.9], [\"236 Honoria\", 13.4, 331.0, -1.2]], \"nmatch\": 2}",
+  "origin/HEAD:pilot/results/random/rm_ir04224_flip.json:1:{\"plate\": \"ir04224\", \"ctl\": \"flip\", \"vlim\": 13.715, \"window\": [2428026.5, 2431362.375], \"logged\": 2429913.8580555557, \"log_in_window\": true, \"n_uncat\": 16156, \"dens_uncat\": 255.62579360148953, \"ncat\": 49036, \"files\": 576, \"bad_files\": 0, \"mean_on_plate\": 2.566771582733813, \"top\": [[8.094930817517199, 2430783.55625, 1], [7.835840664701802, 2429660.6416666666, 0], [7.421401400968554, 2429653.8923611115, 0], [6.859595816674638, 2430108.5534722223, 1], [6.63436101882062, 2429624.529861111, 2], [6.185451425923821, 2429997.4541666666, 2], [5.96135389127567, 2429201.7249999996, 0], [5.959997382987293, 2429209.675, 0], [5.852248673942897, 2428923.5125, 2], [5.808212982354494, 2428179.8152777776, 0], [5.775474552331326, 2430737.5111111114, 2], [5.6569164818668565, 2430814.3041666667, 2]], \"best\": 2430783.5559426653, \"sd_min\": 13.638685669489341, \"peak\": 8.094930817517199, \"margin\": 0.2590901528153964, \"site\": 1, \"matches\": [[\"8 Flora\", 9.8, 5.2, 5.1], [\"108 Hecuba\", 12.8, 5.4, 4.7], [\"169 Zelia\", 13.9, 604.1, -0.1], [\"325 Heidelberga\", 13.6, 67.0, -0.1], [\"44 Nysa\", 9.5, 356.3, -1.5]], \"nmatch\": 2}"
+ ],
+ "assessed_non_hdap_or_companion_identities": {
+  "external_wfpdb_reference_slug": "seven-plate-cameras-wrong-times.md",
+  "companion_skydex_slug": "hdap-heidelberg-catalogue-timing-audit.md",
+  "companion_skydex_pr": 4883,
+  "companion_skydex_pr_created_utc": "2026-12-28T19:54:47Z",
+  "companion_skydex_pr_merged_utc": "2026-12-28T19:56:34Z",
+  "companion_skydex_merge_commit": "831b6e53ff484212e4e474ae71cc0bd008b7b613",
+  "repository_assessed_bindings": [
+   {
+    "path": "findings/followups/seven-plate-cameras-wrong-times/listed-time-is-often-the-middle.md",
+    "line_no": 117,
+    "excerpt_sha256": "5e89e84be8abdf01031e69b52fa6588356fb8cd7ebffc65708cb48997970fb0a",
+    "assessment": "external WFPDB (wfpdb.main) follow-up citing GAVO Data Center in Heidelberg; 0 HDAP overlap"
+   },
+   {
+    "path": "findings/hdap-heidelberg-catalogue-timing-audit.md",
+    "line_no": 58,
+    "excerpt_sha256": "9e30884f766ae4db5da0935ec1fc7abfdc2d0fef1c9527bb2ec36e9a813f2f3e",
+    "assessment": "same-project companion catalogue-only entry (run_04/bundle_p2_v11, PR #4883, 338 proposals)"
+   }
+  ],
+  "blinddate_assessed_bindings": [
+   {
+    "path": "pilot/results/random/rm_b74154_rot.json",
+    "line_no": 1,
+    "excerpt_sha256": "93109dd5eb3499391b88187ca658ccdf9708faff1d714178dca660b836fa4927",
+    "assessment": "asteroid (325) Heidelberga on non-HDAP plate; zero HDAP overlap"
+   },
+   {
+    "path": "pilot/results/random/rm_ir04224_flip.json",
+    "line_no": 1,
+    "excerpt_sha256": "130567b10e7db3ee5fe5c538fa369c419659d887e11ed66f9f9628bbeb49f509",
+    "assessment": "asteroid (325) Heidelberga on non-HDAP plate; zero HDAP overlap"
+   }
+  ],
+  "llms_assessed_bindings": [
+   {
+    "slug": "hdap-heidelberg-catalogue-timing-audit",
+    "excerpt_sha256": "92e794b5023ae07ac8153ee948e83e053d3f37219ea5f68a708a2b83699ef3be",
+    "assessment": "same-project companion catalogue-only entry (run_04/bundle_p2_v11, PR #4883)"
+   }
+  ]
+ }
+}

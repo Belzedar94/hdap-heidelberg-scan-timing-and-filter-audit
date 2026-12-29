@@ -1,0 +1,1691 @@
+[
+ {
+  "service": "GitHub repositories",
+  "query": "HDAP heidelberg plates",
+  "at": "2026-12-28T09:46:49Z",
+  "hits": 1,
+  "shown": [
+   {
+    "id": "GautamSharda/dasch-pre-sputnik-replication",
+    "title": "Three-archive pre-Sputnik glass-plate audit across Palomar (POSS-I), Harvard (DASCH DR7), and Heidelberg simultaneous twin-tube (HDAP) archi"
+   }
+  ]
+ },
+ {
+  "service": "GitHub repositories",
+  "query": "heidelberg digitized astronomical plates",
+  "at": "2026-12-28T09:46:57Z",
+  "hits": 0,
+  "shown": []
+ },
+ {
+  "service": "GitHub repositories",
+  "query": "lswscans",
+  "at": "2026-12-28T09:47:05Z",
+  "hits": 0,
+  "shown": []
+ },
+ {
+  "service": "GitHub repositories",
+  "query": "misdated plates",
+  "at": "2026-12-28T09:47:12Z",
+  "hits": 0,
+  "shown": []
+ },
+ {
+  "service": "GitHub repositories",
+  "query": "blinddate",
+  "at": "2026-12-28T09:47:21Z",
+  "hits": 118,
+  "shown": [
+   {
+    "id": "chengyi/BlindDateGuideForProgrammer",
+    "title": "\u7a0b\u5e8f\u5458\u76f8\u4eb2\u6307\u5357"
+   },
+   {
+    "id": "shuffle-project/blinddate",
+    "title": ""
+   },
+   {
+    "id": "Nathan-code-development/blinddate",
+    "title": ""
+   },
+   {
+    "id": "Liyulingyue/BlindDateChecker",
+    "title": "\u4e00\u4e2a\u7b80\u5355\u76f8\u4eb2\u5224\u65ad\u5668\uff0c\u7ed9\u5b9a\u4e24\u4e2a\u4eba\u7684\u4fe1\u606f\uff0c\u5224\u65ad\u8fd9\u4e24\u4e2a\u4eba\u662f\u4e0d\u662f\u5408\u9002"
+   },
+   {
+    "id": "yoonhero/laonzena-blinddate",
+    "title": "Blind Date App and AI for school Event Laonzena."
+   },
+   {
+    "id": "storage8023/MyProject",
+    "title": "BlindDate"
+   },
+   {
+    "id": "power4895-web/blindDate",
+    "title": "blindDate"
+   },
+   {
+    "id": "youngsmith0824/blinddate",
+    "title": "blinddate"
+   },
+   {
+    "id": "pconde705/BlindDate",
+    "title": "A communications/dating app built on React-Native"
+   },
+   {
+    "id": "happystorage/my-project",
+    "title": "BlindDate"
+   },
+   {
+    "id": "ameson/blinddate",
+    "title": "blinddate"
+   },
+   {
+    "id": "dating-site-gimbab-team/BlindDateBE",
+    "title": "BlindDate BE"
+   },
+   {
+    "id": "jufeng9318/BlindDate",
+    "title": "BlindDate"
+   },
+   {
+    "id": "rupak1989/blinddate-frontend-angular",
+    "title": "blinddate-frontend-angular"
+   },
+   {
+    "id": "Piyush2004gupta/blinddate1",
+    "title": ""
+   },
+   {
+    "id": "alexanderkustov/blinddate",
+    "title": ""
+   },
+   {
+    "id": "ashu3011/blinddate",
+    "title": "Anonymous log-in to servers using Homomorphic Encryption"
+   },
+   {
+    "id": "profjsb/blinddate",
+    "title": "Color Blind Date++: dating archival sky images from star motions, asteroids and variable stars"
+   },
+   {
+    "id": "jnmacken/blinddate",
+    "title": "Something about chat roulette for dating, removing the personal barriers. Removing your own personal inhibitions."
+   },
+   {
+    "id": "CPH97700/Bookfusion",
+    "title": "Blinddate with a book app"
+   }
+  ]
+ },
+ {
+  "service": "GitHub code",
+  "query": "\"lswscans\"",
+  "at": "2026-12-28T09:47:29Z",
+  "hits": 53,
+  "shown": [
+   {
+    "id": "astropy/pyvo",
+    "title": "docs/dal/index.rst"
+   },
+   {
+    "id": "Starlink/starjava",
+    "title": "vo/src/testcases/uk/ac/starlink/vo/datalink/DatalinkTest.java"
+   },
+   {
+    "id": "postgrespro/pgsphere",
+    "title": "expected/moc.out"
+   },
+   {
+    "id": "Starlink/starlink",
+    "title": "applications/gaia/gaiavo/library/GaiaSIAPServers.vot"
+   },
+   {
+    "id": "postgrespro/pgsphere",
+    "title": "expected/moc_1.out"
+   },
+   {
+    "id": "Starlink/starjava",
+    "title": "vo/src/testcases/uk/ac/starlink/vo/datalink/dl2.vot"
+   },
+   {
+    "id": "hendhd/pyvo_ESCAPE_school",
+    "title": "example1.py"
+   },
+   {
+    "id": "ShrishPremkrishna/harvard-plate-eruptions",
+    "title": "DATA.md"
+   },
+   {
+    "id": "postgrespro/pgsphere",
+    "title": "sql/moc.sql"
+   },
+   {
+    "id": "ChileanVirtualObservatory/vo.chivo.cl",
+    "title": "svcs/outputdef.py"
+   },
+   {
+    "id": "KenWuqianghao/kenwu-lab",
+    "title": "results/ganymed-1898-harvard-plates/THIRD_PARTY.md"
+   },
+   {
+    "id": "python4astronomers/python4astronomers",
+    "title": "source/downloads/image_sources.csv"
+   },
+   {
+    "id": "brianv0/gavo",
+    "title": "BUGS"
+   },
+   {
+    "id": "6/clank-lab",
+    "title": "results/pluto-prediscovery/README.md"
+   },
+   {
+    "id": "6/clank-lab",
+    "title": "results/pluto-prediscovery/recorded/method-a/extra_inputs.py"
+   },
+   {
+    "id": "ferjosem362/Nada-",
+    "title": "docs/dal/index.rst"
+   },
+   {
+    "id": "6/clank-lab",
+    "title": "results/pluto-prediscovery/recorded/method-a/heidelberg_control.py"
+   },
+   {
+    "id": "brianv0/gavo",
+    "title": "gavo/svcs/outputdef.py"
+   },
+   {
+    "id": "cvalenzu/dachs-port",
+    "title": "gavo/svcs/outputdef.py"
+   },
+   {
+    "id": "Cyan4973/public_datasets_collection",
+    "title": "pipeline/cards/gavo_hdap_walz_photographic_plate_scans_u16.md"
+   }
+  ]
+ },
+ {
+  "service": "GitHub code",
+  "query": "\"HDAP\" plates heidelberg",
+  "at": "2026-12-28T09:47:37Z",
+  "hits": 1430,
+  "shown": [
+   {
+    "id": "KenWuqianghao/kenwu-lab",
+    "title": "results/ganymed-1898-harvard-plates/src/hdap.py"
+   },
+   {
+    "id": "KenWuqianghao/kenwu-lab",
+    "title": "results/ganymed-1898-harvard-plates/PROTOCOL.md"
+   },
+   {
+    "id": "KenWuqianghao/kenwu-lab",
+    "title": "results/ganymed-1898-harvard-plates/README.md"
+   },
+   {
+    "id": "KenWuqianghao/kenwu-lab",
+    "title": "results/ganymed-1898-harvard-plates/THIRD_PARTY.md"
+   },
+   {
+    "id": "Cyan4973/public_datasets_collection",
+    "title": "reports/16bit_gavo_hdap_walz_photographic_plate_scans_u16_development_20261009.md"
+   },
+   {
+    "id": "astropy/pyvo",
+    "title": "docs/dal/index.rst"
+   },
+   {
+    "id": "KenWuqianghao/kenwu-lab",
+    "title": "results/ganymed-1898-harvard-plates/checks/README.md"
+   },
+   {
+    "id": "wkerzendorf/test_oag",
+    "title": "h/hdap.json"
+   },
+   {
+    "id": "Cyan4973/public_datasets_collection",
+    "title": "datasets/gavo_hdap_walz_photographic_plate_scans_u16/README.md"
+   },
+   {
+    "id": "KenWuqianghao/kenwu-lab",
+    "title": "results/ganymed-1898-harvard-plates/NUMBERS.md"
+   },
+   {
+    "id": "KenWuqianghao/lab",
+    "title": "papers/ganymed-1898-harvard-plates/index.html"
+   },
+   {
+    "id": "Cyan4973/public_datasets_collection",
+    "title": "datasets/gavo_hdap_walz_photographic_plate_scans_u16/download.sh"
+   },
+   {
+    "id": "KenWuqianghao/kenwu-lab",
+    "title": "results/ganymed-1898-harvard-plates/data/GIT_LOG.txt"
+   },
+   {
+    "id": "ShrishPremkrishna/harvard-plate-eruptions",
+    "title": "DATA.md"
+   },
+   {
+    "id": "beagleboard/linux",
+    "title": "CREDITS"
+   },
+   {
+    "id": "KenWuqianghao/kenwu-lab",
+    "title": "results/ganymed-1898-harvard-plates/src/stamps_1901.py"
+   },
+   {
+    "id": "Asuswrt-Merlin/asuswrt-merlin.ng",
+    "title": "release/src-rt-5.04axhnd.675x/kernel/linux-4.19/CREDITS"
+   },
+   {
+    "id": "6/clank-lab",
+    "title": "results/pluto-prediscovery/THIRD_PARTY.md"
+   },
+   {
+    "id": "alibaba/cloud-kernel",
+    "title": "CREDITS"
+   },
+   {
+    "id": "EOS-team/EOS",
+    "title": "src/RROS/CREDITS"
+   }
+  ]
+ },
+ {
+  "service": "GitHub code",
+  "query": "\"lsw.plates\"",
+  "at": "2026-12-28T09:47:45Z",
+  "hits": 20,
+  "shown": [
+   {
+    "id": "hendhd/ivoa_newcomers",
+    "title": "IVOA_interop/adql_queries.txt"
+   },
+   {
+    "id": "KenWuqianghao/kenwu-lab",
+    "title": "results/ganymed-1898-harvard-plates/THIRD_PARTY.md"
+   },
+   {
+    "id": "KenWuqianghao/kenwu-lab",
+    "title": "results/ganymed-1898-harvard-plates/data/hdap/README"
+   },
+   {
+    "id": "6/clank-lab",
+    "title": "results/pluto-prediscovery/recorded/method-a/extra_inputs.py"
+   },
+   {
+    "id": "hendhd/ivoa_newcomers",
+    "title": "IVOA_interop/newcomers.tex"
+   },
+   {
+    "id": "6/clank-lab",
+    "title": "results/pluto-prediscovery/recorded/method-a/heidelberg_control.py"
+   },
+   {
+    "id": "6/clank-lab",
+    "title": "results/pluto-prediscovery/checks/census.py"
+   },
+   {
+    "id": "Cyan4973/public_datasets_collection",
+    "title": "pipeline/cards/gavo_hdap_walz_photographic_plate_scans_u16.md"
+   },
+   {
+    "id": "6/clank-lab",
+    "title": "results/pluto-prediscovery/recorded/README.md"
+   },
+   {
+    "id": "KenWuqianghao/kenwu-lab",
+    "title": "results/ganymed-1898-harvard-plates/src/hdap_cover.py"
+   },
+   {
+    "id": "hendhd/ivoa_newcomers",
+    "title": "IVOA_interop/fallback_tables/short_datalink"
+   },
+   {
+    "id": "Cyan4973/public_datasets_collection",
+    "title": "datasets/gavo_hdap_walz_photographic_plate_scans_u16/discover.sh"
+   },
+   {
+    "id": "Cyan4973/public_datasets_collection",
+    "title": "datasets/gavo_hdap_walz_photographic_plate_scans_u16/README.md"
+   },
+   {
+    "id": "6/clank-lab",
+    "title": "results/pluto-prediscovery/recorded/method-a/heidelberg1909_inputs.py"
+   },
+   {
+    "id": "KenWuqianghao/kenwu-lab",
+    "title": "results/ganymed-1898-harvard-plates/paper/paper.tex"
+   },
+   {
+    "id": "Cyan4973/public_datasets_collection",
+    "title": "datasets/gavo_hdap_walz_photographic_plate_scans_u16/scripts/discover.py"
+   },
+   {
+    "id": "Cyan4973/public_datasets_collection",
+    "title": "reports/16bit_gavo_hdap_walz_photographic_plate_scans_u16_development_20261009.md"
+   },
+   {
+    "id": "Cyan4973/public_datasets_collection",
+    "title": "datasets/gavo_hdap_walz_photographic_plate_scans_u16/manifest.toml"
+   },
+   {
+    "id": "brianv0/gavo",
+    "title": "tests/adqltest.py"
+   },
+   {
+    "id": "cvalenzu/dachs-port",
+    "title": "tests/adqltest.py"
+   }
+  ]
+ },
+ {
+  "service": "GitHub code",
+  "query": "\"plattenkatalog\"",
+  "at": "2026-12-28T09:47:53Z",
+  "hits": 23,
+  "shown": [
+   {
+    "id": "artfox1985/mosaic-AI",
+    "title": "evaluations/night_run_20260902.md"
+   },
+   {
+    "id": "davidgoebel75/callers-caddy",
+    "title": "src/migration/sqview_file_match.py"
+   },
+   {
+    "id": "davidgoebel75/callers-caddy",
+    "title": "src/migration/migrate.py"
+   },
+   {
+    "id": "Lowperformence/Alterverse",
+    "title": "Tools/BrakkArmor/build_catalogue.py"
+   },
+   {
+    "id": "zs-soft-2/music-collection",
+    "title": "libs/core/i18n/assets/i18n/de.json"
+   },
+   {
+    "id": "Gjusev/note-lm",
+    "title": "eval/docling-proto/corpus/generate_corpus.py"
+   },
+   {
+    "id": "Gjusev/note-lm",
+    "title": "eval/docling-proto-v2/results/curated_docs/sc-observatorium-notiz.docling.json"
+   },
+   {
+    "id": "Gjusev/note-lm",
+    "title": "eval/docling-proto/corpus/manifest.json"
+   },
+   {
+    "id": "x3n0n10/stream-share-suite",
+    "title": "web/src/locales/de/translation.json"
+   },
+   {
+    "id": "Gjusev/note-lm",
+    "title": "eval/docling-proto/results/grades.json"
+   },
+   {
+    "id": "Gjusev/note-lm",
+    "title": "eval/docling-proto-v2/results/quality_grades.json"
+   },
+   {
+    "id": "Gjusev/note-lm",
+    "title": "eval/docling-proto-v2/corpus/manifest_ext_synth.json"
+   },
+   {
+    "id": "Gjusev/note-lm",
+    "title": "eval/docling-proto-v2/results/region_iou.json"
+   },
+   {
+    "id": "Gjusev/note-lm",
+    "title": "eval/docling-proto/results/corpus_check/manifest.json"
+   },
+   {
+    "id": "Gjusev/note-lm",
+    "title": "eval/docling-proto/results/baseline_results.json"
+   },
+   {
+    "id": "Gjusev/note-lm",
+    "title": "eval/docling-proto-v2/results/curated_run.json"
+   },
+   {
+    "id": "Gjusev/note-lm",
+    "title": "eval/docling-proto/results/docling_results_run2.json"
+   },
+   {
+    "id": "Gjusev/note-lm",
+    "title": "eval/docling-proto/results/docling_results_run1.json"
+   },
+   {
+    "id": "Gjusev/note-lm",
+    "title": "eval/docling-proto/results/docling_docs/sc-observatorium-notiz.docling.json"
+   },
+   {
+    "id": "Gjusev/note-lm",
+    "title": "eval/docling-proto/results/docling_docs_run1/sc-observatorium-notiz.docling.json"
+   }
+  ]
+ },
+ {
+  "service": "GitHub issues",
+  "query": "HDAP plates date",
+  "at": "2026-12-28T09:48:00Z",
+  "hits": 2,
+  "shown": [
+   {
+    "id": "https://github.com/GautamSharda/dasch-pre-sputnik-replication/pull/2",
+    "title": "[Draft Proposal] v2 Scientific Audit: Audited Palomar Timestamps, Full-Catalog VASCO-ML Reanalysis, HDAP/DASCH Verification, and Regression "
+   },
+   {
+    "id": "https://github.com/KenWuqianghao/kenwu-lab/pull/22",
+    "title": "results: (1036) Ganymed on Harvard plates of 1898, 26 years before its discovery, and a candidate image of (624) Hektor from 1901"
+   }
+  ]
+ },
+ {
+  "service": "GitHub issues",
+  "query": "heidelberg plates wrong time",
+  "at": "2026-12-28T09:48:09Z",
+  "hits": 25,
+  "shown": [
+   {
+    "id": "https://github.com/sky-map-team/stardroid/pull/1397",
+    "title": "docs: Bode scan spike (S1) for constellation art"
+   },
+   {
+    "id": "https://github.com/TheLaughingGod1986/history-of-science/pull/180",
+    "title": "HOS desk - Claude \u2194 Grok (never merge)"
+   },
+   {
+    "id": "https://github.com/EpiLogos/archetypal-earth/issues/6",
+    "title": "Find the open sources for cult places, syncretisms and plates"
+   },
+   {
+    "id": "https://github.com/Embassy-of-the-Free-Mind/sourcelibrary-v2/issues/5660",
+    "title": "A standing GPU box (Hetzner GEX45, \u20ac214/mo): what it would run - 10.5M-page OCR backlog, and the eval that decides Latin"
+   },
+   {
+    "id": "https://github.com/elaraai/east-workspace/pull/1680",
+    "title": "The functions and Plan epics, and the box rows: one PR for the final review (#1623, #1544, #1638)"
+   },
+   {
+    "id": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/297",
+    "title": "Stream: Tech Table - remote Antigravity team (breaking, audits, bounded drafts)"
+   },
+   {
+    "id": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/242",
+    "title": "Stream: Scene Shop - remote ChatGPT team (inventory and building work)"
+   },
+   {
+    "id": "https://github.com/TauCetiProject/TauCetiReviewSite/issues/1",
+    "title": "Mark many declarations at once"
+   },
+   {
+    "id": "https://github.com/milonmaze/privacy-terms-observatory-beta/issues/34",
+    "title": "www.redditgifts.com"
+   },
+   {
+    "id": "https://github.com/FranklinMburu/Autonomous-content-studio/issues/270",
+    "title": "Polish needed: Why Bunsen Hid His Flame"
+   },
+   {
+    "id": "https://github.com/FranklinMburu/Autonomous-content-studio/issues/269",
+    "title": "Polish needed: Why Bunsen Hid His Flame"
+   },
+   {
+    "id": "https://github.com/facebookresearch/LAMA/issues/51",
+    "title": "\ud83d\udc1bBug for common_vocab"
+   },
+   {
+    "id": "https://github.com/cs-util-com/location-based-webxr/pull/273",
+    "title": "R480 - geo-events: store state, a time picker, a benchmark, and the reach gate"
+   },
+   {
+    "id": "https://github.com/cs-util-com/location-based-webxr/pull/272",
+    "title": "R479 - e2e shared-page area closed, and a wall-clock budget for the OSM demo gate"
+   },
+   {
+    "id": "https://github.com/steffenlem/c3pred/pull/509",
+    "title": "Pin biopython to latest version 1.83"
+   },
+   {
+    "id": "https://github.com/steffenlem/c3pred/pull/504",
+    "title": "Pin biopython to latest version 1.82"
+   },
+   {
+    "id": "https://github.com/steffenlem/c3pred/pull/411",
+    "title": "Pin biopython to latest version 1.81"
+   },
+   {
+    "id": "https://github.com/steffenlem/c3pred/pull/357",
+    "title": "Pin biopython to latest version 1.80"
+   },
+   {
+    "id": "https://github.com/steffenlem/c3pred/pull/223",
+    "title": "Pin biopython to latest version 1.79"
+   },
+   {
+    "id": "https://github.com/cs-util-com/location-based-webxr/pull/271",
+    "title": "R478 - OSM demo e2e: serial gate, spec split, shared page"
+   }
+  ]
+ },
+ {
+  "service": "GitHub issues",
+  "query": "lswscans endTime",
+  "at": "2026-12-28T09:48:17Z",
+  "hits": 1,
+  "shown": [
+   {
+    "id": "https://github.com/astropy/pyvo/pull/669",
+    "title": "[Issue 668] [SIA2 service] check existence of standardid"
+   }
+  ]
+ },
+ {
+  "service": "GitHub issues",
+  "query": "HDAP filter emulsion",
+  "at": "2026-12-28T09:48:24Z",
+  "hits": 0,
+  "shown": []
+ },
+ {
+  "service": "GitHub issues",
+  "query": "heidelberg plates filter observer",
+  "at": "2026-12-28T09:48:33Z",
+  "hits": 4,
+  "shown": [
+   {
+    "id": "https://github.com/facebookresearch/LAMA/issues/51",
+    "title": "\ud83d\udc1bBug for common_vocab"
+   },
+   {
+    "id": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/297",
+    "title": "Stream: Tech Table - remote Antigravity team (breaking, audits, bounded drafts)"
+   },
+   {
+    "id": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/242",
+    "title": "Stream: Scene Shop - remote ChatGPT team (inventory and building work)"
+   },
+   {
+    "id": "https://github.com/cs-util-com/location-based-webxr/pull/254",
+    "title": "R458"
+   }
+  ]
+ },
+ {
+  "service": "Zenodo records",
+  "query": "Heidelberg Digitized Astronomical Plates",
+  "at": "2026-12-28T09:49:00Z",
+  "hits": 75442,
+  "shown": [
+   {
+    "id": 24090376,
+    "title": "Do flashes on simultaneous Heidelberg plates avoid Earth's shadow? Pre-registered analysis code and settings",
+    "date": "2026-11-09"
+   },
+   {
+    "id": 15620802,
+    "title": "A Plate in Her Hand",
+    "date": "2025-06-09"
+   },
+   {
+    "id": 17231516,
+    "title": "Astronomical Photographic Plates: More than a Century of Service",
+    "date": "2025-06-12"
+   },
+   {
+    "id": 22299885,
+    "title": "Data structure and method documentation for \"The Agentic Gap: Organizational Inhibitors of Agentic AI in Service-Sector Organizations",
+    "date": "2026-09-03"
+   },
+   {
+    "id": 4837676,
+    "title": "Embracing the Crowd - People-powered Research to Preserve the History of Astronomy",
+    "date": "2021-05-28"
+   },
+   {
+    "id": 20192962,
+    "title": "Heavy Element Abundances of Heavy-Element Enhanced Stars from the Four-hundred Very Metal-Poor Stars Studied with LAMOST and Subaru",
+    "date": "2026-05-15"
+   },
+   {
+    "id": 6593656,
+    "title": "New professional development offerings from the iDigBio Digitization Academy.",
+    "date": "2022-06-05"
+   },
+   {
+    "id": 21131017,
+    "title": "RACCOONS: Data Management Library for High-Performance Astrometric Reduction Pipelines",
+    "date": "2026-07-01"
+   },
+   {
+    "id": 19818367,
+    "title": "Underlying data for the paper \"Efficient black hole seed formation in low metallicity and dense stellar clusters with implications for JWST ",
+    "date": "2025-12-16"
+   },
+   {
+    "id": 15283075,
+    "title": "Underlying data for the paper: Rapid formation of a very massive star $>50000 \\mathrm{M}_{\\odot}$ and subsequently an IMBH from runaway coll",
+    "date": "2025-04-25"
+   },
+   {
+    "id": 20427462,
+    "title": "Universal correlations for supernova explosions of single and binary-stripped stars",
+    "date": "2026-12-22"
+   },
+   {
+    "id": 580772,
+    "title": "HCO Logbook Collection Item Lists (Project PHAEDRA)",
+    "date": "2017-05-17"
+   },
+   {
+    "id": 21113609,
+    "title": "Numbering the Women Who Numbered the Stars",
+    "date": "2026-06-16"
+   },
+   {
+    "id": 16329739,
+    "title": "Atlas Catal\u00e3o 1375, T\u00e1bua 2: textos e lun\u00e1rio / 1375 Catalan Atlas, Plate 2: Texts and Lunarium",
+    "date": "2025-08-15"
+   },
+   {
+    "id": 23677262,
+    "title": "POSS Transients Re-examined: a re-analysis of the VASCO POSS-I transient results",
+    "date": "2026-10-26"
+   },
+   {
+    "id": 4889202,
+    "title": "Fragile Heritage - historical glass plate negatives at the Astronomical Observatory of Palermo",
+    "date": "2021-06-01"
+   },
+   {
+    "id": 7585563,
+    "title": "Impact of Convection on the structure of M-dwarf atmospheres",
+    "date": "2023-01-30"
+   },
+   {
+    "id": 1427251,
+    "title": "Studien \u00fcber die s. g. aromatischen S\u00e4uren",
+    "date": "1866-01-01"
+   },
+   {
+    "id": 2028926,
+    "title": "Zur Pathologie der quergestreiften Muskeln",
+    "date": "1878-01-01"
+   },
+   {
+    "id": 23414799,
+    "title": "Plate-YOLO: An End-to-End Object Detection Framework for Robust Astrometric Registration of Historical Plates",
+    "date": "2026-10-16"
+   },
+   {
+    "id": 13839128,
+    "title": "Revisiting the Spectral Evolution of \u03bc Centauri: Insights from Historical Data Digitized by the ReTrOH Project",
+    "date": "2024-06-24"
+   },
+   {
+    "id": 117997,
+    "title": "Validation data set for automatic blood vessel segmentation in colorectal cancer histology (IHC)",
+    "date": "2016-05-29"
+   },
+   {
+    "id": 5595833,
+    "title": "Convection in M-type dwarfs: predictions from 3D hydrodynamical model atmospheres",
+    "date": "2021-10-24"
+   },
+   {
+    "id": 13681523,
+    "title": "GPU Spectrometer for the Total Power Array",
+    "date": "2024-09-04"
+   },
+   {
+    "id": 2334708,
+    "title": "Metal Colloids-Their Increasing Importance as Remedial Agents",
+    "date": "1914-06-01"
+   }
+  ]
+ },
+ {
+  "service": "Zenodo records",
+  "query": "HDAP plates time",
+  "at": "2026-12-28T09:49:12Z",
+  "hits": 525204,
+  "shown": [
+   {
+    "id": 17850837,
+    "title": "The Wisconsin HIV Drug Assistance Program: A Cost-Benefit Analysis",
+    "date": "2025-12-21"
+   },
+   {
+    "id": 5237344,
+    "title": "Barriers to restoration: Pollution alters nurse effects for an ecosystem engineer",
+    "date": "2021-08-23"
+   },
+   {
+    "id": 21483179,
+    "title": "A comparative MRI-based study of ResNet-152 and novel deep learning approaches for early Alzheimer's disease classification",
+    "date": "2026-04-01"
+   },
+   {
+    "id": 2148458,
+    "title": "2. D escriptions of B utterflies from the C ollections of A. R.W allace and W. C. H ewitson .",
+    "date": "1862-01-01"
+   },
+   {
+    "id": 3967850,
+    "title": "EU License Plates Images",
+    "date": "2020-07-30"
+   },
+   {
+    "id": 25532601,
+    "title": "FARMWISE Visual Decision Support System: Agricultural Climate Risk and Innovation Assessment",
+    "date": "2026-12-01"
+   },
+   {
+    "id": 25532185,
+    "title": "FARMWISE: AI Policy Designer From Climate Risk to Policy Proposals for the Agricultural Sector and Farming",
+    "date": "2026-12-01"
+   },
+   {
+    "id": 7180007,
+    "title": "Optimal preventive maintenance interval model with time value of money consideration",
+    "date": "2022-08-30"
+   },
+   {
+    "id": 10958658,
+    "title": "Aerial photos and colony counts of nesting colonial waterbirds in the Columbia River Basin, 2023",
+    "date": "2024-04-11"
+   },
+   {
+    "id": 10934135,
+    "title": "Aerial photos and colony counts of nesting colonial waterbirds in the Columbia River Basin, 2023",
+    "date": "2024-04-11"
+   },
+   {
+    "id": 15103513,
+    "title": "Aerial photos and colony counts of nesting colonial waterbirds in the Columbia River Basin, 2024",
+    "date": "2025-04-16"
+   },
+   {
+    "id": 23378217,
+    "title": "Aerial photos and colony counts of nesting colonial waterbirds in the Columbia River Basin, 2025",
+    "date": "2026-11-10"
+   },
+   {
+    "id": 10100564,
+    "title": "A Benchmark for Early Time-Series Classification (Extended Abstract)",
+    "date": "2023-09"
+   },
+   {
+    "id": 11193424,
+    "title": "Minimally Invasive Percutaneous Plate Osteosynthesis (MIPPO) Technique with Locking Compression Plates for the Treatment of Distal Tibial Fr",
+    "date": "2023-12-30"
+   },
+   {
+    "id": 8065182,
+    "title": "Figure 1 in New asterinid seastars from the western Pacific Ocean (Echinodermata: Asteroidea)",
+    "date": "2017-12-31"
+   },
+   {
+    "id": 11191527,
+    "title": "Proper Waste Disposal of Laboratory Wastes in Schools",
+    "date": "2022"
+   },
+   {
+    "id": 11193852,
+    "title": "Minimally Invasive Percutaneous Plate Osteosynthesis (MIPPO) Technique with Locking Compression Plates for the Treatment of Distal Tibial Fr",
+    "date": "2023-12-30"
+   },
+   {
+    "id": 14940302,
+    "title": "2024 Pacific flyway region Caspian tern (Hydroprogne caspia) colony surveys - aerial photos and colony count data",
+    "date": "2025-03-18"
+   },
+   {
+    "id": 10812725,
+    "title": "RIMES, complete",
+    "date": "2024-03-13"
+   },
+   {
+    "id": 4518843,
+    "title": "Coq proof for paper \"A residual service curve of rate-latency server used by sporadic flows computable in quadratic time for network calculu",
+    "date": "2021-02-08"
+   },
+   {
+    "id": 4734308,
+    "title": "Artifact for paper \"A residual service curve of rate-latency server used by sporadic flows computable in quadratic time for network calculus",
+    "date": "2021-05-03"
+   },
+   {
+    "id": 4985856,
+    "title": "Data from: Black Queen evolution and trophic interactions determine plasmid survival after the disruption of conjugation network",
+    "date": "2019-08-09"
+   },
+   {
+    "id": 8065196,
+    "title": "Figure 7 in New asterinid seastars from the western Pacific Ocean (Echinodermata: Asteroidea)",
+    "date": "2017-12-31"
+   },
+   {
+    "id": 15106018,
+    "title": "Badi Kh\u0101tu (\u092c\u0921\u093c\u0940 \u0916\u093e\u091f\u0942), Rajasthan. Sh\u0101h\u012b masjid, exterior, qibla wall.",
+    "date": "2025-03-29"
+   },
+   {
+    "id": 5013887,
+    "title": "Data from: When phenotypes do not match genotypes - unexpected phenotypic diversity and potential environmental constraints in Icelandic sti",
+    "date": "2012-02-27"
+   }
+  ]
+ },
+ {
+  "service": "Zenodo records",
+  "query": "Heidelberg plates wrong date",
+  "at": "2026-12-28T09:50:38Z",
+  "hits": 211398,
+  "shown": [
+   {
+    "id": 24779483,
+    "title": "CTD profiles Argolikos and Myrtton Basins",
+    "date": "2021-12-07"
+   },
+   {
+    "id": 24090376,
+    "title": "Do flashes on simultaneous Heidelberg plates avoid Earth's shadow? Pre-registered analysis code and settings",
+    "date": "2026-11-09"
+   },
+   {
+    "id": 16668479,
+    "title": "wrong/ctrl: v1.0",
+    "date": "2025-08-01"
+   },
+   {
+    "id": 1559189,
+    "title": "The Constitutional Development of Canada: A Lecture Delivered before the Society March 22, 1918",
+    "date": "1918-01-01"
+   },
+   {
+    "id": 1427251,
+    "title": "Studien \u00fcber die s. g. aromatischen S\u00e4uren",
+    "date": "1866-01-01"
+   },
+   {
+    "id": 2028926,
+    "title": "Zur Pathologie der quergestreiften Muskeln",
+    "date": "1878-01-01"
+   },
+   {
+    "id": 1555327,
+    "title": "Reviews Of Books",
+    "date": "1921-01-01"
+   },
+   {
+    "id": 1546340,
+    "title": "Democracy in Canada",
+    "date": "1921-12-01"
+   },
+   {
+    "id": 2334708,
+    "title": "Metal Colloids-Their Increasing Importance as Remedial Agents",
+    "date": "1914-06-01"
+   },
+   {
+    "id": 11351748,
+    "title": "Report on Sharing Research Infrastructure",
+    "date": "2024-05-06"
+   },
+   {
+    "id": 7917823,
+    "title": "Heliophanus (Heliocapensis) aberdarensis : Wesolowska 1986",
+    "date": "2013-05-20"
+   },
+   {
+    "id": 10426086,
+    "title": "Kalanchoe latisepala , Brown 1908",
+    "date": "2023-12-21"
+   },
+   {
+    "id": 16581121,
+    "title": "Heidelberg",
+    "date": "1908-10-01"
+   },
+   {
+    "id": 1963812,
+    "title": "Unusual Injury to the Elbow-Joint",
+    "date": "1872-10-01"
+   },
+   {
+    "id": 2379827,
+    "title": "The Microscopic Examination Of Ointments**Read before the Pennsylvania Pharmaceutical Association, June, 1913.",
+    "date": "1913-09-01"
+   },
+   {
+    "id": 17214042,
+    "title": "Effet de la corruption sur le d\u00e9veloppement financier au Togo",
+    "date": "2025-09-15"
+   },
+   {
+    "id": 1657084,
+    "title": "A Case of Doubtful Pregnancy.",
+    "date": "1861-12-01"
+   },
+   {
+    "id": 1294460,
+    "title": "An Integrative Approach to Rehousing the Herpetology Collection",
+    "date": "2018-06-13"
+   },
+   {
+    "id": 6333987,
+    "title": "Towards a high-level audio framework for video retrieval combining conceptual descriptions and fully-automated processes",
+    "date": "2005-11-13"
+   },
+   {
+    "id": 5082857,
+    "title": "Mammalia",
+    "date": "2014-05-14"
+   },
+   {
+    "id": 2148458,
+    "title": "2. D escriptions of B utterflies from the C ollections of A. R.W allace and W. C. H ewitson .",
+    "date": "1862-01-01"
+   },
+   {
+    "id": 3967850,
+    "title": "EU License Plates Images",
+    "date": "2020-07-30"
+   },
+   {
+    "id": 18819256,
+    "title": "Effet des Partenariats Public-Priv\u00e9 sur le D\u00e9veloppement Humain en Afrique Subsaharienne : Une Analyse dans le Cadre des ODD",
+    "date": "2026-02-28"
+   },
+   {
+    "id": 5056299,
+    "title": "Platylaelaps latus",
+    "date": "2014-03-12"
+   },
+   {
+    "id": 7838365,
+    "title": "Leptestheria chalukyae Padhye & Kulkarni & Pagni & Rabet 2023, sp. nov.",
+    "date": "2023-04-13"
+   }
+  ]
+ },
+ {
+  "service": "Zenodo records",
+  "query": "misdated photographic plates",
+  "at": "2026-12-28T09:50:52Z",
+  "hits": 54941,
+  "shown": [
+   {
+    "id": 6609580,
+    "title": "THE SENSITISATION SPECTRA OF CERTAIN CYANINE  DYES DERIVED FROM a-PICOLINE.",
+    "date": "1941-12-31"
+   },
+   {
+    "id": 3360542,
+    "title": "\u00dcber die Lichteinwirkung auf photographische Platten",
+    "date": "1907-01-01"
+   },
+   {
+    "id": 2040166,
+    "title": "Photographic Dry Plates",
+    "date": "1892-10-20"
+   },
+   {
+    "id": 17231516,
+    "title": "Astronomical Photographic Plates: More than a Century of Service",
+    "date": "2025-06-12"
+   },
+   {
+    "id": 2101699,
+    "title": "Photographic Dry Plates",
+    "date": "1892-11-03"
+   },
+   {
+    "id": 2005663,
+    "title": "Color-sensitive photographic plates",
+    "date": "1886-07-01"
+   },
+   {
+    "id": 23511183,
+    "title": "Making spectral plate data more FAIR in ADS/SciX",
+    "date": "2026-10-20"
+   },
+   {
+    "id": 1855973,
+    "title": "Phosphorescence of Photographic Plates",
+    "date": "1904-02-04"
+   },
+   {
+    "id": 1578472,
+    "title": "Phosphorescence of Photographic Plates",
+    "date": "1904-01-14"
+   },
+   {
+    "id": 1599250,
+    "title": "Phosphorescence of Photographic Plates",
+    "date": "1904-02-18"
+   },
+   {
+    "id": 1963032,
+    "title": "Phosphorescence of Photographic Plates",
+    "date": "1904-01-28"
+   },
+   {
+    "id": 2100257,
+    "title": "Phosphorescence of Photographic Plates",
+    "date": "1904-01-28"
+   },
+   {
+    "id": 2065322,
+    "title": "Phosphorescence of Photographic Plates",
+    "date": "1904-01-21"
+   },
+   {
+    "id": 2087649,
+    "title": "Electrical Impressions on Photographic Plates",
+    "date": "1898-05-12"
+   },
+   {
+    "id": 1770652,
+    "title": "Printed Matter and Photographic Plates",
+    "date": "1898-06-09"
+   },
+   {
+    "id": 1650665,
+    "title": "Printer's Ink and Photographic Plates",
+    "date": "1898-05-26"
+   },
+   {
+    "id": 1587752,
+    "title": "Action of Metals on Photographic Plates",
+    "date": "1904-08-25"
+   },
+   {
+    "id": 1880753,
+    "title": "The Testing of Photographic Dry Plates",
+    "date": "1905-09-30"
+   },
+   {
+    "id": 6602491,
+    "title": "THE CYANINE DYES OF THE PYRIDINE SERIES. PART III.",
+    "date": "1942-12-31"
+   },
+   {
+    "id": 25361139,
+    "title": "The World's Spectrographic Plate Archives:  A Century of Stellar Spectroscopy Waiting to Be Rediscovered",
+    "date": "2026-12-18"
+   },
+   {
+    "id": 1582846,
+    "title": "Properties of Photographic Plates Exposed to Light",
+    "date": "1905-09-14"
+   },
+   {
+    "id": 1949900,
+    "title": "Effects of Electrical Discharge on Photographic Plates",
+    "date": "1897-04-22"
+   },
+   {
+    "id": 1562688,
+    "title": "The behaviour of photographic plates to X-rays",
+    "date": "1919-01-01"
+   },
+   {
+    "id": 16684731,
+    "title": "The sensitiveness of photographic plates to X-rays",
+    "date": "1919"
+   },
+   {
+    "id": 14762016,
+    "title": "D1.5 Technical progress report 3",
+    "date": "2025-01-29"
+   }
+  ]
+ },
+ {
+  "service": "Zenodo records",
+  "query": "HDAP plates wrong filter",
+  "at": "2026-12-28T09:51:07Z",
+  "hits": 88046,
+  "shown": [
+   {
+    "id": 16668479,
+    "title": "wrong/ctrl: v1.0",
+    "date": "2025-08-01"
+   },
+   {
+    "id": 17850837,
+    "title": "The Wisconsin HIV Drug Assistance Program: A Cost-Benefit Analysis",
+    "date": "2025-12-21"
+   },
+   {
+    "id": 7461535,
+    "title": "FIGURE 14 in Anatomical redescription of Aplysia (Aplysia) nigra and Aplysia (Varria) inca (Mollusca: Heterobranchia) with comments on Aplys",
+    "date": "2022-12-20"
+   },
+   {
+    "id": 7461571,
+    "title": "FIGURE 30 in Anatomical redescription of Aplysia (Aplysia) nigra and Aplysia (Varria) inca (Mollusca: Heterobranchia) with comments on Aplys",
+    "date": "2022-12-20"
+   },
+   {
+    "id": 1559189,
+    "title": "The Constitutional Development of Canada: A Lecture Delivered before the Society March 22, 1918",
+    "date": "1918-01-01"
+   },
+   {
+    "id": 1555327,
+    "title": "Reviews Of Books",
+    "date": "1921-01-01"
+   },
+   {
+    "id": 1546340,
+    "title": "Democracy in Canada",
+    "date": "1921-12-01"
+   },
+   {
+    "id": 2521778,
+    "title": "A practical definition of character.",
+    "date": "1922-01-01"
+   },
+   {
+    "id": 1304173,
+    "title": "AGINFRA PLUS D6.2 - Scientific Workflow Generation",
+    "date": "2017-12-22"
+   },
+   {
+    "id": 14661324,
+    "title": "FIGURE 8 in Unveiling the histology and anatomy of the lungfish Chaoceratodus portezuelensis (Sarcopterygii: Dipnoi) from the Portezuelo and",
+    "date": "2024-12-31"
+   },
+   {
+    "id": 6336612,
+    "title": "Bloom filter variants for multiple sets: a comparative assessment",
+    "date": "2022-02-28"
+   },
+   {
+    "id": 5175982,
+    "title": "MILESTONE M-WP5.1 \"KNOWLEDGE-PLATFORM OPERATIONAL\"",
+    "date": "2021-08-10"
+   },
+   {
+    "id": 17567,
+    "title": "High-throughput Hisx6-tagged protein purification",
+    "date": "2015-05-13"
+   },
+   {
+    "id": 4030186,
+    "title": "An Image Enhancement Approach to Achieve High Speed using Adaptive Modified Bilateral Filter for Satellite Images using FPGA",
+    "date": "2017-12-01"
+   },
+   {
+    "id": 4630799,
+    "title": "Nat\u00fcrlich! Sch\u00f6n normale M\u00e4nnerk\u00f6rper: Begehren, Fitness und M\u00e4nnlichkeit",
+    "date": "2012-01-01"
+   },
+   {
+    "id": 2148458,
+    "title": "2. D escriptions of B utterflies from the C ollections of A. R.W allace and W. C. H ewitson .",
+    "date": "1862-01-01"
+   },
+   {
+    "id": 8282667,
+    "title": "Allelopathic Effect of Extracts of Pomegranate (Punica granatum), Eucalyptus (Eucalyptus spp.) and Noni (Morinda citrifolia) on Germination ",
+    "date": "2018-12-31"
+   },
+   {
+    "id": 3967850,
+    "title": "EU License Plates Images",
+    "date": "2020-07-30"
+   },
+   {
+    "id": 11191023,
+    "title": "C2C12 and THP1 images Brightfield and Hoechst",
+    "date": "2024-05-14"
+   },
+   {
+    "id": 25532601,
+    "title": "FARMWISE Visual Decision Support System: Agricultural Climate Risk and Innovation Assessment",
+    "date": "2026-12-01"
+   },
+   {
+    "id": 25532185,
+    "title": "FARMWISE: AI Policy Designer From Climate Risk to Policy Proposals for the Agricultural Sector and Farming",
+    "date": "2026-12-01"
+   },
+   {
+    "id": 21691033,
+    "title": "An Efficient Method for License Plate Detection and Recognition using OCR",
+    "date": "2019-06-30"
+   },
+   {
+    "id": 5062531,
+    "title": "Deliverable JIP1-4.1 Two internal training workshops for ORION partners",
+    "date": "2018-12-31"
+   },
+   {
+    "id": 1507721,
+    "title": "AGINFRA PLUS D6.3 - Food Safety Risk Assessment Community-Centred Assessment Plan",
+    "date": "2018-10-19"
+   },
+   {
+    "id": 5062523,
+    "title": "Deliverable JIP1-4.2 Draft on Sustainability Roadmap",
+    "date": "2019-06-30"
+   }
+  ]
+ },
+ {
+  "service": "Zenodo records",
+  "query": "photographic plate archive filter emulsion wrong metadata",
+  "at": "2026-12-28T09:52:36Z",
+  "hits": 417533,
+  "shown": [
+   {
+    "id": 3781535,
+    "title": "Report back from the DDI Qualitative Working Group",
+    "date": "2011-06-01"
+   },
+   {
+    "id": 14283642,
+    "title": "Photographs by Robert Breitinger",
+    "date": "2018-10-09"
+   },
+   {
+    "id": 2326606,
+    "title": "The Photographic Plate VIII",
+    "date": "1911-01-01"
+   },
+   {
+    "id": 2272192,
+    "title": "The Photographic Plate IV",
+    "date": "1909-01-01"
+   },
+   {
+    "id": 2120508,
+    "title": "The Photographic Plate II",
+    "date": "1909-01-01"
+   },
+   {
+    "id": 2007697,
+    "title": "The Photographic Plate III",
+    "date": "1909-01-01"
+   },
+   {
+    "id": 2001973,
+    "title": "The Photographic Plate VII",
+    "date": "1911-01-01"
+   },
+   {
+    "id": 7517003,
+    "title": "Logbook of astronomical observation of Margherita Hack in Asiago Astrophysical Observatory",
+    "date": "2023-01-09"
+   },
+   {
+    "id": 23511183,
+    "title": "Making spectral plate data more FAIR in ADS/SciX",
+    "date": "2026-10-20"
+   },
+   {
+    "id": 7465042,
+    "title": "European DDI Conference 2022 Training Fair: DDI Tools Demonstrations",
+    "date": "2022-12-20"
+   },
+   {
+    "id": 3780797,
+    "title": "A new CESSDA portal for European research data discovery: progress to date",
+    "date": "2014-06-04"
+   },
+   {
+    "id": 13603,
+    "title": "Autoradiography",
+    "date": "2014-12-30"
+   },
+   {
+    "id": 1517896,
+    "title": "The Orientation of the Grains in a Dried Photographic Emulsion*",
+    "date": "1921-03-01"
+   },
+   {
+    "id": 20632031,
+    "title": "Babelomurex meimiaoae n. sp. from Taiwan, Japan and the Philippines (Mollusca: Gastropoda, Muricidae)",
+    "date": "2019-03"
+   },
+   {
+    "id": 15585258,
+    "title": "Digital Documerica Data: Exploring Environmental Photography from the 1970s",
+    "date": "2025-06-03"
+   },
+   {
+    "id": 25361139,
+    "title": "The World's Spectrographic Plate Archives:  A Century of Stellar Spectroscopy Waiting to Be Rediscovered",
+    "date": "2026-12-18"
+   },
+   {
+    "id": 21292814,
+    "title": "Archivo Fotogr\u00e1fico Lafuente Ferrari (Patrimonio Digital Complutense)",
+    "date": "2026-07-10"
+   },
+   {
+    "id": 14762016,
+    "title": "D1.5 Technical progress report 3",
+    "date": "2025-01-29"
+   },
+   {
+    "id": 16668479,
+    "title": "wrong/ctrl: v1.0",
+    "date": "2025-08-01"
+   },
+   {
+    "id": 5135054,
+    "title": "FIGURE 23 in A checklist of the satyrine genus Erebia (Lepidoptera) (1758-2006)",
+    "date": "2008-10-15"
+   },
+   {
+    "id": 22249054,
+    "title": "Sapienza-BBCD/Odonata-digitization-scripts: Odonata digitization script - Version 1.1",
+    "date": "2026-09-02"
+   },
+   {
+    "id": 24117517,
+    "title": "Re-conectando: el adulto mayor y el archivo fotogr\u00e1fico digital como patrimonio y recurso did\u00e1ctico",
+    "date": "2021-11-07"
+   },
+   {
+    "id": 23153681,
+    "title": "Data and code for \"Sub-diffraction confinement of the optical magnetic field, and the fixed-plane reference that overstates its loss with de",
+    "date": "2026-10-05"
+   },
+   {
+    "id": 1916854,
+    "title": "Action of Wood on a Photographic Plate",
+    "date": "1905-12-14"
+   },
+   {
+    "id": 8186947,
+    "title": "Data and R-code to reproduce analyses in: A Picture is Worth a Thousand Dollars:  A photographic approach to studying color in anoles",
+    "date": "2023-07-26"
+   }
+  ]
+ },
+ {
+  "service": "Zenodo records",
+  "query": "Calar Alto Schmidt plates filter",
+  "at": "2026-12-28T09:52:51Z",
+  "hits": 123079,
+  "shown": [
+   {
+    "id": 14950197,
+    "title": "Calar Alto Tetra ARmed Ifu Survey",
+    "date": "2024-12-17"
+   },
+   {
+    "id": 17224243,
+    "title": "TARSIS. Science Document",
+    "date": "2025-09-29"
+   },
+   {
+    "id": 13640223,
+    "title": "Erysimum bastetanum Lorite",
+    "date": "2015-02-25"
+   },
+   {
+    "id": 59007,
+    "title": "Spectroscopic characterisation of CARMENES target candidates from FEROS, CAFE and HRS high-resolution spectra",
+    "date": "2016-07-28"
+   },
+   {
+    "id": 59005,
+    "title": "Spectroscopic characterisation of CARMENES target candidates from FEROS, CAFE and HRS high-resolution spectra",
+    "date": "2016-07-28"
+   },
+   {
+    "id": 21342279,
+    "title": "L\u00e1m. 75.-Erodium rupicola, a, d-n) Calar Alto, Sierra de los Filabres, Almer\u00eda (MA 468797); b) Castro de Filabres, Almer\u00eda (MA 408826); c) S",
+    "date": "2015-12-31"
+   },
+   {
+    "id": 11538201,
+    "title": "Actebia (Protexarnis) photophila",
+    "date": "2017-01-21"
+   },
+   {
+    "id": 34653,
+    "title": "The daily life of a medium-size Data Centre. The CAB astronomical data center",
+    "date": "2015-12-03"
+   },
+   {
+    "id": 24010881,
+    "title": "Synthetic light curves of pulsating stars as a testbed for wavelet neural networks",
+    "date": "2026-11-06"
+   },
+   {
+    "id": 24558125,
+    "title": "Synthetic light curves of pulsating stars as a testbed for wavelet neural networks",
+    "date": "2026-11-26"
+   },
+   {
+    "id": 10607920,
+    "title": "Applied Engineering Using Schumann Resonance for Earthquakes Monitoring",
+    "date": "2017-10-27"
+   },
+   {
+    "id": 7755535,
+    "title": "The KOBE experiment: filling the habitable zone desert in late K-dwarfs",
+    "date": "2023-03-21"
+   },
+   {
+    "id": 14001337,
+    "title": "Kinematics, activity and youth in the CARMENES input catalogue of M dwarfs",
+    "date": "2024-10-28"
+   },
+   {
+    "id": 166369,
+    "title": "Investigating the puzzling synchrotron behaviour of Mkn 421",
+    "date": "2016-11-13"
+   },
+   {
+    "id": 13888674,
+    "title": "Developing Data Reduction Pipelines for IFU Data",
+    "date": "2024-10-04"
+   },
+   {
+    "id": 60465,
+    "title": "Broad emission lines variability: a window into the heart of AGN",
+    "date": "2016-08-17"
+   },
+   {
+    "id": 5430160,
+    "title": "Figure 39 in Revision of the Neotropical Scleropactidae (Crustacea: Oniscidea)",
+    "date": "2007-11-30"
+   },
+   {
+    "id": 15880007,
+    "title": "KOBE-1: A new multi-planetary system around a late K dwarf",
+    "date": "2025-07-14"
+   },
+   {
+    "id": 13959771,
+    "title": "CARMENES: The Importance of Being Complete",
+    "date": "2024-10-21"
+   },
+   {
+    "id": 4559144,
+    "title": "Stellar atmospheric parameters of CARMENES GTO M dwarfs with spectral synthesis and SteParSyn",
+    "date": "2021-02-24"
+   },
+   {
+    "id": 11492990,
+    "title": "Pogonorhinella Schmidt 1910",
+    "date": "2024-05-31"
+   },
+   {
+    "id": 5430132,
+    "title": "Figure 26. Neosanfilippia venezuelana Brian, 1957 in Revision of the Neotropical Scleropactidae (Crustacea: Oniscidea)",
+    "date": "2007-11-30"
+   },
+   {
+    "id": 10610214,
+    "title": "Techniques for Schumann Resonance Measurements: A Comparison of Four Amplifiers With a Noise Floor Estimate",
+    "date": "2015-10-01"
+   },
+   {
+    "id": 1317505,
+    "title": "Search for (sub)stellar companions of exoplanet host stars",
+    "date": "2018-07-19"
+   },
+   {
+    "id": 5705000,
+    "title": "Fig. 8. Mioscarta obscuripennis Schmidt, 1920 in New genus and new species of spittlebugs (Hemiptera: Cercopidae) from the Philippines",
+    "date": "2021-11-16"
+   }
+  ]
+ },
+ {
+  "service": "DataCite",
+  "query": "\"Heidelberg Digitized Astronomical Plates\"",
+  "at": "2026-12-28T09:53:09Z",
+  "hits": 3,
+  "shown": [
+   {
+    "id": "10.5281/zenodo.24090376",
+    "title": "Do flashes on simultaneous Heidelberg plates avoid Earth's shadow? Pre-registered analysis code and settings",
+    "date": "2026-11-09"
+   },
+   {
+    "id": "10.5281/zenodo.24090375",
+    "title": "Do flashes on simultaneous Heidelberg plates avoid Earth's shadow? Pre-registered analysis code and settings",
+    "date": "2026-11-09"
+   },
+   {
+    "id": "10.21938/hatemzmoactek6xzvgu.fq",
+    "title": "HDAP -- Heidelberg Digitized Astronomical Plates",
+    "date": "2016-11-15"
+   }
+  ]
+ },
+ {
+  "service": "DataCite",
+  "query": "HDAP plates Heidelberg",
+  "at": "2026-12-28T09:53:20Z",
+  "hits": 10,
+  "shown": [
+   {
+    "id": "10.5281/zenodo.25699371",
+    "title": "Testing Pre-Sputnik Optical Transient Claims Across Three Glass-Plate Archives: Palomar (POSS-I), Harvard (DASCH DR7), and Heidelberg Simult",
+    "date": "2026-12-27"
+   },
+   {
+    "id": "10.5281/zenodo.25602584",
+    "title": "Three forgotten nova explosions on Harvard plates: RS Ophiuchi 1914, V407 Cygni 1946 and V1405 Centauri 1939 (candidates)",
+    "date": "2026-12-24"
+   },
+   {
+    "id": "10.5281/zenodo.25602585",
+    "title": "Three forgotten nova explosions on Harvard plates: RS Ophiuchi 1914, V407 Cygni 1946 and V1405 Centauri 1939 (candidates)",
+    "date": "2026-12-24"
+   },
+   {
+    "id": "10.5281/zenodo.25485628",
+    "title": "A Three-Archive Pre-Sputnik Audit of the Earth's-Shadow Transient Deficit and Nuclear-Test Correlation Across Palomar (POSS-I), Harvard (DAS",
+    "date": "2026-12-21"
+   },
+   {
+    "id": "10.5281/zenodo.25484012",
+    "title": "A Three-Archive Pre-Sputnik Audit of the Earth's-Shadow Transient Deficit and Nuclear-Test Correlation Across Palomar (POSS-I), Harvard (DAS",
+    "date": "2026-12-21"
+   },
+   {
+    "id": "10.5281/zenodo.25453398",
+    "title": "A Three-Archive Pre-Sputnik Audit of the Earth's-Shadow Transient Deficit and Nuclear-Test Correlation Across Palomar (POSS-I), Harvard (DAS",
+    "date": "2026-12-20"
+   },
+   {
+    "id": "10.5281/zenodo.25452194",
+    "title": "A Three-Archive Pre-Sputnik Audit of the Earth's-Shadow Transient Deficit and Nuclear-Test Correlation Across Palomar (POSS-I), Harvard (DAS",
+    "date": "2026-12-20"
+   },
+   {
+    "id": "10.5281/zenodo.25451744",
+    "title": "Testing Pre-Sputnik Optical Transient Claims Across Three Glass-Plate Archives: Palomar (POSS-I), Harvard (DASCH DR7), and Heidelberg Simult",
+    "date": "2026-12-20"
+   },
+   {
+    "id": "10.5281/zenodo.25451745",
+    "title": "A Three-Archive Pre-Sputnik Audit of the Earth's-Shadow Transient Deficit and Nuclear-Test Correlation Across Palomar (POSS-I), Harvard (DAS",
+    "date": "2026-12-20"
+   },
+   {
+    "id": "10.21938/hatemzmoactek6xzvgu.fq",
+    "title": "HDAP -- Heidelberg Digitized Astronomical Plates",
+    "date": "2016-11-15"
+   }
+  ]
+ },
+ {
+  "service": "DataCite",
+  "query": "HDAP plates filter emulsion",
+  "at": "2026-12-28T09:53:24Z",
+  "hits": 0,
+  "shown": []
+ },
+ {
+  "service": "DataCite",
+  "query": "misfiltered photographic plates",
+  "at": "2026-12-28T09:53:26Z",
+  "hits": 0,
+  "shown": []
+ },
+ {
+  "service": "arXiv",
+  "query": "all:\"Heidelberg\" AND all:\"photographic plates\"",
+  "at": "2026-12-28T09:53:26Z",
+  "hits": 1,
+  "shown": [
+   {
+    "id": "2312.02529v1",
+    "title": "A study of photometric errors on two different photographic plate scans"
+   }
+  ]
+ },
+ {
+  "service": "arXiv",
+  "query": "all:\"HDAP\" AND all:plates",
+  "at": "2026-12-28T09:53:31Z",
+  "hits": 0,
+  "shown": []
+ },
+ {
+  "service": "arXiv",
+  "query": "all:\"Bruce\" AND all:\"Heidelberg\" AND all:plates",
+  "at": "2026-12-28T09:53:35Z",
+  "hits": 1,
+  "shown": [
+   {
+    "id": "2312.02529v1",
+    "title": "A study of photometric errors on two different photographic plate scans"
+   }
+  ]
+ },
+ {
+  "service": "arXiv",
+  "query": "all:\"Calar Alto\" AND all:plates AND all:filter",
+  "at": "2026-12-28T09:53:39Z",
+  "hits": 1,
+  "shown": [
+   {
+    "id": "0807.4055v1",
+    "title": "Preliminary optical design of PANIC, a wide-field infrared camera for CAHA"
+   }
+  ]
+ }
+]

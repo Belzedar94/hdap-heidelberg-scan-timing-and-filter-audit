@@ -1,0 +1,326 @@
+plate,file,OBSERVER,EMULSION,FILTER,COLOR,INSTRUME,OBJECT,REMARKS
+A165,part2/Schmidtplatten/FITS/A165.fits,K.Birkle,G.Lingenfelder,IIIaJ,GG385,,,1P/Halley
+A173,part2/Schmidtplatten/FITS/A173.fits,G.Lingenfelder,K.Birkle,IIIaJ,no,,,1P/Halley
+A175,part2/Schmidtplatten/FITS/A175.fits,K.Birkle,G.Lingenfelder,IIIaJ,no,,,1P/Halley
+A177,part2/Schmidtplatten/FITS/A177.fits,K.Birkle,G.Lingenfelder,IIIaJ,no,,,1P/Halley
+A178,part2/Schmidtplatten/FITS/A178.fits,K.Birkle,G.Lingenfelder,IIIaJ,no,,,1P/Halley
+A182,part2/Schmidtplatten/FITS/A182.fits,K.Birkle,G.Lingenfelder,IIIaJ,no,,,1P/Halley
+A188,part2/Schmidtplatten/FITS/A188.fits,K.Birkle,G.Lingenfelder,IIIaF,no,,,1P/Halley
+A19,part2/Schmidtplatten/FITS/A19.fits,T.Vives,K.Birkle,IIIaF,RG610,,,IC 443
+A191,part2/Schmidtplatten/FITS/A191.fits,K.Birkle,J.Becker,IIaO,UG1,,,
+A192,part2/Schmidtplatten/FITS/A192.fits,K.Birkle,J.Becker,098-04,GG475+BG18,,,
+A192a,part2/Schmidtplatten/FITS/A192a.fits,K.Birkle,J.Becker,098-04,GG475+BG18,,,IC 1396
+A264,part2/Schmidtplatten/FITS/A264.fits,K.Birkle,Th.Neckel,IIaO,no,,,h Per
+A265,part2/Schmidtplatten/FITS/A265.fits,Th.Neckel,K.Birkle,IIIaF,no,,,LDN 1551
+A268,part2/Schmidtplatten/FITS/A268.fits,K.Birkle,Th.Neckel,IIIaF,RG610,,,S229
+A269,part2/Schmidtplatten/FITS/A269.fits,K.Birkle,Th.Neckel,IIIaF,RG610,,,
+A272,part2/Schmidtplatten/FITS/A272.fits,Th.Neckel,K.Birkle,IIIaJ,no,,,
+A273,part2/Schmidtplatten/FITS/A273.fits,K.Birkle,Th.Neckel,IIIaF,RG610,,,S229
+A274,part2/Schmidtplatten/FITS/A274.fits,K.Birkle,Th.Neckel,IIIaJ,no,,,S229
+A277,part2/Schmidtplatten/FITS/A277.fits,Th.Neckel,G.Lingenfelder,IIIaF,no,,,19P/Borrelly
+A286,part2/Schmidtplatten/FITS/A286.fits,U.Hopp,U.Thiele,IIIaJ,no,,,M10
+A34,part2/Schmidtplatten/FITS/A34.fits,K.Birkle,U.Haug,IIaO,no,,,1983d IRAS-Araki-Alcock
+A340,part2/Schmidtplatten/FITS/A340.fits,A.Quesada,K.Birkle,IIIaF,RG630,,,M31
+A341,part2/Schmidtplatten/FITS/A341.fits,A.Quesada,K.Birkle,IIIaF,RG630,,,M31
+A351,part2/Schmidtplatten/FITS/A351.fits,A.Quesada,K.Birkle,IIIaF,RG630,,,M31
+A354,part2/Schmidtplatten/FITS/A354.fits,A.Aguirre,K.Birkle,IIIaF,RG630,,,M31
+A358,part2/Schmidtplatten/FITS/A358.fits,A.Quesada,K.Birkle,IIIaF,RG630,,,M31
+A361,part2/Schmidtplatten/FITS/A361.fits,J.A.Quesada,K.Birkle,IIIaF,RG630,,,M31
+A362,part2/Schmidtplatten/FITS/A362.fits,K.Birkle,J.A.Quesada,IIIaJ,UG1,,,M31
+A367,part2/Schmidtplatten/FITS/A367.fits,U.Thiele,K.Birkle,IIIaF,RG610,,,M31
+A370,part2/Schmidtplatten/FITS/A370.fits,K.Birkle,U.Hopp,U.Thiele,IIIaF,,,
+A375,part2/Schmidtplatten/FITS/A375.fits,K.Birkle,U.Hopp,U.Thiele,IIIaJ,,B,
+A420,part2/Schmidtplatten/FITS/A420.fits,K.Birkle,U.Hopp,IIIaF,RG630,,,(148) Gallia
+A421,part2/Schmidtplatten/FITS/A421.fits,K.Birkle,U.Hopp,IIIaF,RG610,,,(5879) Almeria
+A426,part2/Schmidtplatten/FITS/A426.fits,K.Birkle,U.Hopp,IIIaF,RG610,,,(5879) Almeria
+A427,part2/Schmidtplatten/FITS/A427.fits,K.Birkle,U.Hopp,IIIaF,no,,,(5879) Almeria
+A430,part2/Schmidtplatten/FITS/A430.fits,K.Birkle,U.Hopp,IIIaF,no,,,(5879) Almeria
+A432,part2/Schmidtplatten/FITS/A432.fits,K.Birkle,U.Hopp,IIIaF,GG385,,,(5879) Almeria
+A463,part2/Schmidtplatten/FITS/A463.fits,L.Cordis,K.Birkle,IIIaF,RG630,,,M31
+A469,part2/Schmidtplatten/FITS/A469.fits,K.Birkle,L.Cordis,IIIaJ,no,,,109P/Swift-Tuttle
+A470,part2/Schmidtplatten/FITS/A470.fits,K.Birkle,L.Cordis,IIIaJ,GG385,,,M45
+A478,part2/Schmidtplatten/FITS/A478.fits,C.Ducourant,B.Dauphole,K.Birkle,IIIaF,,R,
+A480,part2/Schmidtplatten/FITS/A480.fits,C.Ducourant,B.Dauphole,K.Birkle,IIIaF,,R,
+A481,part2/Schmidtplatten/FITS/A481.fits,C.Ducourant,B.Dauphole,K.Birkle,IIIaF,,V,
+A482,part2/Schmidtplatten/FITS/A482.fits,C.Ducourant,B.Dauphole,K.Birkle,IIIaF,,R,
+A54,part2/Schmidtplatten/FITS/A54.fits,U.Thiele,K.Birkle,IIIaF,RG610,,,M31
+A583,part2/Schmidtplatten/FITS/A583.fits,H.-J.Tucholke,K.Birkle,IIIaJ,UG1,,,Leo Cluster
+B1006a,part2/Bruceplatten/B1006a.fits,M.Wolf,blue sensitive,,,Camera,A,
+B1007b,part2/Bruceplatten/B1007b.fits,M.Wolf,blue sensitive,,,Camera,B,
+B1048a,part2/Bruceplatten/B1048a.fits,A.Kopff,blue sensitive,,,Camera,A,
+B1049b,part2/Bruceplatten/B1049b.fits,A.Kopff,blue sensitive,,,Camera,B,
+B1052a,part2/Bruceplatten/B1052a.fits,M.Wolf,blue sensitive,,,Camera,A,
+B1053b,part2/Bruceplatten/B1053b.fits,M.Wolf,blue sensitive,,,Camera,B,
+B1054a,part2/Bruceplatten/B1054a.fits,M.Wolf,blue sensitive,,,Camera,A,Gamma Cas
+B1055b,part2/Bruceplatten/B1055b.fits,M.Wolf,blue sensitive,,,Camera,B,Gamma Cas
+B1056a,part2/Bruceplatten/B1056a.fits,M.Wolf,blue sensitive,,,Camera,A,Beta Cas
+B1057b,part2/Bruceplatten/B1057b.fits,M.Wolf,blue sensitive,,,Camera,B,Beta Cas
+B2419a,part1/Bruceplatten/FITS/B2419a.fits,A.Kopff,blue sensitive,,,Camera,A,
+B2420b,part1/Bruceplatten/FITS/B2420b.fits,A.Kopff,blue sensitive,,,Camera,B,
+B2421a,part1/Bruceplatten/FITS/B2421a.fits,A.Kopff,blue sensitive,,,Camera,A,
+B2422b,part1/Bruceplatten/FITS/B2422b.fits,A.Kopff,blue sensitive,,,Camera,B,
+B2515a,part1/Bruceplatten/FITS/B2515a.fits,W.Heinrich,blue sensitive,,,Camera,A,NGC 2681
+B2516b,part1/Bruceplatten/FITS/B2516b.fits,W.Heinrich,blue sensitive,,,Camera,B,NGC 2681
+B2517a,part1/Bruceplatten/FITS/B2517a.fits,W.Heinrich,blue sensitive,,,Camera,A,Eta Hya
+B2518b,part1/Bruceplatten/FITS/B2518b.fits,W.Heinrich,blue sensitive,,,Camera,B,Eta Hya
+B2519a,part1/Bruceplatten/FITS/B2519a.fits,W.Heinrich,blue sensitive,,,Camera,A,Alpha Leo
+B2520b,part1/Bruceplatten/FITS/B2520b.fits,W.Heinrich,blue sensitive,,,Camera,B,Alpha Leo
+B2521a,part1/Bruceplatten/FITS/B2521a.fits,W.Heinrich,blue sensitive,,,Camera,A,
+B2522b,part1/Bruceplatten/FITS/B2522b.fits,W.Heinrich,blue sensitive,,,Camera,B,
+B2523a,part1/Bruceplatten/FITS/B2523a.fits,W.Heinrich,blue sensitive,,,Camera,A,
+B2524b,part1/Bruceplatten/FITS/B2524b.fits,W.Heinrich,blue sensitive,,,Camera,B,
+B2525a,part1/Bruceplatten/FITS/B2525a.fits,W.Heinrich,blue sensitive,,,Camera,A,NGC 3031
+B2526b,part1/Bruceplatten/FITS/B2526b.fits,W.Heinrich,blue sensitive,,,Camera,B,NGC 3031
+B2527a,part1/Bruceplatten/FITS/B2527a.fits,W.Heinrich,blue sensitive,,,Camera,A,M45
+B2528b,part1/Bruceplatten/FITS/B2528b.fits,W.Heinrich,blue sensitive,,,Camera,B,M45
+B2529a,part1/Bruceplatten/FITS/B2529a.fits,W.Heinrich,blue sensitive,,,Camera,A,
+B2530b,part1/Bruceplatten/FITS/B2530b.fits,W.Heinrich,blue sensitive,,,Camera,B,
+B2825a,part1/Bruceplatten/FITS/B2825a.fits,J.Helffrich,blue sensitive,,,Camera,A,Zeta Cyg
+B2826b,part1/Bruceplatten/FITS/B2826b.fits,J.Helffrich,blue sensitive,,,Camera,B,Zeta Cyg
+B2827a,part1/Bruceplatten/FITS/B2827a.fits,J.Helffrich,blue sensitive,,,Camera,A,Kappa Peg
+B2828b,part1/Bruceplatten/FITS/B2828b.fits,J.Helffrich,blue sensitive,,,Camera,B,Kappa Peg
+B2871a,part1/Bruceplatten/FITS/B2871a.fits,J.Helffrich,blue sensitive,,,Camera,A,
+B2872b,part1/Bruceplatten/FITS/B2872b.fits,J.Helffrich,blue sensitive,,,Camera,B,
+B3525a,part1/Bruceplatten/FITS/B3525a.fits,M.Wolf,blue sensitive,,,Camera,A,Eta Sgr
+B3526b,part1/Bruceplatten/FITS/B3526b.fits,M.Wolf,blue sensitive,,,Camera,B,Eta Sgr
+B3527a,part1/Bruceplatten/FITS/B3527a.fits,M.Wolf,blue sensitive,,,Camera,A,
+B3528b,part1/Bruceplatten/FITS/B3528b.fits,M.Wolf,blue sensitive,,,Camera,B,
+B6672a,part1/Bruceplatten/FITS/B6672a.fits,S.Temesvary,blue sensitive,,,Camera,A,
+B6673b,part1/Bruceplatten/FITS/B6673b.fits,S.Temesvary,blue sensitive,,,Camera,B,
+B7303a,part1/Bruceplatten/FITS/B7303a.fits,K.Reinmuth,blue sensitive,,,Camera,A,
+B7304b,part1/Bruceplatten/FITS/B7304b.fits,K.Reinmuth,blue sensitive,,,Camera,B,
+B7305a,part1/Bruceplatten/FITS/B7305a.fits,K.Reinmuth,blue sensitive,,,Camera,A,
+B7306b,part1/Bruceplatten/FITS/B7306b.fits,K.Reinmuth,blue sensitive,,,Camera,B,
+B7307a,part1/Bruceplatten/FITS/B7307a.fits,K.Reinmuth,blue sensitive,,,Camera,A,
+B7308b,part1/Bruceplatten/FITS/B7308b.fits,K.Reinmuth,blue sensitive,,,Camera,B,
+B7309a,part1/Bruceplatten/FITS/B7309a.fits,K.Reinmuth,blue sensitive,,,Camera,A,
+B7310b,part1/Bruceplatten/FITS/B7310b.fits,K.Reinmuth,blue sensitive,,,Camera,B,
+B7311a,part1/Bruceplatten/FITS/B7311a.fits,K.Reinmuth,blue sensitive,,,Camera,A,
+B7312b,part1/Bruceplatten/FITS/B7312b.fits,K.Reinmuth,blue sensitive,,,Camera,B,
+B7313a,part1/Bruceplatten/FITS/B7313a.fits,K.Reinmuth,blue sensitive,,,Camera,A,
+B7314b,part1/Bruceplatten/FITS/B7314b.fits,K.Reinmuth,blue sensitive,,,Camera,B,
+B7483a,part1/Bruceplatten/FITS/B7483a.fits,I.Groeneveld,blue sensitive,,,Camera,A,
+B7484b,part1/Bruceplatten/FITS/B7484b.fits,I.Groeneveld,blue sensitive,,,Camera,B,
+B858a,part1/Bruceplatten/FITS/B858a.fits,M.Wolf,blue sensitive,,,Camera,A,
+B859b,part1/Bruceplatten/FITS/B859b.fits,M.Wolf,blue sensitive,,,Camera,B,
+B8921a,part1/Bruceplatten/FITS/B8921a.fits,M.Connell,blue sensitive,,,Camera,A,
+B8922b,part1/Bruceplatten/FITS/B8922b.fits,M.Connell,blue sensitive,,,Camera,B,
+B8923a,part1/Bruceplatten/FITS/B8923a.fits,M.Connell,blue sensitive,,,Camera,A,
+B8924b,part1/Bruceplatten/FITS/B8924b.fits,M.Connell,blue sensitive,,,Camera,B,
+B8925a,part1/Bruceplatten/FITS/B8925a.fits,M.Connell,blue sensitive,,,Camera,A,
+B8926b,part1/Bruceplatten/FITS/B8926b.fits,M.Connell,blue sensitive,,,Camera,B,
+B9068a,part1/Bruceplatten/FITS/B9068a.fits,E.H.Geyer,blue sensitive,,,Camera,A,
+B9069b,part1/Bruceplatten/FITS/B9069b.fits,E.H.Geyer,blue sensitive,,,Camera,B,
+B9140a,part1/Bruceplatten/FITS/B9140a.fits,E.H.Geyer,blue sensitive,,,Camera,A,1961d Wilson-Hubbard
+B9141b,part1/Bruceplatten/FITS/B9141b.fits,E.H.Geyer,blue sensitive,,,Camera,B,1961d Wilson-Hubbard
+B9433b,part1/Bruceplatten/FITS/B9433b.fits,G.Klare,blue sensitive,,,Camera,B,Gamma Cet
+B9434b,part1/Bruceplatten/FITS/B9434b.fits,S.Reiche,blue sensitive,,,Camera,B,
+B9435a,part1/Bruceplatten/FITS/B9435a.fits,G.Klare,blue sensitive,,,Camera,B,
+B9436b,part1/Bruceplatten/FITS/B9436b.fits,S.Reiche,blue sensitive,,,Camera,B,
+B9511b,part1/Bruceplatten/FITS/B9511b.fits,Tornow,blue sensitive,,,Camera,B,3C 48
+B9527b,part1/Bruceplatten/FITS/B9527b.fits,Kleinknecht,blue sensitive,103aE,red,Camera,B,
+B9528a,part1/Bruceplatten/FITS/B9528a.fits,Kleinknecht,blue sensitive,103aO,,Camera,A,
+B9529a,part1/Bruceplatten/FITS/B9529a.fits,Kleinknecht,blue sensitive,103aO,,Camera,A,
+B9530a,part1/Bruceplatten/FITS/B9530a.fits,Kleinknecht,blue sensitive,Agfa Astro,,Camera,A,
+B9531a,part1/Bruceplatten/FITS/B9531a.fits,Kleinknecht,blue sensitive,Agfa Astro,,Camera,A,
+B9581b,part1/Bruceplatten/FITS/B9581b.fits,J.Schubart,blue sensitive,,,Camera,B,
+B9582b,part1/Bruceplatten/FITS/B9582b.fits,J.Schubart,blue sensitive,,,Camera,B,
+B9610a,part1/Bruceplatten/FITS/B9610a.fits,Guentzellinger (?),blue sensitive,,,Camera,A,
+B9611a,part1/Bruceplatten/FITS/B9611a.fits,Guentzellinger (?),blue sensitive,,,Camera,A,(1566) Icarus
+B9634b,part1/Bruceplatten/FITS/B9634b.fits,G.Lingenfelder,blue sensitive,,,Camera,B,(433) Eros
+B9635b,part1/Bruceplatten/FITS/B9635b.fits,G.Lingenfelder,blue sensitive,,,Camera,B,(433) Eros
+B9647b,part1/Bruceplatten/FITS/B9647b.fits,G.Klare,blue sensitive,,,Camera,B,1975n West
+B9648b,part1/Bruceplatten/FITS/B9648b.fits,G.Klare,blue sensitive,,,Camera,B,1975n West
+B9649b,part1/Bruceplatten/FITS/B9649b.fits,G.Klare,blue sensitive,,,Camera,B,Nova Vulpeculae 1976
+B9651b,part1/Bruceplatten/FITS/B9651b.fits,G.Klare,blue sensitive,L.Schmadel,,Camera,,B
+B9652b,part1/Bruceplatten/FITS/B9652b.fits,G.Klare,blue sensitive,L.Schmadel,,Camera,,B
+B9664b,part1/Bruceplatten/FITS/B9664b.fits,G.Klare,blue sensitive,,,Camera,B,1979l Bradfield
+B9682b,part1/Bruceplatten/FITS/B9682b.fits,B.Mossbacher,blue sensitive,,,Camera,B,
+B9683b,part1/Bruceplatten/FITS/B9683b.fits,B.Mossbacher,blue sensitive,,,Camera,B,
+B9684b,part1/Bruceplatten/FITS/B9684b.fits,B.Mossbacher,blue sensitive,,,Camera,B,
+B9685b,part1/Bruceplatten/FITS/B9685b.fits,B.Mossbacher,blue sensitive,,,Camera,B,
+B9690b,part1/Bruceplatten/FITS/B9690b.fits,M.Rosa,blue sensitive,,,Camera,B,
+B9696b,part1/Bruceplatten/FITS/B9696b.fits,G.Klare,blue sensitive,,,Camera,B,
+B9700b,part1/Bruceplatten/FITS/B9700b.fits,U.Goerze,blue sensitive,,,Camera,B,
+B9714b,part1/Bruceplatten/FITS/B9714b.fits,H.Mandel,blue sensitive,,,Camera,B,
+B9715b,part1/Bruceplatten/FITS/B9715b.fits,H.Mandel,blue sensitive,,,Camera,B,(1620) Geographus
+B9716b,part1/Bruceplatten/FITS/B9716b.fits,H.Mandel,blue sensitive,,,Camera,B,
+B9718b,part1/Bruceplatten/FITS/B9718b.fits,H.Mandel,blue sensitive,,,Camera,B,
+B9719b,part1/Bruceplatten/FITS/B9719b.fits,U.Goerze,blue sensitive,,,Camera,B,1983d IRAS-Araki-Alcock
+B9720b,part1/Bruceplatten/FITS/B9720b.fits,U.Goerze,blue sensitive,,,Camera,B,1983d IRAS-Araki-Alcock
+B9721b,part1/Bruceplatten/FITS/B9721b.fits,U.Goerze,blue sensitive,,,Camera,B,1983d IRAS-Araki-Alcock
+B9722b,part1/Bruceplatten/FITS/B9722b.fits,U.Goerze,blue sensitive,,,Camera,B,1983d IRAS-Araki-Alcock
+B9723b,part1/Bruceplatten/FITS/B9723b.fits,A.Quetz,blue sensitive,,,Camera,B,1983d IRAS-Araki-Alcock
+B9725b,part1/Bruceplatten/FITS/B9725b.fits,H.Mandel,blue sensitive,,,Camera,B,
+B9726b,part1/Bruceplatten/FITS/B9726b.fits,H.Mandel,blue sensitive,,,Camera,B,1983b Cernis
+B9735b,part1/Bruceplatten/FITS/B9735b.fits,U.Goerze,blue sensitive,,,Camera,B,1984t Levy-Rudenko
+B9737b,part1/Bruceplatten/FITS/B9737b.fits,H.Mandel,blue sensitive,,,Camera,B,
+B9738b,part1/Bruceplatten/FITS/B9738b.fits,H.Mandel,blue sensitive,,,Camera,B,21P/Giacobini-Zinner
+B9739b,part1/Bruceplatten/FITS/B9739b.fits,H.Mandel,blue sensitive,,,Camera,B,21P/Giacobini-Zinner
+B9741b,part1/Bruceplatten/FITS/B9741b.fits,H.Mandel,blue sensitive,,,Camera,B,21P/Giacobini-Zinner
+B9742b,part1/Bruceplatten/FITS/B9742b.fits,H.Mandel,blue sensitive,,,Camera,B,21P/Giacobini-Zinner
+B9743b,part1/Bruceplatten/FITS/B9743b.fits,H.Mandel,blue sensitive,,,Camera,B,21P/Giacobini-Zinner
+B9745b,part1/Bruceplatten/FITS/B9745b.fits,U.Goerze,blue sensitive,H.J.Schiffer,,Camera,,B
+B9746b,part1/Bruceplatten/FITS/B9746b.fits,H.Mandel,blue sensitive,U.Goerze,,Camera,,B
+B9747b,part1/Bruceplatten/FITS/B9747b.fits,H.Mandel,blue sensitive,,,Camera,B,1P/Halley
+B9748b,part1/Bruceplatten/FITS/B9748b.fits,H.Mandel,blue sensitive,,,Camera,B,1985l Hartley-Good
+B9749b,part1/Bruceplatten/FITS/B9749b.fits,H.Mandel,blue sensitive,,,Camera,B,
+B9750b,part1/Bruceplatten/FITS/B9750b.fits,H.Mandel,blue sensitive,,,Camera,B,1P/Halley
+B9751b,part1/Bruceplatten/FITS/B9751b.fits,H.Mandel,blue sensitive,P.Kiefer,,Camera,,B
+B9752b,part1/Bruceplatten/FITS/B9752b.fits,H.Mandel,blue sensitive,P.Kiefer,,Camera,,B
+B9753b,part1/Bruceplatten/FITS/B9753b.fits,H.Mandel,blue sensitive,,,Camera,B,1P/Halley
+B9754b,part1/Bruceplatten/FITS/B9754b.fits,H.Mandel,blue sensitive,,,Camera,B,108P/Ciffreo
+B9755b,part1/Bruceplatten/FITS/B9755b.fits,H.Mandel,blue sensitive,U.Mandel,P.Kiefer,Camera,,
+B9756b,part1/Bruceplatten/FITS/B9756b.fits,H.Mandel,blue sensitive,,,Camera,B,1P/Halley
+B9757b,part1/Bruceplatten/FITS/B9757b.fits,S.Doebereiner,blue sensitive,H.Mandel,,Camera,,B
+B9758b,part1/Bruceplatten/FITS/B9758b.fits,S.Doebereiner,blue sensitive,,,Camera,B,1987s Bradfield
+B9759b,part1/Bruceplatten/FITS/B9759b.fits,S.Doebereiner,blue sensitive,,,Camera,B,1987s Bradfield
+B9760b,part1/Bruceplatten/FITS/B9760b.fits,S.Doebereiner,blue sensitive,,,Camera,B,1987s Bradfield
+B9761b,part1/Bruceplatten/FITS/B9761b.fits,S.Doebereiner,blue sensitive,,,Camera,B,1987s Bradfield
+B9762b,part1/Bruceplatten/FITS/B9762b.fits,S.Doebereiner,blue sensitive,H.Mandel,,Camera,,B
+B9763b,part1/Bruceplatten/FITS/B9763b.fits,S.Doebereiner,blue sensitive,H.Mandel,,Camera,,B
+B9764b,part1/Bruceplatten/FITS/B9764b.fits,H.Mandel,blue sensitive,,,Camera,B,
+B9765b,part1/Bruceplatten/FITS/B9765b.fits,H.Mandel,blue sensitive,,,Camera,B,1988a Liller
+B9766b,part1/Bruceplatten/FITS/B9766b.fits,H.Mandel,blue sensitive,,,Camera,B,1989r Okazaki-Levy-Rudenko
+C1067,part2/MPIA/FITS/C1067.fits,K.Birkle,G.Lingenfelder,098-02,RG 630,,,M8
+C1068,part2/MPIA/FITS/C1068.fits,K.Birkle,G.Lingenfelder,098-02,RG 630,,,M8
+C1615,part2/MPIA/FITS/C1615.fits,K.Birkle,J.A.Quesada,Kodak IIaO,GG 385,,,NGC 6888
+C1617,part2/MPIA/FITS/C1617.fits,J.A.Quesada,K.Birkle,098-04,RG 610,,,M51
+C1619,part2/MPIA/FITS/C1619.fits,K.Birkle,J.A.Quesada,Kodak IIaO,GG 385,,,M31
+C1677,part2/MPIA/FITS/C1677.fits,K.Birkle,J.A.Quesada,Kodak IIIaF,RG 610,,,M81
+C1678,part2/MPIA/FITS/C1678.fits,K.Birkle,J.A.Quesada,Kodak IIIaF,RG 610,,,M81
+C1679,part2/MPIA/FITS/C1679.fits,J.A.Quesada,K.Birkle,Kodak IIIaF,RG 610,,,NGC 7822
+C1680,part2/MPIA/FITS/C1680.fits,J.A.Quesada,K.Birkle,098-04,RG 610,,,M101
+C2135,part2/MPIA/FITS/C2135.fits,K.Birkle,G.Muench,Kodak IIIaJ,GG 475,,,1P/Halley
+C2136,part2/MPIA/FITS/C2136.fits,K.Birkle,G.Muench,Kodak IIIaJ,OG 530,,,1P/Halley
+C2143,part2/MPIA/FITS/C2143.fits,Sanchez,Alises,A.Quesada,Kodak 103aO,,B,
+C368,part2/MPIA/FITS/C368.fits,J.Krautter,B.Wolf,Kodak IIaO,GG 385,,,
+C369,part2/MPIA/FITS/C369.fits,J.Krautter,B.Wolf,Kodak IIaO,GG 385,,,
+C370,part2/MPIA/FITS/C370.fits,J.Krautter,B.Wolf,Kodak IIaO,,,,
+C371,part2/MPIA/FITS/C371.fits,B.Wolf,J.Krautter,Kodak IIaO,GG 385,,,
+C375,part2/MPIA/FITS/C375.fits,B.Wolf,J.Krautter,Kodak IIaO,GG 385,,,
+C376,part2/MPIA/FITS/C376.fits,B.Wolf,J.Krautter,Kodak IIaO,GG 385,,,
+C377,part2/MPIA/FITS/C377.fits,B.Wolf,J.Krautter,Kodak IIaD,GG 495,,,
+C378,part2/MPIA/FITS/C378.fits,B.Wolf,J.Krautter,Kodak IIaD,GG 495,,,
+C379,part2/MPIA/FITS/C379.fits,B.Wolf,J.Krautter,Kodak IIaO,GG 385,,,
+C380,part2/MPIA/FITS/C380.fits,B.Wolf,J.Krautter,Kodak IIaO,GG 385,,,
+C381a,part2/MPIA/FITS/C381a.fits,B.Wolf,J.Krautter,Kodak IIaD,GG 495,,,
+C381b,part2/MPIA/FITS/C381b.fits,B.Wolf,J.Krautter,Kodak IIaO,GG 385,,,
+C382,part2/MPIA/FITS/C382.fits,B.Wolf,J.Krautter,Kodak IIaO,GG 385,,,
+C383,part2/MPIA/FITS/C383.fits,B.Wolf,J.Krautter,Kodak IIaD,GG 495,,,
+C384,part2/MPIA/FITS/C384.fits,C.Bertout,C.Moellenhoff,Kodak IIaO,GG 385,,,
+C386,part2/MPIA/FITS/C386.fits,C.Bertout,C.Moellenhoff,Kodak IIaO,GG 385,,,
+C387a,part2/MPIA/FITS/C387a.fits,C.Bertout,C.Moellenhoff,Kodak IIaD,GG 495,,,
+C453,part2/MPIA/FITS/C453.fits,K.Birkle,Iglesias,Kodak IIaO,GG 385,,,M101
+C454,part2/MPIA/FITS/C454.fits,K.Birkle,Iglesias,098-02,,,,NGC 7000
+C455,part2/MPIA/FITS/C455.fits,K.Birkle,Iglesias,Kodak IIaD,GG 495,,,M11
+C456,part2/MPIA/FITS/C456.fits,K.Birkle,Iglesias,Kodak IIaO,GG 385,,,M17
+C458,part2/MPIA/FITS/C458.fits,K.Birkle,Iglesias,Kodak 103aF,,,,M101
+C459,part2/MPIA/FITS/C459.fits,K.Birkle,Iglesias,Kodak IIaD,GG 495,,,M31
+C460,part2/MPIA/FITS/C460.fits,K.Birkle,Iglesias,098-02,,,,
+C461,part2/MPIA/FITS/C461.fits,K.Birkle,Iglesias,Kodak IIaO,GG 385,,,M31
+C462,part2/MPIA/FITS/C462.fits,K.Birkle,H.Elsaesser,Iglesias,Kodak IIaD,,V,
+C463,part2/MPIA/FITS/C463.fits,K.Birkle,H.Elsaesser,Iglesias,Kodak IIaO,,B,
+C464,part2/MPIA/FITS/C464.fits,K.Birkle,H.Elsaesser,Iglesias,Kodak IIaD,,V,
+C586,part2/MPIA/FITS/C586.fits,K.Birkle,Iglesias,Kodak IIaO,,,,S106
+C587,part2/MPIA/FITS/C587.fits,K.Birkle,Iglesias,Kodak IIaO,,,,M31
+D1014,part2/Walz/FITS/D1014.fits,M.Wolf,E.Frost,,,,,NGC 6427
+D1015,part2/Walz/FITS/D1015.fits,M.Wolf,E.Frost,,,,,NGC 6417
+D1017,part2/Walz/FITS/D1017.fits,M.Wolf,K.Hirayama,,,,,NGC 6485
+D1018,part2/Walz/FITS/D1018.fits,M.Wolf,K.Hirayama,,,,,NGC 6485
+D4278,part2/Walz/FITS/D4278.fits,M.Wolf,K.Morawetz,,,,,
+D428,part2/Walz/FITS/D428.fits,M.Wolf,K.Morawetz,,,,,Sigma Ori
+D4281,part2/Walz/FITS/D4281.fits,M.Wolf,K.Morawetz,,,,,
+D4282,part2/Walz/FITS/D4282.fits,M.Wolf,K.Morawetz,,,,,M57
+D4283,part2/Walz/FITS/D4283.fits,M.Wolf,K.Morawetz,,,,,M57
+D4317,part2/Walz/FITS/D4317.fits,K.Morawetz,K.Reinmuth,,,,,
+D4318,part2/Walz/FITS/D4318.fits,K.Morawetz,K.Reinmuth,,,,,
+D4319,part2/Walz/FITS/D4319.fits,K.Morawetz,M.Muendler,,,,,
+D4320,part2/Walz/FITS/D4320.fits,K.Morawetz,M.Muendler,,,,,
+D5148,part2/Walz/FITS/D5148.fits,H.Vogt,H.Klauder,,,,,M51
+D5149,part2/Walz/FITS/D5149.fits,H.Vogt,H.Klauder,,,,,M51
+D5153,part2/Walz/FITS/D5153.fits,H.Vogt,H.Klauder,,,,,M51
+D5156,part2/Walz/FITS/D5156.fits,H.Vogt,H.Klauder,,,,,M31
+E11,part2/MPIA/FITS/E11.fits,K.Birkle,G.Lingenfelder,098-02,RG 610,,,M16
+E12,part2/MPIA/FITS/E12.fits,K.Birkle,G.Lingenfelder,098-04,RG 610,,,NGC 7293
+E162,part2/MPIA/FITS/E162.fits,Kunkel,Ojeso,Kodak IIaO,GG 385,,,Pegasus Dwarf Irregular Galaxy
+E163,part2/MPIA/FITS/E163.fits,Kunkel,Ojeso,Kodak IIaO,GG 385,,,Pegasus Dwarf Irregular Galaxy
+E179,part2/MPIA/FITS/E179.fits,K.Birkle,Sanchez,Kodak IIaO,GG 385,,,NGC 7538
+E180,part2/MPIA/FITS/E180.fits,K.Birkle,Sanchez,098-04,RG 610,,,
+E267,part2/MPIA/FITS/E267.fits,Kunkel,Sanchez,Kodak IIaO,GG 385,,,
+E268,part2/MPIA/FITS/E268.fits,Kunkel,Sanchez,Kodak IIaD,GG 495,,,
+E5906,part2/MPIA/FITS/E5906.fits,K.Birkle,G.Lingenfelder,Kodak IIIaF,RG 610,,,NGC 5907
+E5907,part2/MPIA/FITS/E5907.fits,J.A.Quesada,K.Birkle,Kodak IIIaF,RG 610,,,M51
+E5909,part2/MPIA/FITS/E5909.fits,J.A.Quesada,K.Birkle,Kodak 103aO,GG 385,,,M51
+E5910,part2/MPIA/FITS/E5910.fits,J.A.Quesada,K.Birkle,Kodak 103aO,GG 385,,,M51
+E5911,part2/MPIA/FITS/E5911.fits,J.A.Quesada,K.Birkle,Kodak 103aO,GG 385,,,NGC 5907
+E64,part2/MPIA/FITS/E64.fits,W.Mueller,K.Birkle,098-04,GG 385,,,M51
+E643,part2/MPIA/FITS/E643.fits,U.Hopp,K.Birkle,098-04,RG 610,,,
+E644,part2/MPIA/FITS/E644.fits,U.Hopp,K.Birkle,Kodak 103aO,GG 385,,,M16
+E8,part2/MPIA/FITS/E8.fits,K.Birkle,G.Lingenfelder,Kodak IIaF,,,,M101
+E9,part2/MPIA/FITS/E9.fits,K.Birkle,G.Lingenfelder,098-04,,,,M101
+F1000,part2/MPIA/FITS/F1000.fits,U.Hopp,U.Thiele,Wolf,098-04,,R,
+F1107,part2/MPIA/FITS/F1107.fits,U.Hopp,U.Thiele,Kodak IIIaJ,,,,1985m Thiele
+F7078,part2/MPIA/FITS/F7078.fits,K.Birkle,U.Thiele,Kodak IIaD,,,,(4385) Elsaesser
+F7082,part2/MPIA/FITS/F7082.fits,K.Birkle,U.Thiele,Kodak IIIaJ,GG 385,,,
+F7083,part2/MPIA/FITS/F7083.fits,K.Birkle,U.Thiele,Kodak IIIaJ,GG 385,,,
+F7084,part2/MPIA/FITS/F7084.fits,K.Birkle,U.Thiele,Kodak IIIaJ,GG 385,,,
+F7087,part2/MPIA/FITS/F7087.fits,K.Birkle,U.Thiele,Kodak IIIaF,RG 610,,,
+F7089,part2/MPIA/FITS/F7089.fits,K.Birkle,U.Thiele,Kodak IIIaF,RG 610,,,M8
+F7090,part2/MPIA/FITS/F7090.fits,K.Birkle,U.Thiele,Kodak IIIaF,RG 610,,,M17
+F7091,part2/MPIA/FITS/F7091.fits,K.Birkle,U.Thiele,,,,,M8
+F7096,part2/MPIA/FITS/F7096.fits,H.Elsaesser,U.Thiele,K.Birkle,098-04,,R,
+F7098,part2/MPIA/FITS/F7098.fits,K.Birkle,H.Elsaesser,U.Thiele,TechPan,,R,
+G2557,part2/Wolf/FITS/G2557.fits,"A.Kopff, M.Muendler",,,,,,
+G2558,part2/Wolf/FITS/G2558.fits,"A.Kopff, M.Muendler",,,,,Tau Peg,
+G3450,part2/Wolf/FITS/G3450.fits,"A.Kopff, P.Goetz",,,,,,
+G3451,part2/Wolf/FITS/G3451.fits,"A.Kopff, P.Goetz",,,,,,
+G3453,part2/Wolf/FITS/G3453.fits,"A.Kopff, P.Goetz",,,,,,
+G3454,part2/Wolf/FITS/G3454.fits,"A.Kopff, P.Goetz",,,,,,multiple exposure
+G3455,part2/Wolf/FITS/G3455.fits,"A.Kopff, P.Goetz",,,,,,
+G3457,part2/Wolf/FITS/G3457.fits,"A.Kopff, P.Goetz",,,,,,
+G3458,part2/Wolf/FITS/G3458.fits,"A.Kopff, P.Goetz",,,,,,multiple exposure
+G3459,part2/Wolf/FITS/G3459.fits,"A.Kopff, P.Goetz",,,,,,
+G3461,part2/Wolf/FITS/G3461.fits,"A.Kopff, P.Goetz",,,,,,
+G3462,part2/Wolf/FITS/G3462.fits,"A.Kopff, P.Goetz",,,,,,
+G3464,part2/Wolf/FITS/G3464.fits,"A.Kopff, P.Goetz",,,,,,multiple exposure
+G3465,part2/Wolf/FITS/G3465.fits,"A.Kopff, P.Goetz",,,,,,multiple exposure
+G3467,part2/Wolf/FITS/G3467.fits,"A.Kopff, P.Goetz",,,,,Xi Peg,
+G3468,part2/Wolf/FITS/G3468.fits,"A.Kopff, P.Goetz",,,,,Xi Peg,multiple exposure
+G3469,part2/Wolf/FITS/G3469.fits,"A.Kopff, P.Goetz",,,,,Xi Peg,
+G3477,part2/Wolf/FITS/G3477.fits,"A.Kopff, P.Goetz",,,,,Sigma Aqr,
+G3478,part2/Wolf/FITS/G3478.fits,"A.Kopff, P.Goetz",,,,,Sigma Aqr,multiple exposure
+G3479,part2/Wolf/FITS/G3479.fits,"A.Kopff, P.Goetz",,,,,Sigma Aqr,
+G3481,part2/Wolf/FITS/G3481.fits,"A.Kopff, P.Goetz",,,,,Phi Aqr,
+G3482,part2/Wolf/FITS/G3482.fits,"A.Kopff, P.Goetz",,,,,Phi Aqr,
+G3488,part2/Wolf/FITS/G3488.fits,"A.Kopff, P.Goetz",,,,,,
+G3489,part2/Wolf/FITS/G3489.fits,"A.Kopff, P.Goetz",,,,,,multiple exposure
+G3490,part2/Wolf/FITS/G3490.fits,"A.Kopff, P.Goetz",,,,,,
+G5255,part2/Wolf/FITS/G5255.fits,"A.Kopff, W.Lorenz",,,,,Beta Lyr,
+G5256,part2/Wolf/FITS/G5256.fits,"A.Kopff, W.Lorenz",,,,,Beta Lyr,
+G5257,part2/Wolf/FITS/G5257.fits,"A.Kopff, W.Lorenz",,,,,Beta Lyr,
+G6178,part2/Wolf/FITS/G6178.fits,"A.Massinger, E.Ernst",,,,,,
+G6179,part2/Wolf/FITS/G6179.fits,"A.Massinger, E.Ernst",,,,,,multiple exposure
+G6180,part2/Wolf/FITS/G6180.fits,"A.Massinger, E.Ernst",,,,,,
+G6713,part2/Wolf/FITS/G6713.fits,"E.Ernst, H.Vogt",,,,,,
+G6714,part2/Wolf/FITS/G6714.fits,"E.Ernst, H.Vogt",,,,,,multiple exposure
+G6715,part2/Wolf/FITS/G6715.fits,"E.Ernst, H.Vogt",,,,,,
+G6717,part2/Wolf/FITS/G6717.fits,"E.Ernst, H.Vogt",,,,,,
+G6718,part2/Wolf/FITS/G6718.fits,"E.Ernst, H.Vogt",,,,,,
+G6720,part2/Wolf/FITS/G6720.fits,"E.Ernst, H.Vogt",,,,,,
+G6721,part2/Wolf/FITS/G6721.fits,"E.Ernst, H.Vogt",,,,,,
+G7306,part2/Wolf/FITS/G7306.fits,"A.Massinger, K.Reinmuth",,,,,,
+G7307,part2/Wolf/FITS/G7307.fits,"A.Massinger, K.Reinmuth",,,,,,multiple exposure
+G7308,part2/Wolf/FITS/G7308.fits,"A.Massinger, K.Reinmuth",,,,,,
+G7310,part2/Wolf/FITS/G7310.fits,"A.Massinger, K.Reinmuth",,,,,,
+G7311,part2/Wolf/FITS/G7311.fits,"A.Massinger, K.Reinmuth",,,,,,multiple exposure
+G7312,part2/Wolf/FITS/G7312.fits,"A.Massinger, K.Reinmuth",,,,,,
+G7314,part2/Wolf/FITS/G7314.fits,"A.Massinger, K.Reinmuth",,,,,,
+G7315,part2/Wolf/FITS/G7315.fits,"A.Massinger, K.Reinmuth",,,,,,multiple exposure
+G7316,part2/Wolf/FITS/G7316.fits,"A.Massinger, K.Reinmuth",,,,,,
+G7333,part2/Wolf/FITS/G7333.fits,"A.Massinger, K.Reinmuth",,,,,,
+G7334,part2/Wolf/FITS/G7334.fits,"A.Massinger, K.Reinmuth",,,,,,multiple exposure
+G7335,part2/Wolf/FITS/G7335.fits,"A.Massinger, K.Reinmuth",,,,,,
+G7337,part2/Wolf/FITS/G7337.fits,"A.Massinger, K.Reinmuth",,,,,,
+G7338,part2/Wolf/FITS/G7338.fits,"A.Massinger, K.Reinmuth",,,,,,multiple exposure
+G7339,part2/Wolf/FITS/G7339.fits,"A.Massinger, K.Reinmuth",,,,,,

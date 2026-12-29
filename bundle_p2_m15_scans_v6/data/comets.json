@@ -1,0 +1,16 @@
+{
+ "source": "https://ssd-api.jpl.nasa.gov/sbdb.api, read 28 December 2026",
+ "rule": "The letter in the name of a comet gives the half month of its discovery: N is 1 to 15 July, R is 1 to 15 September (Minor Planet Center).",
+ "comets": [
+  {
+   "name_on_the_plate": "1908c Morehouse",
+   "designation": "C/1908 R1 (Morehouse)",
+   "not_before": "1908-09-01"
+  },
+  {
+   "name_on_the_plate": "1937f Finsler",
+   "designation": "C/1937 N1 (Finsler)",
+   "not_before": "1937-07-01"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "bundle_version": "bundle_p2_m15_scans_v6",
+ "machine_revision": 6,
+ "supersedes_bundle": "bundle_p2_m15_scans_v5",
+ "supersedes_manifest_sha256": "a61df281d76899141d538f3c723fac6df967c0e32171043f5153c7ef202c4166",
+ "snapshot_scope": {
+  "external_zenodo_github_snapshot_utc": "2026-12-28T21:26:12Z",
+  "skydex_gate_refreshed_utc": "2026-12-29T00:12:28Z",
+  "note": "External Zenodo API / GitHub Hill & Sharda checksums were captured at 2026-12-28T21:26:12Z (v3); SkyDex hunt/index/repo/PR #4883 metadata were refreshed at 2026-12-29T00:12:28Z (v4/v5/v6). Unembedded external deposits require live recheck after these timestamps."
+ },
+ "companion_catalogue_audit": {
+  "bundle": "run_04/bundle_p2_v11",
+  "skydex_url": "https://skydex.org/hdap-heidelberg-catalogue-timing-audit.md",
+  "skydex_pr": 4883,
+  "zenodo_doi": "10.5281/zenodo.25728686",
+  "manifest_sha256": "1ab93262d9f6e79f91212bba95618fe05169314b8552ddb78d9d57ee232f1522",
+  "batch_count": 338,
+  "overlap_with_579_union": 326,
+  "net_new_in_579_union": 253,
+  "pr_created_utc": "2026-12-28T19:54:47Z",
+  "pr_merged_utc": "2026-12-28T19:56:34Z",
+  "merge_commit_sha": "831b6e53ff484212e4e474ae71cc0bd008b7b613",
+  "shown_M_already_in_v11_via_slips": [
+   "D4785",
+   "D4810",
+   "D4835",
+   "D4976",
+   "D4983"
+  ]
+ },
+ "donal_hill": {
+  "zenodo_doi": "10.5281/zenodo.24090376",
+  "publication_date": "2026-11-09",
+  "zenodo_api_receipt": {
+   "url": "https://zenodo.org/api/records/24090376",
+   "bytes": 4449,
+   "sha256": "a04c33da946761c99f8508cb67ad811aca131c42bf58158c7ef5ff0165c05a76",
+   "doi": "10.5281/zenodo.24090376",
+   "title": "Do flashes on simultaneous Heidelberg plates avoid Earth's shadow? Pre-registered analysis code and settings",
+   "pub_date": "2026-11-09",
+   "files": [
+    {
+     "key": "donalhill/lost-light-heidelberg-registration.zip",
+     "size": 514308,
+     "checksum": "md5:7135c10a1f79798a2ed17dda329931e2"
+    }
+   ]
+  },
+  "github_files": {
+   "record_pairs.csv": {
+    "url": "https://raw.githubusercontent.com/donalhill/lost-light-heidelberg/registration/heidelberg/record_pairs.csv",
+    "bytes": 501313,
+    "sha256": "db8275fc7e663d53209509a2e896c34893e7a762abfd185912a4ea563207ec31"
+   },
+   "logbook.py": {
+    "url": "https://raw.githubusercontent.com/donalhill/lost-light-heidelberg/registration/heidelberg/producers/logbook.py",
+    "bytes": 1056,
+    "sha256": "018e80fa8e743db3c276b9ed24da5c8d6992a25028b8d6683a7f3351163323d6"
+   },
+   "plate_times.py": {
+    "url": "https://raw.githubusercontent.com/donalhill/lost-light-heidelberg/registration/heidelberg/stages/plate_times.py",
+    "bytes": 5233,
+    "sha256": "d0514b26210cf69902d597647f9cd1e5b0737053334aa67ee5bb983bbe5d37a9"
+   }
+  },
+  "counts": {
+   "inverted_bruce_total": 427,
+   "bruce_E": 419,
+   "bruce_open": 8,
+   "double_fault_in_459": [
+    "B7651b"
+   ],
+   "logbook_F_plates": 8,
+   "record_pairs_F_epochs": 6,
+   "record_pairs_F_ids": 11,
+   "catalogue_procedure_headline_bruce_F_within_61s": 25
+  },
+  "embedded_note": "Source ZIP (514 KB) is not embedded in this offline bundle; live recheck uses Zenodo DOI 10.5281/zenodo.24090376 and the pinned GitHub registration files."
+ },
+ "gautam_sharda": {
+  "zenodo_doi": "10.5281/zenodo.25699371",
+  "publication_date": "2026-12-27",
+  "zenodo_api_receipt": {
+   "url": "https://zenodo.org/api/records/25699371",
+   "bytes": 5779,
+   "sha256": "3098d8ad16d5b10b6606a5dbfd221de3b96d6bb8956472cf462db4c60e29d9b2",
+   "doi": "10.5281/zenodo.25699371",
+   "title": "Testing Pre-Sputnik Optical Transient Claims Across Three Glass-Plate Archives: Palomar (POSS-I), Harvard (DASCH DR7), and Heidelberg Simultaneous Twin-Tube (HDAP) Plates (v2.1)",
+   "pub_date": "2026-12-27",
+   "files": [
+    {
+     "key": "GautamSharda/dasch-pre-sputnik-replication-v2.1.2.zip",
+     "size": 14048550,
+     "checksum": "md5:d8fb117e21847ef684ff3114b4f78b6f"
+    }
+   ]
+  },
+  "counts": {
+   "bruce_E_rollover_pairs": 7,
+   "bruce_E_rollover_plates": 14,
+   "overlap_with_579_union": 0,
+   "in_276_plan_zero_shift": [
+    "B6132a",
+    "B6133b"
+   ]
+  },
+  "embedded_note": "Source ZIP (14.0 MB) is not embedded in this offline bundle; live recheck uses Zenodo DOI 10.5281/zenodo.25699371."
+ },
+ "gavo_svn": {
+  "r9476_url": "https://svn.ari.uni-heidelberg.de/svn/gavo/!svn/bc/9476/hdinputs/lswscans/res/plattenkatalog.csv",
+  "r9476_sha256": "54b1cf45585bfaa65415ce3e64965cbde23bd8aa677cdc6755a9016613969636",
+  "r9489_url": "https://svn.ari.uni-heidelberg.de/svn/gavo/!svn/bc/9489/hdinputs/lswscans/res/plattenkatalog.csv",
+  "r9489_sha256": "b8e5af3b7c2dbc475edd6c8781506aadddaba2fb6b59da030dfb5bda2ce95368",
+  "embedded_note": "Normalized projections are embedded in data/observatory_catalogue_r9476.csv and data/observatory_catalogue_r9489.csv."
+ },
+ "bloom_blinddate": {
+  "repo": "https://github.com/profjsb/blinddate",
+  "commit": "e34f5e2 2026-12-27T02:42:13Z",
+  "hdap_plate_overlap": 0,
+  "embedded_note": "Full repository not embedded; requires live recheck for updates after commit e34f5e2."
+ },
+ "gaia_gspc_limitation": "Star matrices in data/filters/stars/*.npz store fitted magnitudes (U,B,V,R,I), positions, and plate photometry from Gaia DR3 gaiadr3.gaia_source LEFT OUTER JOIN gaiadr3.synthetic_photometry_gspc (see provenance_code/filters/bands.py and old.py). Individual Gaia source_ids, GSPC quality flags, and raw FITS strips are not embedded; star-by-star upstream tracing requires live ESA Gaia TAP recheck."
+}

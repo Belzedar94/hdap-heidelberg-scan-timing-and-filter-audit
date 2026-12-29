@@ -1,0 +1,332 @@
+[
+{
+"group": "F time not known",
+"rank": -1,
+"wanted": 5,
+"plate": "B7273a",
+"file": "part1/Bruceplatten/FITS/B7273a.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 33828.956916,
+"corrected_middle_mjd": 33828.956916
+},
+{
+"group": "F time not known",
+"rank": -1,
+"wanted": 5,
+"plate": "B5409a",
+"file": "part1/Bruceplatten/FITS/B5409a.fits",
+"exposure_s": 8997.0,
+"recorded_middle_mjd": 25298.894485,
+"corrected_middle_mjd": 25298.894485
+},
+{
+"group": "F time not known",
+"rank": -1,
+"wanted": 5,
+"plate": "B7275a",
+"file": "part1/Bruceplatten/FITS/B7275a.fits",
+"exposure_s": 7200.0,
+"recorded_middle_mjd": 33829.956916,
+"corrected_middle_mjd": 33829.956916
+},
+{
+"group": "F time not known",
+"rank": -1,
+"wanted": 5,
+"plate": "B7274b",
+"file": "part1/Bruceplatten/FITS/B7274b.fits",
+"exposure_s": 2400.0,
+"recorded_middle_mjd": 33828.956916,
+"corrected_middle_mjd": 33828.956916
+},
+{
+"group": "F time not known",
+"rank": -1,
+"wanted": 5,
+"plate": "B7276b",
+"file": "part1/Bruceplatten/FITS/B7276b.fits",
+"exposure_s": 7200.0,
+"recorded_middle_mjd": 33829.956916,
+"corrected_middle_mjd": 33829.956916
+},
+{
+"group": "F",
+"rank": 0,
+"wanted": 6,
+"plate": "B1713b",
+"file": "part1/Bruceplatten/FITS/B1713b.fits",
+"exposure_s": 12601.0,
+"recorded_middle_mjd": 17641.959624,
+"corrected_middle_mjd": 17641.86071
+},
+{
+"group": "F",
+"rank": 1,
+"wanted": 6,
+"plate": "B1532b",
+"file": "part1/Bruceplatten/FITS/B1532b.fits",
+"exposure_s": 8484.0,
+"recorded_middle_mjd": 17388.931435,
+"corrected_middle_mjd": 17388.96946
+},
+{
+"group": "F",
+"rank": 2,
+"wanted": 6,
+"plate": "B1971a",
+"file": "part1/Bruceplatten/FITS/B1971a.fits",
+"exposure_s": 10921.0,
+"recorded_middle_mjd": 17970.859225,
+"corrected_middle_mjd": 17970.96602
+},
+{
+"group": "F",
+"rank": 3,
+"wanted": 6,
+"plate": "B2168b",
+"file": "part1/Bruceplatten/FITS/B2168b.fits",
+"exposure_s": 25202.0,
+"recorded_middle_mjd": 18244.028067,
+"corrected_middle_mjd": 18243.91934
+},
+{
+"group": "F",
+"rank": 4,
+"wanted": 6,
+"plate": "B1681b",
+"file": "part1/Bruceplatten/FITS/B1681b.fits",
+"exposure_s": 10200.0,
+"recorded_middle_mjd": 17566.96081,
+"corrected_middle_mjd": 17566.11639
+},
+{
+"group": "F",
+"rank": 5,
+"wanted": 6,
+"plate": "B1712a",
+"file": "part1/Bruceplatten/FITS/B1712a.fits",
+"exposure_s": 12601.0,
+"recorded_middle_mjd": 17641.959624,
+"corrected_middle_mjd": 17641.86057
+},
+{
+"group": "F",
+"rank": 6,
+"wanted": 6,
+"plate": "D2331",
+"file": "part2/Walz/FITS/D2331.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 22968.925417,
+"corrected_middle_mjd": 22969.01395
+},
+{
+"group": "F",
+"rank": 7,
+"wanted": 6,
+"plate": "B1346a",
+"file": "part1/Bruceplatten/FITS/B1346a.fits",
+"exposure_s": 9012.0,
+"recorded_middle_mjd": 17156.967708,
+"corrected_middle_mjd": 17156.10084
+},
+{
+"group": "F",
+"rank": 8,
+"wanted": 6,
+"plate": "B495a",
+"file": "part2/Bruceplatten/B495a.fits",
+"exposure_s": 6240.0,
+"recorded_middle_mjd": 15927.101146,
+"corrected_middle_mjd": 15927.94421
+},
+{
+"group": "F",
+"rank": 9,
+"wanted": 6,
+"plate": "B1347b",
+"file": "part1/Bruceplatten/FITS/B1347b.fits",
+"exposure_s": 8988.0,
+"recorded_middle_mjd": 17156.967708,
+"corrected_middle_mjd": 17156.10084
+},
+{
+"group": "F",
+"rank": 10,
+"wanted": 6,
+"plate": "B1680a",
+"file": "part1/Bruceplatten/FITS/B1680a.fits",
+"exposure_s": 10200.0,
+"recorded_middle_mjd": 17566.96081,
+"corrected_middle_mjd": 17566.11625
+},
+{
+"group": "F",
+"rank": 11,
+"wanted": 6,
+"plate": "G637",
+"file": "part2/Wolf/FITS/G637.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 12471.973652,
+"corrected_middle_mjd": 12471.87153
+},
+{
+"group": "F",
+"rank": 12,
+"wanted": 6,
+"plate": "B1716a",
+"file": "part1/Bruceplatten/FITS/B1716a.fits",
+"exposure_s": 5359.0,
+"recorded_middle_mjd": 17651.860799,
+"corrected_middle_mjd": 17651.9436
+},
+{
+"group": "F",
+"rank": 13,
+"wanted": 6,
+"plate": "B1720a",
+"file": "part1/Bruceplatten/FITS/B1720a.fits",
+"exposure_s": 5401.0,
+"recorded_middle_mjd": 17666.948866,
+"corrected_middle_mjd": 17666.86069
+},
+{
+"group": "C",
+"rank": 0,
+"wanted": 6,
+"plate": "G1446",
+"file": "part2/Wolf/FITS/G1446.fits",
+"exposure_s": 9120.0,
+"recorded_middle_mjd": 14728.109109,
+"corrected_middle_mjd": 14729.11189
+},
+{
+"group": "C",
+"rank": 1,
+"wanted": 6,
+"plate": "G1608",
+"file": "part2/Wolf/FITS/G1608.fits",
+"exposure_s": 7200.0,
+"recorded_middle_mjd": 14900.090359,
+"corrected_middle_mjd": 14901.0859
+},
+{
+"group": "C",
+"rank": 2,
+"wanted": 6,
+"plate": "G1613",
+"file": "part2/Wolf/FITS/G1613.fits",
+"exposure_s": 5400.0,
+"recorded_middle_mjd": 14901.097998,
+"corrected_middle_mjd": 14902.10076
+},
+{
+"group": "C",
+"rank": 3,
+"wanted": 6,
+"plate": "G1447",
+"file": "part2/Wolf/FITS/G1447.fits",
+"exposure_s": 9120.0,
+"recorded_middle_mjd": 14728.109109,
+"corrected_middle_mjd": 14729.11189
+},
+{
+"group": "C",
+"rank": 4,
+"wanted": 6,
+"plate": "G1253",
+"file": "part2/Wolf/FITS/G1253.fits",
+"exposure_s": 9000.0,
+"recorded_middle_mjd": 14545.056331,
+"corrected_middle_mjd": 14546.05821
+},
+{
+"group": "C",
+"rank": 5,
+"wanted": 6,
+"plate": "G1435",
+"file": "part2/Wolf/FITS/G1435.fits",
+"exposure_s": 6000.0,
+"recorded_middle_mjd": 14723.05772,
+"corrected_middle_mjd": 14724.06013
+},
+{
+"group": "C",
+"rank": 6,
+"wanted": 6,
+"plate": "G1453",
+"file": "part2/Wolf/FITS/G1453.fits",
+"exposure_s": 8820.0,
+"recorded_middle_mjd": 14731.108067,
+"corrected_middle_mjd": 14732.11091
+},
+{
+"group": "C",
+"rank": 7,
+"wanted": 6,
+"plate": "G1344",
+"file": "part2/Wolf/FITS/G1344.fits",
+"exposure_s": 1800.0,
+"recorded_middle_mjd": 14644.124734,
+"corrected_middle_mjd": 14645.12625
+},
+{
+"group": "C",
+"rank": 8,
+"wanted": 6,
+"plate": "G477",
+"file": "part2/Wolf/FITS/G477.fits",
+"exposure_s": 2100.0,
+"recorded_middle_mjd": 12240.071181,
+"corrected_middle_mjd": 12241.07118
+},
+{
+"group": "C",
+"rank": 9,
+"wanted": 6,
+"plate": "G434",
+"file": "part2/Wolf/FITS/G434.fits",
+"exposure_s": 7200.0,
+"recorded_middle_mjd": 12181.048067,
+"corrected_middle_mjd": 12182.04807
+},
+{
+"group": "C",
+"rank": 10,
+"wanted": 6,
+"plate": "G1059",
+"file": "part2/Wolf/FITS/G1059.fits",
+"exposure_s": 3600.0,
+"recorded_middle_mjd": 13424.088403,
+"corrected_middle_mjd": 13425.08898
+},
+{
+"group": "C",
+"rank": 11,
+"wanted": 6,
+"plate": "G1744",
+"file": "part2/Wolf/FITS/G1744.fits",
+"exposure_s": 6000.0,
+"recorded_middle_mjd": 15083.140012,
+"corrected_middle_mjd": 15084.14043
+},
+{
+"group": "C",
+"rank": 12,
+"wanted": 6,
+"plate": "G482",
+"file": "part2/Wolf/FITS/G482.fits",
+"exposure_s": 1800.0,
+"recorded_middle_mjd": 12242.080556,
+"corrected_middle_mjd": 12243.08056
+},
+{
+"group": "C",
+"rank": 13,
+"wanted": 6,
+"plate": "G435",
+"file": "part2/Wolf/FITS/G435.fits",
+"exposure_s": 7200.0,
+"recorded_middle_mjd": 12181.048067,
+"corrected_middle_mjd": 12182.04807
+}
+]

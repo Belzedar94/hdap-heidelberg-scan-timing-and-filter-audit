@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 704" width="860" height="704" role="img" aria-label="For 21 group F plates with corrected-clock MPC hits (20 exclusive; D4737 has 1 hit on each clock): gray copied archive bar, blue r9476 bar, filled orange dots for corrected hits, open orange ring for D4737 archived hit." font-family="system-ui, 'Segoe UI', Arial, sans-serif">
+<title>Copied clocks (group F)</title>
+<rect width="860" height="704" fill="#ffffff"/>
+<text x="24.0" y="36.0" font-size="20" fill="#191919" text-anchor="start" font-weight="600">Plates that carry the clock of another plate (group F)</text>
+<text x="24.0" y="60.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">21 group F plates with a corrected-clock MPC hit (20 exclusive; D4737 has 1 hit at each clock).</text>
+<text x="24.0" y="78.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Gray bars show the copied archive clock, blue bars the r9476 catalogue clock.</text>
+<rect x="24" y="93" width="22" height="8" rx="4" fill="#b4b4b4"/>
+<text x="54.0" y="101.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">copied archive clock</text>
+<rect x="189" y="93" width="22" height="8" rx="4" fill="#257de0"/>
+<text x="219.0" y="101.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">r9476 catalogue clock</text>
+<circle cx="370" cy="97" r="4.5" fill="#f47230"/>
+<text x="382.0" y="101.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">MPC hit (corrected clock)</text>
+<circle cx="554" cy="97" r="4.5" fill="#ffffff" stroke="#f47230" stroke-width="2"/>
+<text x="566.0" y="101.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">archived-clock hit (D4737)</text>
+<line x1="250.0" y1="136.0" x2="250.0" y2="646.0" stroke="#e4e4e4" stroke-width="1"/>
+<line x1="332.9" y1="136.0" x2="332.9" y2="646.0" stroke="#e4e4e4" stroke-width="1"/>
+<line x1="415.7" y1="136.0" x2="415.7" y2="646.0" stroke="#e4e4e4" stroke-width="1"/>
+<line x1="498.6" y1="136.0" x2="498.6" y2="646.0" stroke="#e4e4e4" stroke-width="1"/>
+<line x1="581.4" y1="136.0" x2="581.4" y2="646.0" stroke="#e4e4e4" stroke-width="1"/>
+<line x1="664.3" y1="136.0" x2="664.3" y2="646.0" stroke="#e4e4e4" stroke-width="1"/>
+<line x1="747.1" y1="136.0" x2="747.1" y2="646.0" stroke="#e4e4e4" stroke-width="1"/>
+<line x1="830.0" y1="136.0" x2="830.0" y2="646.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="250.0" y="664.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">16 h</text>
+<text x="332.9" y="664.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">18 h</text>
+<text x="415.7" y="664.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">20 h</text>
+<text x="498.6" y="664.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">22 h</text>
+<text x="581.4" y="664.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0 h</text>
+<text x="664.3" y="664.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2 h</text>
+<text x="747.1" y="664.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">4 h</text>
+<text x="830.0" y="664.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">6 h</text>
+<text x="24.0" y="158.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B495a</text>
+<text x="84.0" y="158.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1902-06-27</text>
+<text x="236.0" y="158.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B4957b, 1925</text>
+<rect x="633.7" y="146.0" width="96.7" height="6" rx="3" fill="#b4b4b4"><title>B495a, archive: 01:15 to 03:35 UT</title></rect>
+<rect x="486.3" y="156.0" width="79.3" height="6" rx="3" fill="#257de0"><title>B495a, r9476 catalogue: 21:42 to 23:37 UT</title></rect>
+<circle cx="526.3" cy="159.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B495a: published time at corrected clock 22:40 UT</title></circle>
+<text x="24.0" y="182.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1340a</text>
+<text x="84.0" y="182.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1905-11-01</text>
+<text x="236.0" y="182.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B133a, 1901</text>
+<rect x="533.1" y="170.0" width="32.5" height="6" rx="3" fill="#b4b4b4"><title>B1340a, archive: 22:49 to 23:37 UT</title></rect>
+<rect x="570.5" y="180.0" width="68.0" height="6" rx="3" fill="#257de0"><title>B1340a, r9476 catalogue: 23:44 to 01:22 UT</title></rect>
+<circle cx="602.8" cy="183.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1340a: published time at corrected clock 00:31 UT</title></circle>
+<circle cx="602.9" cy="183.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1340a: published time at corrected clock 00:31 UT</title></circle>
+<circle cx="602.9" cy="183.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1340a: published time at corrected clock 00:31 UT</title></circle>
+<circle cx="603.3" cy="183.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1340a: published time at corrected clock 00:31 UT</title></circle>
+<text x="24.0" y="206.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1341b</text>
+<text x="84.0" y="206.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1905-11-01</text>
+<text x="236.0" y="206.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B133a, 1901</text>
+<rect x="533.1" y="194.0" width="32.5" height="6" rx="3" fill="#b4b4b4"><title>B1341b, archive: 22:49 to 23:37 UT</title></rect>
+<rect x="570.6" y="204.0" width="67.9" height="6" rx="3" fill="#257de0"><title>B1341b, r9476 catalogue: 23:44 to 01:22 UT</title></rect>
+<circle cx="602.8" cy="207.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1341b: published time at corrected clock 00:31 UT</title></circle>
+<circle cx="602.9" cy="207.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1341b: published time at corrected clock 00:31 UT</title></circle>
+<circle cx="602.9" cy="207.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1341b: published time at corrected clock 00:31 UT</title></circle>
+<circle cx="603.3" cy="207.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1341b: published time at corrected clock 00:31 UT</title></circle>
+<text x="24.0" y="230.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1342a</text>
+<text x="84.0" y="230.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1905-11-03</text>
+<text x="236.0" y="230.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B133a, 1901</text>
+<rect x="533.1" y="218.0" width="32.5" height="6" rx="3" fill="#b4b4b4"><title>B1342a, archive: 22:49 to 23:37 UT</title></rect>
+<rect x="442.7" y="228.0" width="103.6" height="6" rx="3" fill="#257de0"><title>B1342a, r9476 catalogue: 20:39 to 23:09 UT</title></rect>
+<circle cx="494.8" cy="231.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1342a: published time at corrected clock 21:54 UT</title></circle>
+<circle cx="494.9" cy="231.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1342a: published time at corrected clock 21:54 UT</title></circle>
+<text x="24.0" y="254.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1343b</text>
+<text x="84.0" y="254.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1905-11-03</text>
+<text x="236.0" y="254.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B133a, 1901</text>
+<rect x="533.1" y="242.0" width="32.5" height="6" rx="3" fill="#b4b4b4"><title>B1343b, archive: 22:49 to 23:37 UT</title></rect>
+<rect x="442.9" y="252.0" width="103.6" height="6" rx="3" fill="#257de0"><title>B1343b, r9476 catalogue: 20:39 to 23:09 UT</title></rect>
+<circle cx="494.8" cy="255.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1343b: published time at corrected clock 21:54 UT</title></circle>
+<circle cx="494.9" cy="255.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1343b: published time at corrected clock 21:54 UT</title></circle>
+<text x="24.0" y="278.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1344a</text>
+<text x="84.0" y="278.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1905-11-03</text>
+<text x="236.0" y="278.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B133a, 1901</text>
+<rect x="533.1" y="266.0" width="32.5" height="6" rx="3" fill="#b4b4b4"><title>B1344a, archive: 22:49 to 23:37 UT</title></rect>
+<rect x="561.5" y="276.0" width="117.4" height="6" rx="3" fill="#257de0"><title>B1344a, r9476 catalogue: 23:31 to 02:21 UT</title></rect>
+<circle cx="620.4" cy="279.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1344a: published time at corrected clock 00:56 UT</title></circle>
+<circle cx="620.4" cy="279.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1344a: published time at corrected clock 00:56 UT</title></circle>
+<circle cx="620.6" cy="279.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1344a: published time at corrected clock 00:56 UT</title></circle>
+<circle cx="620.6" cy="279.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1344a: published time at corrected clock 00:56 UT</title></circle>
+<text x="24.0" y="302.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1345b</text>
+<text x="84.0" y="302.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1905-11-03</text>
+<text x="236.0" y="302.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B133a, 1901</text>
+<rect x="533.1" y="290.0" width="32.5" height="6" rx="3" fill="#b4b4b4"><title>B1345b, archive: 22:49 to 23:37 UT</title></rect>
+<rect x="561.6" y="300.0" width="117.4" height="6" rx="3" fill="#257de0"><title>B1345b, r9476 catalogue: 23:31 to 02:21 UT</title></rect>
+<circle cx="620.4" cy="303.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1345b: published time at corrected clock 00:56 UT</title></circle>
+<circle cx="620.4" cy="303.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1345b: published time at corrected clock 00:56 UT</title></circle>
+<circle cx="620.6" cy="303.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1345b: published time at corrected clock 00:56 UT</title></circle>
+<circle cx="620.6" cy="303.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1345b: published time at corrected clock 00:56 UT</title></circle>
+<text x="24.0" y="326.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1346a</text>
+<text x="84.0" y="326.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1905-11-07</text>
+<text x="236.0" y="326.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B133a, 1901</text>
+<rect x="533.1" y="314.0" width="32.5" height="6" rx="3" fill="#b4b4b4"><title>B1346a, archive: 22:49 to 23:37 UT</title></rect>
+<rect x="629.8" y="324.0" width="103.7" height="6" rx="3" fill="#257de0"><title>B1346a, r9476 catalogue: 01:10 to 03:40 UT</title></rect>
+<circle cx="681.9" cy="327.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1346a: published time at corrected clock 02:25 UT</title></circle>
+<circle cx="682.0" cy="327.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1346a: published time at corrected clock 02:25 UT</title></circle>
+<text x="24.0" y="350.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1347b</text>
+<text x="84.0" y="350.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1905-11-07</text>
+<text x="236.0" y="350.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B133a, 1901</text>
+<rect x="533.1" y="338.0" width="32.5" height="6" rx="3" fill="#b4b4b4"><title>B1347b, archive: 22:49 to 23:37 UT</title></rect>
+<rect x="630.0" y="348.0" width="103.4" height="6" rx="3" fill="#257de0"><title>B1347b, r9476 catalogue: 01:10 to 03:40 UT</title></rect>
+<circle cx="681.9" cy="351.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1347b: published time at corrected clock 02:25 UT</title></circle>
+<circle cx="682.0" cy="351.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1347b: published time at corrected clock 02:25 UT</title></circle>
+<text x="24.0" y="374.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1530b</text>
+<text x="84.0" y="374.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1906-06-26</text>
+<text x="236.0" y="374.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B152b, 1901</text>
+<rect x="451.1" y="362.0" width="124.3" height="6" rx="3" fill="#b4b4b4"><title>B1530b, archive: 20:51 to 23:51 UT</title></rect>
+<rect x="504.3" y="372.0" width="110.5" height="6" rx="3" fill="#257de0"><title>B1530b, r9476 catalogue: 22:08 to 00:48 UT</title></rect>
+<circle cx="559.8" cy="375.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1530b: published time at corrected clock 23:28 UT</title></circle>
+<text x="24.0" y="398.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1531a</text>
+<text x="84.0" y="398.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1906-06-27</text>
+<text x="236.0" y="398.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B152b, 1901</text>
+<rect x="451.1" y="386.0" width="124.3" height="6" rx="3" fill="#b4b4b4"><title>B1531a, archive: 20:51 to 23:51 UT</title></rect>
+<rect x="502.1" y="396.0" width="97.7" height="6" rx="3" fill="#257de0"><title>B1531a, r9476 catalogue: 22:05 to 00:26 UT</title></rect>
+<circle cx="551.4" cy="399.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1531a: published time at corrected clock 23:16 UT</title></circle>
+<text x="24.0" y="422.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1532b</text>
+<text x="84.0" y="422.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1906-06-27</text>
+<text x="236.0" y="422.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B152b, 1901</text>
+<rect x="451.1" y="410.0" width="124.3" height="6" rx="3" fill="#b4b4b4"><title>B1532b, archive: 20:51 to 23:51 UT</title></rect>
+<rect x="502.2" y="420.0" width="97.6" height="6" rx="3" fill="#257de0"><title>B1532b, r9476 catalogue: 22:05 to 00:26 UT</title></rect>
+<circle cx="551.4" cy="423.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1532b: published time at corrected clock 23:16 UT</title></circle>
+<text x="24.0" y="446.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1680a</text>
+<text x="84.0" y="446.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1906-12-22</text>
+<text x="236.0" y="446.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B167b, 1901</text>
+<rect x="483.1" y="434.0" width="118.8" height="6" rx="3" fill="#b4b4b4"><title>B1680a, archive: 21:37 to 00:29 UT</title></rect>
+<rect x="638.3" y="444.0" width="117.4" height="6" rx="3" fill="#257de0"><title>B1680a, r9476 catalogue: 01:22 to 04:12 UT</title></rect>
+<circle cx="697.4" cy="447.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1680a: published time at corrected clock 02:47 UT</title></circle>
+<text x="24.0" y="470.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1681b</text>
+<text x="84.0" y="470.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1906-12-22</text>
+<text x="236.0" y="470.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B167b, 1901</text>
+<rect x="483.1" y="458.0" width="118.8" height="6" rx="3" fill="#b4b4b4"><title>B1681b, archive: 21:37 to 00:29 UT</title></rect>
+<rect x="638.5" y="468.0" width="117.4" height="6" rx="3" fill="#257de0"><title>B1681b, r9476 catalogue: 01:22 to 04:12 UT</title></rect>
+<circle cx="697.4" cy="471.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1681b: published time at corrected clock 02:47 UT</title></circle>
+<text x="24.0" y="494.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1712a</text>
+<text x="84.0" y="494.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1907-03-07</text>
+<text x="236.0" y="494.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B1711b, 1907</text>
+<rect x="510.9" y="482.0" width="60.8" height="6" rx="3" fill="#b4b4b4"><title>B1712a, archive: 22:17 to 23:45 UT</title></rect>
+<rect x="370.3" y="492.0" width="145.0" height="6" rx="3" fill="#257de0"><title>B1712a, r9476 catalogue: 18:54 to 22:24 UT</title></rect>
+<circle cx="443.3" cy="495.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1712a: published time at corrected clock 20:39 UT</title></circle>
+<circle cx="443.3" cy="495.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1712a: published time at corrected clock 20:39 UT</title></circle>
+<circle cx="443.3" cy="495.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1712a: published time at corrected clock 20:40 UT</title></circle>
+<circle cx="443.5" cy="495.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1712a: published time at corrected clock 20:40 UT</title></circle>
+<text x="24.0" y="518.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1713b</text>
+<text x="84.0" y="518.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1907-03-07</text>
+<text x="236.0" y="518.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B1711b, 1907</text>
+<rect x="510.9" y="506.0" width="60.8" height="6" rx="3" fill="#b4b4b4"><title>B1713b, archive: 22:17 to 23:45 UT</title></rect>
+<rect x="370.4" y="516.0" width="145.0" height="6" rx="3" fill="#257de0"><title>B1713b, r9476 catalogue: 18:54 to 22:24 UT</title></rect>
+<circle cx="443.3" cy="519.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1713b: published time at corrected clock 20:39 UT</title></circle>
+<circle cx="443.3" cy="519.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1713b: published time at corrected clock 20:39 UT</title></circle>
+<circle cx="443.3" cy="519.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1713b: published time at corrected clock 20:40 UT</title></circle>
+<circle cx="443.5" cy="519.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1713b: published time at corrected clock 20:40 UT</title></circle>
+<text x="24.0" y="542.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1971a</text>
+<text x="84.0" y="542.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1908-01-30</text>
+<text x="236.0" y="542.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B1970b, 1908</text>
+<rect x="372.4" y="530.0" width="138.1" height="6" rx="3" fill="#b4b4b4"><title>B1971a, archive: 18:57 to 22:17 UT</title></rect>
+<rect x="481.4" y="540.0" width="132.6" height="6" rx="3" fill="#257de0"><title>B1971a, r9476 catalogue: 21:35 to 00:47 UT</title></rect>
+<circle cx="548.1" cy="543.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1971a: published time at corrected clock 23:11 UT</title></circle>
+<circle cx="548.1" cy="543.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1971a: published time at corrected clock 23:11 UT</title></circle>
+<text x="24.0" y="566.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B1972b</text>
+<text x="84.0" y="566.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1908-01-30</text>
+<text x="236.0" y="566.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B1970b, 1908</text>
+<rect x="372.4" y="554.0" width="138.1" height="6" rx="3" fill="#b4b4b4"><title>B1972b, archive: 18:57 to 22:17 UT</title></rect>
+<rect x="481.5" y="564.0" width="132.6" height="6" rx="3" fill="#257de0"><title>B1972b, r9476 catalogue: 21:35 to 00:47 UT</title></rect>
+<circle cx="548.1" cy="567.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1972b: published time at corrected clock 23:11 UT</title></circle>
+<circle cx="548.1" cy="567.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B1972b: published time at corrected clock 23:11 UT</title></circle>
+<text x="24.0" y="590.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B2167a</text>
+<text x="84.0" y="590.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1908-10-29</text>
+<text x="236.0" y="590.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B2166b, 1908</text>
+<rect x="567.9" y="578.0" width="82.9" height="6" rx="3" fill="#b4b4b4"><title>B2167a, archive: 23:40 to 01:40 UT</title></rect>
+<rect x="356.1" y="588.0" width="290.0" height="6" rx="3" fill="#257de0"><title>B2167a, r9476 catalogue: 18:33 to 01:33 UT</title></rect>
+<circle cx="501.5" cy="591.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B2167a: published time at corrected clock 22:04 UT</title></circle>
+<text x="24.0" y="614.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">B2168b</text>
+<text x="84.0" y="614.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1908-10-29</text>
+<text x="236.0" y="614.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">B2166b, 1908</text>
+<rect x="567.9" y="602.0" width="82.9" height="6" rx="3" fill="#b4b4b4"><title>B2168b, archive: 23:40 to 01:40 UT</title></rect>
+<rect x="356.2" y="612.0" width="290.0" height="6" rx="3" fill="#257de0"><title>B2168b, r9476 catalogue: 18:33 to 01:33 UT</title></rect>
+<circle cx="501.5" cy="615.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>B2168b: published time at corrected clock 22:04 UT</title></circle>
+<text x="24.0" y="638.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">D4737</text>
+<text x="84.0" y="638.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1936-08-15</text>
+<text x="236.0" y="638.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">D4736, 1936</text>
+<rect x="455.5" y="626.0" width="40.5" height="6" rx="3" fill="#b4b4b4"><title>D4737, archive: 20:57 to 21:56 UT</title></rect>
+<rect x="496.4" y="636.0" width="40.5" height="6" rx="3" fill="#257de0"><title>D4737, r9476 catalogue: 21:56 to 22:55 UT</title></rect>
+<circle cx="475.2" cy="629.0" r="4.5" fill="#ffffff" stroke="#f47230" stroke-width="2"><title>D4737: published time at archived clock 21:26 UT</title></circle>
+<circle cx="516.6" cy="639.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>D4737: published time at corrected clock 22:26 UT</title></circle>
+<text x="24.0" y="132.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">plate, date</text>
+<text x="236.0" y="132.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">clock of</text>
+<text x="24.0" y="688.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Hours are UT. Multi-exposure spans (e.g. B1716a/B1717b) show start-to-end brackets, not a single photon-weighted midpoint.</text>
+</svg>

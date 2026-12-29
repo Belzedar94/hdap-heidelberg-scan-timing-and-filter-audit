@@ -1,0 +1,2003 @@
+{
+ "rows": 19603,
+ "plates": 19591,
+ "plates_twice_in_the_table": 12,
+ "first_and_last_date": [
+  "1887-11-16",
+  "2000-08-28"
+ ],
+ "starts_before_1887": [
+  "D4849",
+  "D5028",
+  "D5029",
+  "D5158"
+ ],
+ "by_telescope": {
+  "Bruce double astrograph": 8789,
+  "Calar Alto 1.23 m": 81,
+  "Calar Alto 2.2 m": 80,
+  "Calar Alto 3.5 m": 35,
+  "Calar Alto Schmidt": 401,
+  "La Silla 2.2 m": 48,
+  "Walz reflector": 4035,
+  "Wolf's double astrograph": 6122
+ },
+ "rows_with_a_filter_entry": 630,
+ "plates_with_a_shared_fault_and_a_filter_entry": 22,
+ "rows_with_a_catalogue_row": 19591,
+ "plates_without_a_catalogue_row": [
+  "B6150a",
+  "B6151b",
+  "B6152a",
+  "B6153b",
+  "B6156a",
+  "B6157b",
+  "B6168a",
+  "B6169b",
+  "B6194a",
+  "B6195b",
+  "B7401a",
+  "B7402b"
+ ],
+ "scan_headers_read": 613,
+ "scan_headers_that_differ_from_the_catalogue_clock_by_more_than_300_s": [
+  "D4608",
+  "D5149",
+  "G1214",
+  "G1276",
+  "G1608",
+  "G2632",
+  "G585",
+  "G750",
+  "G947",
+  "G948",
+  "G950",
+  "G951",
+  "G965"
+ ],
+ "published_positions_024": 18636,
+ "published_positions_by_part": {
+  "C": 189,
+  "D": 16445,
+  "N": 728,
+  "U": 1274
+ },
+ "published_positions_with_fractional_minutes_or_less": 4138,
+ "date_obs_is_the_mean_of_the_recorded_times": 19603,
+ "group_E": {
+  "rows": 552,
+  "plates": 549,
+  "first_and_last_recorded_date": [
+   "1925-03-18",
+   "1988-03-07"
+  ],
+  "by_telescope": {
+   "Bruce double astrograph": 419,
+   "Calar Alto 1.23 m": 13,
+   "Calar Alto 2.2 m": 11,
+   "Calar Alto 3.5 m": 1,
+   "Walz reflector": 104,
+   "Wolf's double astrograph": 1
+  },
+  "by_status": {
+   "likely": 20,
+   "shown": 529
+  },
+  "with_own_published_positions": 149,
+  "with_positions_at_the_recorded_time": 0,
+  "right_time_already_in": {
+   "neither": 513,
+   "r9489": 36
+  },
+  "sun_up_at_recorded_middle": 549,
+  "sun_up_at_corrected_middle": 0,
+  "bruce": 419,
+  "others": 130,
+  "bruce_ending_before_start_all": 427,
+  "new_day_not_marked": 473,
+  "new_day_not_marked_by_telescope": {
+   "Bruce double astrograph": 419,
+   "Calar Alto 1.23 m": 13,
+   "Calar Alto 2.2 m": 11,
+   "Calar Alto 3.5 m": 1,
+   "Walz reflector": 29
+  },
+  "end_below_zero": 76,
+  "end_below_zero_by_telescope": {
+   "Walz reflector": 75,
+   "Wolf's double astrograph": 1
+  },
+  "exact_within_61_s": 528,
+  "others_by_status": {
+   "likely": 5,
+   "shown": 125
+  },
+  "lowest_sun_at_recorded_middle": 14.27,
+  "highest_sun_at_corrected_middle": -15.9,
+  "a_day_earlier_not_explained_5_min_4_deg": 10,
+  "these_plates": [
+   "B7445a",
+   "B7446b"
+  ],
+  "unsolved": 26,
+  "unsolved_and_in_no_other_list": [
+   "A218",
+   "B4214b",
+   "B4246b",
+   "B5293b",
+   "B7468b",
+   "B8292b",
+   "B8936b",
+   "B9463b",
+   "B9713b",
+   "C457",
+   "D1224",
+   "D4717",
+   "D5124",
+   "D5149",
+   "G1559",
+   "G1593",
+   "G585",
+   "G6921",
+   "G750",
+   "G8324",
+   "G8327",
+   "G947",
+   "G948",
+   "G950",
+   "G951"
+  ]
+ },
+ "group_M": {
+  "rows": 30,
+  "plates": 30,
+  "first_and_last_recorded_date": [
+   "1935-11-23",
+   "1939-08-14"
+  ],
+  "by_telescope": {
+   "Walz reflector": 30
+  },
+  "by_status": {
+   "likely": 1,
+   "shown": 29
+  },
+  "with_own_published_positions": 10,
+  "with_positions_at_the_recorded_time": 1,
+  "right_time_already_in": {
+   "neither": 30
+  },
+  "sun_up_at_recorded_middle": 0,
+  "sun_up_at_corrected_middle": 0,
+  "first_and_last_plate": [
+   "D4650",
+   "D5140"
+  ],
+  "joined_to_a_plate_of_the_same_field": 27,
+  "longest_gap_min": 9.0,
+  "with_neither": [
+   "D4727"
+  ],
+  "other_plates_with_a_start_below_zero": 24,
+  "of_these_by_telescope": {
+   "Bruce double astrograph": 4,
+   "Walz reflector": 18,
+   "Wolf's double astrograph": 2
+  },
+  "of_these_dates": [
+   "1925-05-16",
+   "1937-10-29"
+  ],
+  "of_these_joined_at_the_recorded_time": 17,
+  "of_these_with_positions_at_the_recorded_time": 6,
+  "of_these_with_neither": [
+   "B5009a",
+   "B5010b",
+   "D3020",
+   "G8379",
+   "G8380"
+  ],
+  "walz_clock_values_below_zero": {
+   "values": 125,
+   "plates": 123,
+   "lowest_min": -34.12,
+   "highest_min": -0.05
+  }
+ },
+ "group_N": {
+  "rows": 147,
+  "plates": 147,
+  "first_and_last_recorded_date": [
+   "1892-06-27",
+   "1893-05-21"
+  ],
+  "by_telescope": {
+   "Wolf's double astrograph": 147
+  },
+  "by_status": {
+   "likely": 10,
+   "shown": 34,
+   "shown, run-level support": 103
+  },
+  "with_own_published_positions": 34,
+  "with_positions_at_the_recorded_time": 0,
+  "right_time_already_in": {
+   "neither": 147
+  },
+  "sun_up_at_recorded_middle": 142,
+  "sun_up_at_corrected_middle": 0,
+  "run_G498_to_G746": {
+   "only 12 h later": 148,
+   "only as recorded": 2
+  },
+  "run_plates": 150,
+  "run_actual_last_archived_plate": "G745",
+  "run_actual_last_archived_date": "1893-05-21",
+  "before_and_after_G383_to_G792": {
+   "neither": 1,
+   "only as recorded": 113
+  },
+  "run_plates_in_other_groups": {
+   "G515": "F",
+   "G585": "E?",
+   "G637": "F"
+  },
+  "shown_with_own_mpc": 34,
+  "shown_run_level_support": 103,
+  "run_level_with_strict_join": 13,
+  "run_level_with_r9476_date_advance": 9,
+  "run_level_with_join_or_date_advance": 20,
+  "run_level_without_plate_discriminator": 83,
+  "strict_int_s_joins_total": 17,
+  "archived_below_zero_sun_and_above_zero_target_margins": [
+   "G572",
+   "G574",
+   "G635"
+  ],
+  "archived_target_below_zero": [
+   "G498",
+   "G499",
+   "G500",
+   "G501",
+   "G502",
+   "G503",
+   "G504",
+   "G505",
+   "G510",
+   "G511",
+   "G512",
+   "G516",
+   "G517",
+   "G518",
+   "G519",
+   "G520",
+   "G521",
+   "G522",
+   "G523",
+   "G524",
+   "G525",
+   "G526",
+   "G527",
+   "G528",
+   "G529",
+   "G530",
+   "G531",
+   "G532",
+   "G533",
+   "G534",
+   "G535",
+   "G536",
+   "G537",
+   "G538",
+   "G540",
+   "G541",
+   "G542",
+   "G545",
+   "G546",
+   "G548",
+   "G549",
+   "G550",
+   "G551",
+   "G552",
+   "G554",
+   "G556",
+   "G558",
+   "G560",
+   "G562",
+   "G568",
+   "G577",
+   "G579",
+   "G581",
+   "G583",
+   "G588",
+   "G592",
+   "G594",
+   "G595",
+   "G597",
+   "G600",
+   "G602",
+   "G603",
+   "G605",
+   "G608",
+   "G610",
+   "G612",
+   "G615",
+   "G618",
+   "G620",
+   "G633",
+   "G636",
+   "G639",
+   "G641",
+   "G642",
+   "G644",
+   "G645",
+   "G647",
+   "G648",
+   "G649",
+   "G651",
+   "G652",
+   "G654",
+   "G655",
+   "G656",
+   "G658",
+   "G659",
+   "G661",
+   "G662",
+   "G664",
+   "G665",
+   "G667",
+   "G668",
+   "G670",
+   "G674",
+   "G675",
+   "G677",
+   "G678",
+   "G683",
+   "G684",
+   "G686",
+   "G687",
+   "G689",
+   "G690",
+   "G691",
+   "G693",
+   "G694",
+   "G695",
+   "G696",
+   "G698",
+   "G699",
+   "G707",
+   "G713",
+   "G714",
+   "G718",
+   "G719",
+   "G721",
+   "G726",
+   "G727",
+   "G732",
+   "G736",
+   "G742",
+   "G743",
+   "G745"
+  ],
+  "catalogue_date_is_the_corrected_date_and_not_the_archive_date": 12,
+  "corrected_time_after_midnight": 12,
+  "published_positions_12_h_later": 49,
+  "published_positions_12_h_earlier": 0,
+  "highest_sun_at_corrected_middle": -11.49
+ },
+ "group_C": {
+  "rows": 54,
+  "plates": 54,
+  "first_and_last_recorded_date": [
+   "1892-03-24",
+   "1902-06-19"
+  ],
+  "by_telescope": {
+   "Wolf's double astrograph": 54
+  },
+  "by_status": {
+   "likely": 11,
+   "shown": 41,
+   "shown, exposures of several nights": 2
+  },
+  "with_own_published_positions": 11,
+  "with_positions_at_the_recorded_time": 0,
+  "right_time_already_in": {
+   "r9476": 54
+  },
+  "sun_up_at_recorded_middle": 0,
+  "sun_up_at_corrected_middle": 0,
+  "plate_order_better": 40,
+  "plate_order_worse": 1,
+  "positions_only_at_the_corrected_time": 11,
+  "control_same_clock_style_same_date": 187,
+  "control_positions_only_at_the_recorded_time": 15,
+  "control_positions_only_a_day_later": 0,
+  "control_the_plates": []
+ },
+ "group_F": {
+  "rows": 51,
+  "plates": 51,
+  "first_and_last_recorded_date": [
+   "1887-11-16",
+   "1991-05-15"
+  ],
+  "by_telescope": {
+   "Bruce double astrograph": 30,
+   "Calar Alto 1.23 m": 1,
+   "Calar Alto 3.5 m": 1,
+   "La Silla 2.2 m": 1,
+   "Walz reflector": 5,
+   "Wolf's double astrograph": 13
+  },
+  "by_status": {
+   "clock of another plate, right time not known": 13,
+   "likely": 1,
+   "shown": 30,
+   "shown, exposures of several nights, see the last catalogue": 7
+  },
+  "with_own_published_positions": 21,
+  "with_positions_at_the_recorded_time": 1,
+  "right_time_already_in": {
+   "neither": 15,
+   "r9476": 36
+  },
+  "sun_up_at_recorded_middle": 0,
+  "sun_up_at_corrected_middle": 0,
+  "sources": 29,
+  "pre_veto_above_row_candidates": 50,
+  "vetoed_by_archived_mpc": [
+   "G973"
+  ],
+  "post_veto_above_row": 49,
+  "same_jd_via_D4441": [
+   "G5",
+   "G7"
+  ],
+  "right_time_known": 31,
+  "right_time_not_known": [
+   "B5409a",
+   "B7273a",
+   "B7274b",
+   "B7275a",
+   "B7276b",
+   "C363",
+   "D349",
+   "D4291",
+   "F7091",
+   "G5",
+   "G7",
+   "G218",
+   "H50"
+  ],
+  "several_nights": [
+   "G1192",
+   "G1193",
+   "G1216",
+   "G1217",
+   "G785",
+   "G787",
+   "G809"
+  ],
+  "rows_above": {
+   "0": 2,
+   "1": 24,
+   "2": 12,
+   "3": 4,
+   "4": 2,
+   "5": 1,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "10": 1,
+   "11": 2
+  },
+  "years_between_the_plates_up_to": 46,
+  "positions_at_corrected_time": 21,
+  "positions_only_at_the_corrected_time": 20,
+  "positions_at_both_clocks": [
+   "D4737"
+  ],
+  "exposure_fits_the_catalogue_interval_and_not_the_archive": 23,
+  "found_with_other_rows": {
+   "1 to 12 above": 50,
+   "1 to 12 below": [
+    "G965"
+   ],
+   "13 to 24 above": [],
+   "13 to 24 below": [],
+   "25 to 36 above": [
+    "H50"
+   ],
+   "25 to 36 below": [],
+   "101 to 112 above": [],
+   "101 to 112 below": []
+  }
+ },
+ "julian_date_in_the_last_catalogue": {
+  "E": {
+   "as in the archive": 552
+  },
+  "M": {
+   "as in the archive": 30
+  },
+  "N": {
+   "as in the archive": 126,
+   "other": 21
+  },
+  "C": {
+   "one day too late": 54
+  },
+  "F": {
+   "one day too late": 4,
+   "other": 2,
+   "right": 25
+  }
+ },
+ "shared_faults": {
+  "plates": 818,
+  "shown": 775,
+  "likely": 43,
+  "not_counted_clock_of_another_plate_right_time_not_known": 13,
+  "reported_before_by_D_Hill": 419,
+  "outside_hill_bruce_e_baseline": 399,
+  "outside_hill_bruce_e_baseline_and_shown": 371,
+  "of_these_right_time_in_the_last_catalogue": 78,
+  "of_these_right_time_only_in_r9489": 33,
+  "of_these_right_time_in_neither": 260,
+  "of_these_exposures_of_several_nights": [
+   "G1192",
+   "G1193",
+   "G1216",
+   "G1217",
+   "G1262",
+   "G1263",
+   "G785",
+   "G787",
+   "G809"
+  ],
+  "in_two_groups": 0,
+  "with_a_single_slip_too": [
+   "B7651b",
+   "B8216b",
+   "B8260a",
+   "B8261b",
+   "D5128",
+   "G707",
+   "G709",
+   "G711",
+   "G722"
+  ],
+  "start_moves_to_another_date": 96,
+  "of_371_shown_overlapping_v11_companion": 267,
+  "of_371_shown_additional_beyond_v11_companion": 104
+ },
+ "slips": {
+  "by_status": {
+   "likely": 101,
+   "open": 3,
+   "shown": 92
+  },
+  "shown_by": {
+   "impossible as recorded, Moon in the shadow of the Earth": 1,
+   "impossible as recorded, last catalogue": 1,
+   "last catalogue, end before start as recorded": 1,
+   "last catalogue, plate order": 9,
+   "last catalogue, plate order, telescope not yet built": 1,
+   "last catalogue, plate order, telescope not yet built, star motions on the scan": 2,
+   "last catalogue, twin plate with published positions, plate order": 1,
+   "last catalogue, twin plate, plate order, impossible as recorded": 1,
+   "plate order, comet not yet discovered": 2,
+   "plate order, impossible as recorded": 6,
+   "plate order, star motions on the scan": 2,
+   "published positions": 20,
+   "published positions, last catalogue, plate order, telescope not yet built, star motions on the scan": 1,
+   "published positions, plate order": 29,
+   "twin plate with published positions": 2,
+   "twin plate with published positions, plate order": 4,
+   "twin plate with published positions, plate order, impossible as recorded, star motions on the scan": 1,
+   "twin plate with published positions, plate order, star motions on the scan": 1,
+   "twin plate, plate order": 7
+  },
+  "shown_changes": {
+   "+1 d": 22,
+   "+1 month": 19,
+   "+1 y": 10,
+   "+10 d": 2,
+   "+10 month": 1,
+   "+100 y": 4,
+   "+12 h": 2,
+   "+2 month": 5,
+   "+20 d": 1,
+   "+3 month": 2,
+   "+364 d": 1,
+   "+8978 d": 1,
+   "+9497 d": 1,
+   "-1 d": 10,
+   "-1 month": 2,
+   "-1 y": 2,
+   "-100 y": 2,
+   "-3 month": 2,
+   "-6 month": 1,
+   "-9 y": 1,
+   "other clock": 1
+  },
+  "likely_by": {
+   "impossible as recorded": 11,
+   "last catalogue": 12,
+   "plate order": 35,
+   "plate order, begun after midnight": 43
+  },
+  "open": [
+   "B1588a",
+   "B8936b",
+   "B9714b"
+  ],
+  "shown_with_the_right_date_in_the_last_catalogue": 17,
+  "shown_right_time_already_in": {
+   "neither": 66,
+   "r9476": 26
+  },
+  "reciprocal_twin_pairs": 3901,
+  "twins_with_other_dates": 21,
+  "wrong_by_200_days_or_more": 23,
+  "archive_right_and_catalogue_wrong": [
+   "G973"
+  ],
+  "exposures_of_several_nights": [
+   "G1381",
+   "G1382"
+  ]
+ },
+ "flagged_time_outside_hill_bruce_e_baseline": {
+  "shared_fault": 371,
+  "single_slips_on_other_plates": 88,
+  "together": 459,
+  "slips_right_time_already_in": {
+   "neither": 62,
+   "r9476": 26
+  },
+  "single_slips_on_plates_of_D_Hill": [
+   "B7651b"
+  ],
+  "with_own_published_positions": 156,
+  "overlapping_v11_companion": 326,
+  "additional_time_ids_beyond_v11_companion": 133
+ },
+ "open_points": {
+  "plates": 28,
+  "other_clock_in_a_catalogue": [
+   "D2909",
+   "D2942",
+   "G500",
+   "G554",
+   "G641",
+   "G695",
+   "G696",
+   "G701",
+   "G702"
+  ],
+  "named_object_outside_the_field": [
+   "D2931",
+   "D4674",
+   "D5082",
+   "D5128",
+   "F0c",
+   "G502",
+   "G503",
+   "G504",
+   "G505",
+   "G600",
+   "G603",
+   "G605",
+   "G674",
+   "G675",
+   "G690",
+   "G691",
+   "G694",
+   "G722",
+   "G748"
+  ]
+ },
+ "slip_control": {
+  "real_clock": [
+   63,
+   39,
+   50
+  ],
+  "clock_moved_by_min": {
+   "-35": [
+    9,
+    1,
+    0
+   ],
+   "-25": [
+    10,
+    2,
+    0
+   ],
+   "-15": [
+    11,
+    1,
+    0
+   ],
+   "15": [
+    15,
+    4,
+    0
+   ],
+   "25": [
+    16,
+    2,
+    0
+   ],
+   "35": [
+    9,
+    0,
+    0
+   ]
+  },
+  "meaning": "plates with a hit, with two or more asteroids, accepted"
+ },
+ "after_midnight_order_test": {
+  "Calar Alto, no published positions / both": 37,
+  "Calar Alto, no published positions / neither": 10,
+  "Calar Alto, no published positions / next date only": 20,
+  "Calar Alto, no published positions / recorded date only": 13,
+  "group C, corrected / both": 27,
+  "group C, corrected / recorded date only": 23,
+  "next date shown / both": 3,
+  "next date shown / next date only": 15,
+  "no published position / both": 917,
+  "no published position / neither": 15,
+  "no published position / next date only": 23,
+  "no published position / recorded date only": 584,
+  "published positions at the date used / both": 273,
+  "published positions at the date used / recorded date only": 122
+ },
+ "census_not_seen_before": {
+  "C": {
+   "plates": 54,
+   "plates_with_a_match": 0,
+   "times_within_6_h": 0,
+   "within_5_min_of_the_corrected_middle": 0,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 0,
+   "distinct_mpc_lines_within_6_h": 0,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "E": {
+   "plates": 521,
+   "plates_with_a_match": 26,
+   "times_within_6_h": 71,
+   "within_5_min_of_the_corrected_middle": 60,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 45,
+   "distinct_mpc_lines_within_6_h": 56,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "E Bruce, reported before by D. Hill": {
+   "plates": 418,
+   "plates_with_a_match": 20,
+   "times_within_6_h": 54,
+   "within_5_min_of_the_corrected_middle": 51,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 36,
+   "distinct_mpc_lines_within_6_h": 39,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "E other telescopes": {
+   "plates": 103,
+   "plates_with_a_match": 6,
+   "times_within_6_h": 17,
+   "within_5_min_of_the_corrected_middle": 9,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 9,
+   "distinct_mpc_lines_within_6_h": 17,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "F": {
+   "plates": 31,
+   "plates_with_a_match": 2,
+   "times_within_6_h": 5,
+   "within_5_min_of_the_corrected_middle": 4,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 2,
+   "distinct_mpc_lines_within_6_h": 3,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "M": {
+   "plates": 29,
+   "plates_with_a_match": 1,
+   "times_within_6_h": 1,
+   "within_5_min_of_the_corrected_middle": 1,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 1,
+   "distinct_mpc_lines_within_6_h": 1,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "N": {
+   "plates": 147,
+   "plates_with_a_match": 2,
+   "times_within_6_h": 2,
+   "within_5_min_of_the_corrected_middle": 2,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 1,
+   "distinct_mpc_lines_within_6_h": 1,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "control Bruce 1920 to 1965": {
+   "plates": 4170,
+   "plates_with_a_match": 475,
+   "times_within_6_h": 1190,
+   "within_5_min_of_the_corrected_middle": 1166,
+   "within_5_min_of_the_recorded_middle": 1166,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 642,
+   "distinct_mpc_lines_within_6_h": 656,
+   "distinct_mpc_lines_recorded": 642,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "control Walz 1920 to 1942": {
+   "plates": 2474,
+   "plates_with_a_match": 140,
+   "times_within_6_h": 420,
+   "within_5_min_of_the_corrected_middle": 186,
+   "within_5_min_of_the_recorded_middle": 186,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 1
+   },
+   "distinct_mpc_lines_within_5_min": 186,
+   "distinct_mpc_lines_within_6_h": 222,
+   "distinct_mpc_lines_recorded": 186,
+   "distinct_mpc_lines_at_shifts": 1
+  },
+  "control Wolf 1891 to 1895": {
+   "plates": 409,
+   "plates_with_a_match": 13,
+   "times_within_6_h": 19,
+   "within_5_min_of_the_corrected_middle": 18,
+   "within_5_min_of_the_recorded_middle": 18,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 13,
+   "distinct_mpc_lines_within_6_h": 14,
+   "distinct_mpc_lines_recorded": 13,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "control Wolf, begun after midnight, same date in the catalogue": {
+   "plates": 178,
+   "plates_with_a_match": 0,
+   "times_within_6_h": 2,
+   "within_5_min_of_the_corrected_middle": 0,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 0,
+   "distinct_mpc_lines_within_6_h": 1,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  }
+ },
+ "census_development": {
+  "C": {
+   "plates": 54,
+   "plates_with_a_match": 11,
+   "times_within_6_h": 21,
+   "within_5_min_of_the_corrected_middle": 14,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 8,
+   "distinct_mpc_lines_within_6_h": 12,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "E": {
+   "plates": 521,
+   "plates_with_a_match": 146,
+   "times_within_6_h": 851,
+   "within_5_min_of_the_corrected_middle": 774,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 459,
+   "distinct_mpc_lines_within_6_h": 533,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "E Bruce, reported before by D. Hill": {
+   "plates": 418,
+   "plates_with_a_match": 118,
+   "times_within_6_h": 726,
+   "within_5_min_of_the_corrected_middle": 722,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 407,
+   "distinct_mpc_lines_within_6_h": 408,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "E other telescopes": {
+   "plates": 103,
+   "plates_with_a_match": 28,
+   "times_within_6_h": 125,
+   "within_5_min_of_the_corrected_middle": 52,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 52,
+   "distinct_mpc_lines_within_6_h": 125,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "F": {
+   "plates": 31,
+   "plates_with_a_match": 21,
+   "times_within_6_h": 99,
+   "within_5_min_of_the_corrected_middle": 89,
+   "within_5_min_of_the_recorded_middle": 1,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 46,
+   "distinct_mpc_lines_within_6_h": 53,
+   "distinct_mpc_lines_recorded": 1,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "M": {
+   "plates": 29,
+   "plates_with_a_match": 10,
+   "times_within_6_h": 40,
+   "within_5_min_of_the_corrected_middle": 18,
+   "within_5_min_of_the_recorded_middle": 4,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 18,
+   "distinct_mpc_lines_within_6_h": 40,
+   "distinct_mpc_lines_recorded": 4,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "N": {
+   "plates": 147,
+   "plates_with_a_match": 32,
+   "times_within_6_h": 71,
+   "within_5_min_of_the_corrected_middle": 47,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 2,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 34,
+   "distinct_mpc_lines_within_6_h": 40,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 1
+  },
+  "control Bruce 1920 to 1965": {
+   "plates": 4170,
+   "plates_with_a_match": 1855,
+   "times_within_6_h": 10174,
+   "within_5_min_of_the_corrected_middle": 9736,
+   "within_5_min_of_the_recorded_middle": 9736,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 5,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 5325,
+   "distinct_mpc_lines_within_6_h": 5513,
+   "distinct_mpc_lines_recorded": 5325,
+   "distinct_mpc_lines_at_shifts": 3
+  },
+  "control Walz 1920 to 1942": {
+   "plates": 2474,
+   "plates_with_a_match": 823,
+   "times_within_6_h": 2980,
+   "within_5_min_of_the_corrected_middle": 1237,
+   "within_5_min_of_the_recorded_middle": 1237,
+   "within_5_min_at_shifts_h": {
+    "-3": 5,
+    "+3": 3,
+    "-5": 0,
+    "+5": 0,
+    "-7": 2,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 18,
+    "+21": 6
+   },
+   "distinct_mpc_lines_within_5_min": 1237,
+   "distinct_mpc_lines_within_6_h": 1526,
+   "distinct_mpc_lines_recorded": 1237,
+   "distinct_mpc_lines_at_shifts": 34
+  },
+  "control Wolf 1891 to 1895": {
+   "plates": 409,
+   "plates_with_a_match": 49,
+   "times_within_6_h": 109,
+   "within_5_min_of_the_corrected_middle": 72,
+   "within_5_min_of_the_recorded_middle": 72,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 46,
+   "distinct_mpc_lines_within_6_h": 51,
+   "distinct_mpc_lines_recorded": 46,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "control Wolf, begun after midnight, same date in the catalogue": {
+   "plates": 178,
+   "plates_with_a_match": 15,
+   "times_within_6_h": 75,
+   "within_5_min_of_the_corrected_middle": 17,
+   "within_5_min_of_the_recorded_middle": 17,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 14,
+   "distinct_mpc_lines_within_6_h": 52,
+   "distinct_mpc_lines_recorded": 14,
+   "distinct_mpc_lines_at_shifts": 0
+  }
+ },
+ "census_all": {
+  "C": {
+   "plates": 54,
+   "plates_with_a_match": 11,
+   "times_within_6_h": 21,
+   "within_5_min_of_the_corrected_middle": 14,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 8,
+   "distinct_mpc_lines_within_6_h": 12,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "E": {
+   "plates": 521,
+   "plates_with_a_match": 149,
+   "times_within_6_h": 922,
+   "within_5_min_of_the_corrected_middle": 834,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 504,
+   "distinct_mpc_lines_within_6_h": 589,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "E Bruce, reported before by D. Hill": {
+   "plates": 418,
+   "plates_with_a_match": 119,
+   "times_within_6_h": 780,
+   "within_5_min_of_the_corrected_middle": 773,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 443,
+   "distinct_mpc_lines_within_6_h": 447,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "E other telescopes": {
+   "plates": 103,
+   "plates_with_a_match": 30,
+   "times_within_6_h": 142,
+   "within_5_min_of_the_corrected_middle": 61,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 61,
+   "distinct_mpc_lines_within_6_h": 142,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "F": {
+   "plates": 31,
+   "plates_with_a_match": 21,
+   "times_within_6_h": 104,
+   "within_5_min_of_the_corrected_middle": 93,
+   "within_5_min_of_the_recorded_middle": 1,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 48,
+   "distinct_mpc_lines_within_6_h": 56,
+   "distinct_mpc_lines_recorded": 1,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "M": {
+   "plates": 29,
+   "plates_with_a_match": 10,
+   "times_within_6_h": 41,
+   "within_5_min_of_the_corrected_middle": 19,
+   "within_5_min_of_the_recorded_middle": 4,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 19,
+   "distinct_mpc_lines_within_6_h": 41,
+   "distinct_mpc_lines_recorded": 4,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "N": {
+   "plates": 147,
+   "plates_with_a_match": 34,
+   "times_within_6_h": 73,
+   "within_5_min_of_the_corrected_middle": 49,
+   "within_5_min_of_the_recorded_middle": 0,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 2,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 35,
+   "distinct_mpc_lines_within_6_h": 41,
+   "distinct_mpc_lines_recorded": 0,
+   "distinct_mpc_lines_at_shifts": 1
+  },
+  "control Bruce 1920 to 1965": {
+   "plates": 4170,
+   "plates_with_a_match": 1874,
+   "times_within_6_h": 11364,
+   "within_5_min_of_the_corrected_middle": 10902,
+   "within_5_min_of_the_recorded_middle": 10902,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 5,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 5967,
+   "distinct_mpc_lines_within_6_h": 6169,
+   "distinct_mpc_lines_recorded": 5967,
+   "distinct_mpc_lines_at_shifts": 3
+  },
+  "control Walz 1920 to 1942": {
+   "plates": 2474,
+   "plates_with_a_match": 885,
+   "times_within_6_h": 3400,
+   "within_5_min_of_the_corrected_middle": 1423,
+   "within_5_min_of_the_recorded_middle": 1423,
+   "within_5_min_at_shifts_h": {
+    "-3": 5,
+    "+3": 3,
+    "-5": 0,
+    "+5": 0,
+    "-7": 2,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 18,
+    "+21": 7
+   },
+   "distinct_mpc_lines_within_5_min": 1423,
+   "distinct_mpc_lines_within_6_h": 1748,
+   "distinct_mpc_lines_recorded": 1423,
+   "distinct_mpc_lines_at_shifts": 35
+  },
+  "control Wolf 1891 to 1895": {
+   "plates": 409,
+   "plates_with_a_match": 54,
+   "times_within_6_h": 128,
+   "within_5_min_of_the_corrected_middle": 90,
+   "within_5_min_of_the_recorded_middle": 90,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 59,
+   "distinct_mpc_lines_within_6_h": 65,
+   "distinct_mpc_lines_recorded": 59,
+   "distinct_mpc_lines_at_shifts": 0
+  },
+  "control Wolf, begun after midnight, same date in the catalogue": {
+   "plates": 178,
+   "plates_with_a_match": 15,
+   "times_within_6_h": 77,
+   "within_5_min_of_the_corrected_middle": 17,
+   "within_5_min_of_the_recorded_middle": 17,
+   "within_5_min_at_shifts_h": {
+    "-3": 0,
+    "+3": 0,
+    "-5": 0,
+    "+5": 0,
+    "-7": 0,
+    "+7": 0,
+    "-17": 0,
+    "+17": 0,
+    "-19": 0,
+    "+19": 0,
+    "-21": 0,
+    "+21": 0
+   },
+   "distinct_mpc_lines_within_5_min": 14,
+   "distinct_mpc_lines_within_6_h": 53,
+   "distinct_mpc_lines_recorded": 14,
+   "distinct_mpc_lines_at_shifts": 0
+  }
+ },
+ "median_and_68_and_95_per_cent_of_the_difference_min": {
+  "E": [
+   -0.02,
+   0.21,
+   1.23
+  ],
+  "M": [
+   -0.45,
+   0.5,
+   0.99
+  ],
+  "N": [
+   -0.0,
+   0.01,
+   0.38
+  ],
+  "C": [
+   0.03,
+   0.08,
+   2.79
+  ],
+  "F": [
+   0.43,
+   0.64,
+   2.35
+  ],
+  "no fault": [
+   -0.03,
+   0.2,
+   0.62
+  ]
+ },
+ "clock_corrections": {
+  "rows": 387,
+  "plates": 387,
+  "by_telescope": {
+   "Wolf's double astrograph": 387
+  },
+  "smallest_and_largest_s": [
+   2,
+   246
+  ],
+  "dates": [
+   "1892-11-15",
+   "1998-09-10"
+  ],
+  "plates_with_published_positions": 66,
+  "median_distance_archive_min": 2.68,
+  "median_distance_catalogue_min": 0.22,
+  "catalogue_nearer": 53,
+  "of_60_s_and_more": [
+   43,
+   41
+  ]
+ },
+ "obscore": {
+  "rows": 19603,
+  "at_half_a_day": 19603,
+  "zero_length": 15121,
+  "end_before_start": 76,
+  "longer_than_zero": 4406,
+  "contain_intermediate_cs_ce_excl_unknown": 4374,
+  "contain_plate_index_final_interval_excl_unknown": 4344
+ },
+ "matches_listed": 1223,
+ "matches_fault_plate_pairs": 275,
+ "matches_distinct_mpc_lines": 734,
+ "plates_with_published_positions_at_their_time": 6021,
+ "filters": {
+  "rows_compared": 19591,
+  "plates_compared": 19579,
+  "plates_with_one_observer": 19254,
+  "of_these_with_a_wrong_filter_entry": 0,
+  "plates_with_several_observers": 325,
+  "names_cut": 272,
+  "names_cut_by_letter": {
+   "A": 46,
+   "B": 137,
+   "C": 42,
+   "D": 17,
+   "E": 18,
+   "F": 12
+  },
+  "names_intact": 53,
+  "names_intact_by_letter": {
+   "G": 53
+  },
+  "names_intact_with_a_wrong_filter_entry": 0,
+  "names_cut_with_both_columns_empty": 140,
+  "wrong_filter_entries": 132,
+  "explained_by_the_rule": 19579,
+  "name_in_place_of_the_filter": 23,
+  "emulsion_in_place_of_the_filter": 109,
+  "catalogue_names_a_filter": 92,
+  "catalogue_says_no_filter": 16,
+  "catalogue_has_no_entry": 24,
+  "by_letter": {
+   "A": 46,
+   "B": 15,
+   "C": 42,
+   "E": 18,
+   "F": 11
+  },
+  "first_and_last_date": [
+   "1963-10-15",
+   "1995-02-21"
+  ],
+  "filter_name_still_in_the_header": 95,
+  "headers_read": 325,
+  "header_fields_tested": [
+   "OBSERVER",
+   "EMULSION (non-Bruce only)",
+   "FILTER",
+   "COLOR",
+   "OBJECT",
+   "REMARKS"
+  ],
+  "header_fields_excluded": [
+   "INSTRUME (237 multi-observer headers disagree)",
+   "EMULSION on Bruce plates (137 headers set to fixed blue sensitive)"
+  ],
+  "headers_that_do_not_fit_the_rule": [],
+  "object_lost_or_replaced": 162,
+  "plates_whose_red_filter_is_missing_in_the_archive": 38,
+  "red_plates_that_the_archive_names": 198,
+  "with_a_wrong_time_too": [
+   "B9745b",
+   "C1068",
+   "C1678",
+   "C2143",
+   "C454",
+   "C459",
+   "C464",
+   "E162",
+   "E163",
+   "E179",
+   "E5911",
+   "E9"
+  ],
+  "wrong_time_or_filter": 579,
+  "test": {
+   "control, none, blue emulsion": {
+    "drawn": 3,
+    "answers": 3,
+    "uncertain": 0,
+    "no_answer": 0,
+    "replaced": 1,
+    "predicted": "B",
+    "as_predicted": 3,
+    "bands": {
+     "B": 3
+    },
+    "not_as_predicted": [],
+    "wavelength_from_to": [
+     0.449,
+     0.482
+    ],
+    "uncertain_plates": []
+   },
+   "control, none, panchromatic": {
+    "drawn": 5,
+    "answers": 4,
+    "uncertain": 0,
+    "no_answer": 1,
+    "replaced": 1,
+    "predicted": "V",
+    "as_predicted": 4,
+    "bands": {
+     "V": 4
+    },
+    "not_as_predicted": [],
+    "wavelength_from_to": [
+     0.515,
+     0.531
+    ],
+    "uncertain_plates": []
+   },
+   "control, red": {
+    "drawn": 5,
+    "answers": 5,
+    "uncertain": 0,
+    "no_answer": 0,
+    "replaced": 0,
+    "predicted": "R",
+    "as_predicted": 5,
+    "bands": {
+     "R": 5
+    },
+    "not_as_predicted": [],
+    "wavelength_from_to": [
+     0.654,
+     0.684
+    ],
+    "uncertain_plates": []
+   },
+   "control, ultraviolet": {
+    "drawn": 3,
+    "answers": 3,
+    "uncertain": 0,
+    "no_answer": 0,
+    "replaced": 1,
+    "predicted": "U",
+    "as_predicted": 3,
+    "bands": {
+     "U": 3
+    },
+    "not_as_predicted": [],
+    "wavelength_from_to": [
+     0.362,
+     0.369
+    ],
+    "uncertain_plates": []
+   },
+   "control, yellow, green emulsion": {
+    "drawn": 2,
+    "answers": 2,
+    "uncertain": 0,
+    "no_answer": 0,
+    "replaced": 0,
+    "predicted": "V",
+    "as_predicted": 2,
+    "bands": {
+     "V": 2
+    },
+    "not_as_predicted": [],
+    "wavelength_from_to": [
+     0.568,
+     0.579
+    ],
+    "uncertain_plates": []
+   },
+   "shifted, blue": {
+    "drawn": 5,
+    "answers": 1,
+    "uncertain": 0,
+    "no_answer": 4,
+    "replaced": 0,
+    "predicted": "B",
+    "as_predicted": 1,
+    "bands": {
+     "B": 1
+    },
+    "not_as_predicted": [],
+    "wavelength_from_to": [
+     0.487,
+     0.487
+    ],
+    "uncertain_plates": []
+   },
+   "shifted, red": {
+    "drawn": 16,
+    "answers": 9,
+    "uncertain": 0,
+    "no_answer": 7,
+    "replaced": 1,
+    "predicted": "R",
+    "as_predicted": 9,
+    "bands": {
+     "R": 9
+    },
+    "not_as_predicted": [],
+    "wavelength_from_to": [
+     0.64,
+     0.724
+    ],
+    "uncertain_plates": []
+   },
+   "shifted, ultraviolet": {
+    "drawn": 3,
+    "answers": 3,
+    "uncertain": 0,
+    "no_answer": 0,
+    "replaced": 0,
+    "predicted": "U",
+    "as_predicted": 3,
+    "bands": {
+     "U": 3
+    },
+    "not_as_predicted": [],
+    "wavelength_from_to": [
+     0.362,
+     0.372
+    ],
+    "uncertain_plates": []
+   },
+   "shifted, yellow, green emulsion": {
+    "drawn": 5,
+    "answers": 2,
+    "uncertain": 1,
+    "no_answer": 2,
+    "replaced": 0,
+    "predicted": "V",
+    "as_predicted": 2,
+    "bands": {
+     "V": 2
+    },
+    "not_as_predicted": [],
+    "wavelength_from_to": [
+     0.563,
+     0.581
+    ],
+    "uncertain_plates": [
+     "C387a 0.566"
+    ]
+   },
+   "Bruce plates of 15 October 1963": {
+    "drawn": 3,
+    "answers": 3,
+    "uncertain": 0,
+    "no_answer": 0,
+    "replaced": 0,
+    "predicted": "R",
+    "as_predicted": 3,
+    "bands": {
+     "B": 2,
+     "R": 1
+    },
+    "not_as_predicted": [],
+    "wavelength_from_to": [
+     0.453,
+     0.636
+    ],
+    "uncertain_plates": []
+   }
+  },
+  "decisive_answers": 12,
+  "decisive_as_the_catalogue": 12,
+  "F1_status": "underfilled: 9 red answers and 7 no-answers (vs 10 answers planned; 0 V answers; withdrawal threshold not met)",
+  "old_plates": {
+   "plates": 86,
+   "answers": 81,
+   "uncertain": 0,
+   "no_answer": 5,
+   "blue": 80,
+   "others": [
+    "G374 0.405"
+   ],
+   "wavelength_from_to": [
+    0.405,
+    0.459
+   ],
+   "uncertain_plates": []
+  }
+ },
+ "denominators": {
+  "flagged_union_total": 579,
+  "time_flagged_total": 459,
+  "filter_flagged_total": 132,
+  "time_only": 447,
+  "filter_only": 120,
+  "time_and_filter_overlap": 12,
+  "time_excl_run_level_only_N": 379,
+  "time_excl_all_non_mpc_N": 359,
+  "flagged_union_excl_run_level_only_N": 499,
+  "flagged_union_excl_all_non_mpc_N": 479,
+  "companion_v11_338_overlap_with_flagged_union": 326,
+  "net_new_flagged_beyond_companion_v11": 253,
+  "net_new_beyond_v11_companion": {
+   "total": 253,
+   "additional_time_ids": 133,
+   "additional_filter_only_ids": 120,
+   "overlapping_v11_338": 326
+  }
+ },
+ "plate_index_dispositions": {
+  "copied_clock_right_time_unknown": 13,
+  "flagged_filter_only": 120,
+  "flagged_time_and_filter": 12,
+  "flagged_time_only": 447,
+  "passed_agrees_with_mpc": 5788,
+  "passed_no_fault_seen": 12641,
+  "prior_bruce_E_Hill": 418,
+  "time_likely_only": 118,
+  "time_unsolved_or_open": 27,
+  "unresolved_impossible_time": 7
+ },
+ "plate_index_final_interval_confidence": {
+  "archived_retained_mpc_verified": 5794,
+  "archived_retained_no_fault_seen": 12748,
+  "likely_first_exposure_of_multinight_with_open_conflict": 2,
+  "likely_only": 134,
+  "likely_only_with_open_conflict": 4,
+  "mixed_component_final_interval_likely": 1,
+  "mixed_component_final_interval_likely_with_open_conflict": 1,
+  "null_copied_clock_unknown": 13,
+  "null_multi_night_F": 7,
+  "null_unsolved_or_open": 27,
+  "shown_first_exposure_of_multinight": 4,
+  "shown_plate_specific": 736,
+  "shown_plate_specific_with_open_conflict": 10,
+  "shown_run_level_N_plus_shown_S": 3,
+  "shown_run_level_support": 89,
+  "shown_run_level_support_with_open_conflict": 11,
+  "unresolved_failed_screen": 7
+ },
+ "likely_time_populations": {
+  "likely_shared_fault_ids": 43,
+  "likely_single_slip_ids": 101,
+  "overlap_both_shared_and_slip": [
+   "B8260a",
+   "B8261b"
+  ],
+  "distinct_ids_with_any_likely_time_evidence": 142,
+  "mixed_with_other_shown_time_component": [
+   "B8216b",
+   "G722"
+  ],
+  "plate_index_time_status_likely": 140,
+  "by_population_disposition": {
+   "flagged_filter_only": 7,
+   "prior_bruce_E_Hill": 15,
+   "time_likely_only": 118
+  }
+ }
+}

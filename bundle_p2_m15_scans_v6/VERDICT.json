@@ -1,0 +1,814 @@
+{
+ "target_caught": true,
+ "hunt": "misdated-historical-images",
+ "hunt_url": "https://skydex.org/hunts/misdated-historical-images",
+ "claim_type": "catalogue_and_scan_metadata_audit_batch",
+ "batch_count": 579,
+ "bundle_version": "bundle_p2_m15_scans_v6",
+ "machine_revision": 6,
+ "supersedes_bundle": "bundle_p2_m15_scans_v5",
+ "supersedes_manifest_sha256": "a61df281d76899141d538f3c723fac6df967c0e32171043f5153c7ef202c4166",
+ "title": "Heidelberg plates with a wrong recorded time or filter: six shared faults, scan tests and colour-proxy audit",
+ "proposed_tier": "A",
+ "proposed_evidence": "E2",
+ "category": "INFRA",
+ "certified": false,
+ "published": false,
+ "published_or_pushed": false,
+ "state": "sealed locally, awaiting independent Astra R5 verification",
+ "archive": "Heidelberg Digitized Astronomical Plates (HDAP), table lsw.plates, GAVO Data Center",
+ "plates_in_the_archive": 19591,
+ "denominators": {
+  "flagged_union_total": 579,
+  "time_flagged_total": 459,
+  "filter_flagged_total": 132,
+  "time_only": 447,
+  "filter_only": 120,
+  "time_and_filter_overlap": 12,
+  "time_excl_run_level_only_N": 379,
+  "time_excl_all_non_mpc_N": 359,
+  "flagged_union_excl_run_level_only_N": 499,
+  "flagged_union_excl_all_non_mpc_N": 479,
+  "companion_v11_338_overlap_with_flagged_union": 326,
+  "net_new_flagged_beyond_companion_v11": 253,
+  "net_new_beyond_v11_companion": {
+   "total": 253,
+   "additional_time_ids": 133,
+   "additional_filter_only_ids": 120,
+   "overlapping_v11_338": 326
+  }
+ },
+ "flagged_time_plates_outside_bruce_E": 459,
+ "of_these_shared_faults": 371,
+ "of_these_additional_single_slips": 88,
+ "flagged_filter_plates_group_O": 132,
+ "flagged_union_outside_bruce_E": 579,
+ "shared_faults": {
+  "E": {
+   "plates": 549,
+   "by_status": {
+    "likely": 20,
+    "shown": 529
+   }
+  },
+  "M": {
+   "plates": 30,
+   "by_status": {
+    "likely": 1,
+    "shown": 29
+   }
+  },
+  "N": {
+   "plates": 147,
+   "by_status": {
+    "likely": 10,
+    "shown": 34,
+    "shown, run-level support": 103
+   }
+  },
+  "C": {
+   "plates": 54,
+   "by_status": {
+    "likely": 11,
+    "shown": 41,
+    "shown, exposures of several nights": 2
+   }
+  },
+  "F": {
+   "plates": 51,
+   "by_status": {
+    "clock of another plate, right time not known": 13,
+    "likely": 1,
+    "shown": 30,
+    "shown, exposures of several nights, see the last catalogue": 7
+   }
+  }
+ },
+ "shared_fault_plates_excluded_prior_bruce_E_Hill": 419,
+ "of_the_shared_faults_right_time_in_r9476": 78,
+ "of_the_additional_single_slips_right_time_in_r9476": 26,
+ "only_in_r9489": 33,
+ "in_neither_gavo_svn_revision": 260,
+ "likely_time_populations": {
+  "likely_shared_fault_ids": 43,
+  "likely_single_slip_ids": 101,
+  "overlap_both_shared_and_slip": [
+   "B8260a",
+   "B8261b"
+  ],
+  "distinct_ids_with_any_likely_time_evidence": 142,
+  "mixed_with_other_shown_time_component": [
+   "B8216b",
+   "G722"
+  ],
+  "plate_index_time_status_likely": 140,
+  "by_population_disposition": {
+   "flagged_filter_only": 7,
+   "prior_bruce_E_Hill": 15,
+   "time_likely_only": 118
+  }
+ },
+ "plate_index_dispositions": {
+  "copied_clock_right_time_unknown": 13,
+  "flagged_filter_only": 120,
+  "flagged_time_and_filter": 12,
+  "flagged_time_only": 447,
+  "passed_agrees_with_mpc": 5788,
+  "passed_no_fault_seen": 12641,
+  "prior_bruce_E_Hill": 418,
+  "time_likely_only": 118,
+  "time_unsolved_or_open": 27,
+  "unresolved_impossible_time": 7
+ },
+ "plate_index_final_interval_confidence": {
+  "archived_retained_mpc_verified": 5794,
+  "archived_retained_no_fault_seen": 12748,
+  "likely_first_exposure_of_multinight_with_open_conflict": 2,
+  "likely_only": 134,
+  "likely_only_with_open_conflict": 4,
+  "mixed_component_final_interval_likely": 1,
+  "mixed_component_final_interval_likely_with_open_conflict": 1,
+  "null_copied_clock_unknown": 13,
+  "null_multi_night_F": 7,
+  "null_unsolved_or_open": 27,
+  "shown_first_exposure_of_multinight": 4,
+  "shown_plate_specific": 736,
+  "shown_plate_specific_with_open_conflict": 10,
+  "shown_run_level_N_plus_shown_S": 3,
+  "shown_run_level_support": 89,
+  "shown_run_level_support_with_open_conflict": 11,
+  "unresolved_failed_screen": 7
+ },
+ "obscore": {
+  "rows": 19603,
+  "at_half_a_day": 19603,
+  "zero_length": 15121,
+  "end_before_start": 76,
+  "longer_than_zero": 4406,
+  "contain_intermediate_cs_ce_excl_unknown": 4374,
+  "contain_plate_index_final_interval_excl_unknown": 4344
+ },
+ "prior_reports": [
+  {
+   "who": "Donal Hill",
+   "doi": "10.5281/zenodo.24090376",
+   "date": "2026-11-09",
+   "covers": "427 inverted Bruce plates (419 E + 8 open; B7651b adds an independent -1 d S slip here, so the exclusion baseline is Hill Bruce E diagnosis rather than disjoint IDs), 8 Group F logbook transcriptions (B1340a-B1347b), 6 overlapping record_pairs.csv epochs (11 F IDs), and catalogue midpoint procedure recovering 25 headline Bruce F values within 61 s (copied-row diagnosis is new here)"
+  },
+  {
+   "who": "Gautam Sharda",
+   "doi": "10.5281/zenodo.25699371",
+   "date": "2026-12-27",
+   "covers": "midnight-rollover repair on 7 pairs (14 plates) of Bruce E plates (0 in 579 union); B6132a/B6133b in broader 276-ID plan with zero applied shift"
+  },
+  {
+   "who": "Landessternwarte Heidelberg and GAVO",
+   "what": "plattenkatalog.csv SVN revisions r9476 (2026-10-30) and r9489 (2026-11-04)",
+   "covers": "right dates/clocks/mean JDs for part of timing faults and all 132 Group O filter entries, not applied in lsw.plates"
+  },
+  {
+   "who": "Same-project companion SkyDex entry (run_04/bundle_p2_v11)",
+   "doi": "10.5281/zenodo.25728686",
+   "skydex_url": "https://skydex.org/hdap-heidelberg-catalogue-timing-audit.md",
+   "skydex_pr": 4883,
+   "pr_created_utc": "2026-12-28T19:54:47Z",
+   "pr_merged_utc": "2026-12-28T19:56:34Z",
+   "merge_commit_sha": "831b6e53ff484212e4e474ae71cc0bd008b7b613",
+   "covers": "338 catalogue-only timing proposals outside Bruce E (326 overlap this bundle 579 union; 253 additional IDs here = 133 additional time IDs + 120 filter-only Group O IDs; 5 shown M IDs D4785, D4810, D4835, D4976, D4983 already appeared in v11 via single slips)"
+  }
+ ],
+ "overlap_with_bloom_2026": 0,
+ "overlap_with_external_skydex": 0,
+ "overlap_with_companion_skydex_v11": 326,
+ "additional_flagged_ids_beyond_companion_skydex_v11": 253,
+ "gate_checked_utc": "2026-12-29T00:12:28Z",
+ "orbit_test_primary": {
+  "plates": 269,
+  "different_positions": 184,
+  "given_to_seconds": 244,
+  "archived_coincides_with_1d_alternative": 37,
+  "misses_above_15_arcsec_excl_00587": 32,
+  "misses_above_15_arcsec_given_to_seconds": [
+   "B4974a",
+   "B4975b",
+   "G498",
+   "G499",
+   "G502",
+   "G503",
+   "G658",
+   "G659"
+  ],
+  "largest_miss_above_15_excl_00587_arcsec": 274.872,
+  "largest_miss_above_15_excl_00587_plate": "D3075",
+  "largest_miss_above_15_excl_00587_asteroid": "01047",
+  "largest_miss_above_15_excl_00587_recorded_arcsec": 646.603,
+  "nearer_at_the_corrected_than_at_the_recorded_middle": 269,
+  "nearest_of_the_four_times_is_the_corrected_one": 267,
+  "another_time_is_nearer": [
+   "B2167a",
+   "B2168b"
+  ],
+  "median_miss_corrected_arcsec": 2.7,
+  "largest_miss_corrected_arcsec": 3670.499,
+  "largest_miss_corrected_plate": "B2168b",
+  "median_miss_recorded_arcsec": 416.2,
+  "smallest_miss_recorded_arcsec": 22.2,
+  "times_from_orbits": 214,
+  "time_from_orbit_minus_corrected_median_min": -1.3,
+  "half_of_them_within_min": 3.0,
+  "farthest_min": 2262.6
+ },
+ "orbit_test_in_459_headline": {
+  "plates": 151,
+  "different_positions": 115,
+  "given_to_seconds": 129,
+  "archived_coincides_with_1d_alternative": 37,
+  "misses_above_15_arcsec_excl_00587": 29,
+  "misses_above_15_arcsec_given_to_seconds": [
+   "B4974a",
+   "B4975b",
+   "G498",
+   "G499",
+   "G502",
+   "G503",
+   "G658",
+   "G659"
+  ],
+  "largest_miss_above_15_excl_00587_arcsec": 274.872,
+  "largest_miss_above_15_excl_00587_plate": "D3075",
+  "largest_miss_above_15_excl_00587_asteroid": "01047",
+  "largest_miss_above_15_excl_00587_recorded_arcsec": 646.603,
+  "nearer_at_the_corrected_than_at_the_recorded_middle": 151,
+  "nearest_of_the_four_times_is_the_corrected_one": 149,
+  "another_time_is_nearer": [
+   "B2167a",
+   "B2168b"
+  ],
+  "median_miss_corrected_arcsec": 4.4,
+  "largest_miss_corrected_arcsec": 3670.499,
+  "largest_miss_corrected_plate": "B2168b",
+  "median_miss_recorded_arcsec": 543.6,
+  "smallest_miss_recorded_arcsec": 22.2,
+  "times_from_orbits": 99,
+  "time_from_orbit_minus_corrected_median_min": -2.6,
+  "half_of_them_within_min": 5.1,
+  "farthest_min": 2262.6
+ },
+ "orbit_test_in_outline_secondary": {
+  "plates": 269,
+  "different_positions": 185,
+  "given_to_seconds": 244,
+  "archived_coincides_with_1d_alternative": 37,
+  "misses_above_15_arcsec_excl_00587": 32,
+  "misses_above_15_arcsec_given_to_seconds": [
+   "B4974a",
+   "B4975b",
+   "G498",
+   "G499",
+   "G502",
+   "G503",
+   "G658",
+   "G659"
+  ],
+  "largest_miss_above_15_excl_00587_arcsec": 274.872,
+  "largest_miss_above_15_excl_00587_plate": "D3075",
+  "largest_miss_above_15_excl_00587_asteroid": "01047",
+  "largest_miss_above_15_excl_00587_recorded_arcsec": 646.603,
+  "nearer_at_the_corrected_than_at_the_recorded_middle": 269,
+  "nearest_of_the_four_times_is_the_corrected_one": 267,
+  "another_time_is_nearer": [
+   "B2167a",
+   "B2168b"
+  ],
+  "median_miss_corrected_arcsec": 2.7,
+  "largest_miss_corrected_arcsec": 3670.499,
+  "largest_miss_corrected_plate": "B2168b",
+  "median_miss_recorded_arcsec": 416.2,
+  "smallest_miss_recorded_arcsec": 22.2,
+  "times_from_orbits": 214,
+  "time_from_orbit_minus_corrected_median_min": -1.3,
+  "half_of_them_within_min": 3.0,
+  "farthest_min": 2262.6
+ },
+ "image_test": {
+  "C": {
+   "plates": 6,
+   "replaced": 0,
+   "reported": 3,
+   "reported_within_30_min_of_the_corrected_middle": 3,
+   "reported_within_30_min_of_the_recorded_middle": 0,
+   "one_score_above_6": 5,
+   "of_these_corrected_wins": 5,
+   "asteroids_seen_at_the_corrected_middle": 9,
+   "asteroids_seen_at_the_recorded_middle": 0
+  },
+  "E Bruce": {
+   "plates": 4,
+   "replaced": 1,
+   "reported": 2,
+   "reported_within_30_min_of_the_corrected_middle": 2,
+   "reported_within_30_min_of_the_recorded_middle": 0,
+   "one_score_above_6": 2,
+   "of_these_corrected_wins": 2,
+   "asteroids_seen_at_the_corrected_middle": 6,
+   "asteroids_seen_at_the_recorded_middle": 0
+  },
+  "E Walz": {
+   "plates": 8,
+   "replaced": 2,
+   "reported": 2,
+   "reported_within_30_min_of_the_corrected_middle": 2,
+   "reported_within_30_min_of_the_recorded_middle": 0,
+   "one_score_above_6": 2,
+   "of_these_corrected_wins": 2,
+   "asteroids_seen_at_the_corrected_middle": 9,
+   "asteroids_seen_at_the_recorded_middle": 1
+  },
+  "F": {
+   "plates": 6,
+   "replaced": 0,
+   "reported": 5,
+   "reported_within_30_min_of_the_corrected_middle": 4,
+   "reported_within_30_min_of_the_recorded_middle": 0,
+   "one_score_above_6": 4,
+   "of_these_corrected_wins": 4,
+   "asteroids_seen_at_the_corrected_middle": 11,
+   "asteroids_seen_at_the_recorded_middle": 0
+  },
+  "F time not known": {
+   "plates": 2,
+   "replaced": 3,
+   "reported": 0,
+   "reported_within_30_min_of_the_corrected_middle": 0,
+   "reported_within_30_min_of_the_recorded_middle": 0,
+   "one_score_above_6": 1,
+   "of_these_corrected_wins": 0,
+   "asteroids_seen_at_the_corrected_middle": 1,
+   "asteroids_seen_at_the_recorded_middle": 1
+  },
+  "M": {
+   "plates": 8,
+   "replaced": 0,
+   "reported": 1,
+   "reported_within_30_min_of_the_corrected_middle": 0,
+   "reported_within_30_min_of_the_recorded_middle": 0,
+   "one_score_above_6": 2,
+   "of_these_corrected_wins": 2,
+   "asteroids_seen_at_the_corrected_middle": 5,
+   "asteroids_seen_at_the_recorded_middle": 0
+  },
+  "N": {
+   "plates": 8,
+   "replaced": 0,
+   "reported": 3,
+   "reported_within_30_min_of_the_corrected_middle": 3,
+   "reported_within_30_min_of_the_recorded_middle": 0,
+   "one_score_above_6": 5,
+   "of_these_corrected_wins": 5,
+   "asteroids_seen_at_the_corrected_middle": 9,
+   "asteroids_seen_at_the_recorded_middle": 0
+  },
+  "S": {
+   "plates": 8,
+   "replaced": 0,
+   "reported": 2,
+   "reported_within_30_min_of_the_corrected_middle": 2,
+   "reported_within_30_min_of_the_recorded_middle": 0,
+   "one_score_above_6": 6,
+   "of_these_corrected_wins": 6,
+   "asteroids_seen_at_the_corrected_middle": 11,
+   "asteroids_seen_at_the_recorded_middle": 0
+  },
+  "control Bruce": {
+   "plates": 3,
+   "replaced": 1,
+   "reported": 0,
+   "reported_within_30_min_of_the_corrected_middle": 0,
+   "reported_within_30_min_of_the_recorded_middle": 0,
+   "one_score_above_6": 1,
+   "of_these_corrected_wins": 0,
+   "asteroids_seen_at_the_corrected_middle": 1,
+   "asteroids_seen_at_the_recorded_middle": 1
+  },
+  "control Bruce, asteroids measured": {
+   "plates": 3,
+   "replaced": 0,
+   "reported": 2,
+   "reported_within_30_min_of_the_corrected_middle": 2,
+   "reported_within_30_min_of_the_recorded_middle": 2,
+   "one_score_above_6": 3,
+   "of_these_corrected_wins": 0,
+   "asteroids_seen_at_the_corrected_middle": 7,
+   "asteroids_seen_at_the_recorded_middle": 7
+  },
+  "control Walz": {
+   "plates": 4,
+   "replaced": 3,
+   "reported": 0,
+   "reported_within_30_min_of_the_corrected_middle": 0,
+   "reported_within_30_min_of_the_recorded_middle": 0,
+   "one_score_above_6": 1,
+   "of_these_corrected_wins": 0,
+   "asteroids_seen_at_the_corrected_middle": 2,
+   "asteroids_seen_at_the_recorded_middle": 2
+  },
+  "control Walz, asteroids measured": {
+   "plates": 2,
+   "replaced": 2,
+   "reported": 1,
+   "reported_within_30_min_of_the_corrected_middle": 1,
+   "reported_within_30_min_of_the_recorded_middle": 1,
+   "one_score_above_6": 2,
+   "of_these_corrected_wins": 0,
+   "asteroids_seen_at_the_corrected_middle": 4,
+   "asteroids_seen_at_the_recorded_middle": 4
+  },
+  "control Wolf": {
+   "plates": 4,
+   "replaced": 0,
+   "reported": 0,
+   "reported_within_30_min_of_the_corrected_middle": 0,
+   "reported_within_30_min_of_the_recorded_middle": 0,
+   "one_score_above_6": 0,
+   "of_these_corrected_wins": 0,
+   "asteroids_seen_at_the_corrected_middle": 1,
+   "asteroids_seen_at_the_recorded_middle": 1
+  },
+  "control Wolf, asteroids measured": {
+   "plates": 3,
+   "replaced": 0,
+   "reported": 3,
+   "reported_within_30_min_of_the_corrected_middle": 3,
+   "reported_within_30_min_of_the_recorded_middle": 3,
+   "one_score_above_6": 3,
+   "of_these_corrected_wins": 0,
+   "asteroids_seen_at_the_corrected_middle": 12,
+   "asteroids_seen_at_the_recorded_middle": 12
+  },
+  "all plates with a fault": {
+   "plates": 48,
+   "replaced": 3,
+   "reported": 18,
+   "reported_within_30_min_of_the_corrected_middle": 16,
+   "reported_within_30_min_of_the_recorded_middle": 0,
+   "one_score_above_6": 26,
+   "of_these_corrected_wins": 26,
+   "asteroids_seen_at_the_corrected_middle": 60,
+   "asteroids_seen_at_the_recorded_middle": 1
+  },
+  "controls drawn from all plates": {
+   "plates": 11,
+   "replaced": 4,
+   "reported": 0,
+   "reported_within_30_min_of_the_corrected_middle": 0,
+   "reported_within_30_min_of_the_recorded_middle": 0,
+   "one_score_above_6": 2,
+   "of_these_corrected_wins": 0,
+   "asteroids_seen_at_the_corrected_middle": 4,
+   "asteroids_seen_at_the_recorded_middle": 4
+  },
+  "controls with measured asteroids": {
+   "plates": 8,
+   "replaced": 2,
+   "reported": 6,
+   "reported_within_30_min_of_the_corrected_middle": 6,
+   "reported_within_30_min_of_the_recorded_middle": 6,
+   "one_score_above_6": 8,
+   "of_these_corrected_wins": 0,
+   "asteroids_seen_at_the_corrected_middle": 23,
+   "asteroids_seen_at_the_recorded_middle": 23
+  },
+  "reported_time_is_neither": [
+   "B2168b",
+   "D4969"
+  ],
+  "minutes_between_reported_and_corrected_middle_faulty_only": {
+   "n": 16,
+   "median": 9.52,
+   "largest": 21.89
+  },
+  "minutes_between_reported_and_corrected_middle_enriched_controls": {
+   "n": 6,
+   "median": 2.5,
+   "largest": 4.59
+  },
+  "minutes_between_reported_and_corrected_middle_pooled_all_22": {
+   "n": 22,
+   "median": 4.52,
+   "largest": 21.89
+  },
+  "denominators": {
+   "faulty_solved": 48,
+   "faulty_with_clock_npz": 47,
+   "faulty_reported": 18,
+   "faulty_correct_of_reported": "16/18",
+   "faulty_correct_of_solved": "16/48",
+   "false_hits": [
+    "B2168b",
+    "D4969"
+   ],
+   "b8037b_boundary": "B8037b has a valid position fit (1926 stars) but no bright asteroid enters its field; no clock NPZ exists and it counts as a solved no-answer.",
+   "b1712a_1min_sensitivity": "Dense 1-min real-list scan shifts B1712a distant rival from 10.49 to 10.6033 (margin 11.0444; all 24 reported decisions unchanged)."
+  },
+  "in_459_headline": {
+   "scored": 43,
+   "reported": 16,
+   "correct": 14,
+   "direct_above_6": 24,
+   "direct_wins": 24,
+   "asteroids_corrected": 54,
+   "asteroids_recorded": 1
+  }
+ },
+ "star_motion_test": {
+  "plates_with_a_slip_of_more_than_four_years": 9,
+  "with_an_answer": 7,
+  "recorded_year_refuted": 7,
+  "corrected_year_fits": 7,
+  "control_plates_summary_only": 61,
+  "control_plates_fitting_recorded_year": 61,
+  "control_plates_refuted_against_recorded_year": 0,
+  "control_plates_refuted_from_30yr_offset_start": 1,
+  "controls_executable_refit": false,
+  "individual_control_values_authenticated_offline": false
+ },
+ "filter_fault": {
+  "cause": "comma-separated multi-observer names shifted emulsion, filter, colour and object columns in the pre-header table",
+  "rows_compared": 19591,
+  "plates_compared": 19579,
+  "plates_with_one_observer": 19254,
+  "of_these_with_a_wrong_filter_entry": 0,
+  "plates_with_several_observers": 325,
+  "names_cut": 272,
+  "names_cut_by_letter": {
+   "A": 46,
+   "B": 137,
+   "C": 42,
+   "D": 17,
+   "E": 18,
+   "F": 12
+  },
+  "names_intact": 53,
+  "names_intact_by_letter": {
+   "G": 53
+  },
+  "names_intact_with_a_wrong_filter_entry": 0,
+  "names_cut_with_both_columns_empty": 140,
+  "wrong_filter_entries": 132,
+  "explained_by_the_rule": 19579,
+  "name_in_place_of_the_filter": 23,
+  "emulsion_in_place_of_the_filter": 109,
+  "catalogue_names_a_filter": 92,
+  "catalogue_says_no_filter": 16,
+  "catalogue_has_no_entry": 24,
+  "by_letter": {
+   "A": 46,
+   "B": 15,
+   "C": 42,
+   "E": 18,
+   "F": 11
+  },
+  "first_and_last_date": [
+   "1963-10-15",
+   "1995-02-21"
+  ],
+  "filter_name_still_in_the_header": 95,
+  "headers_read": 325,
+  "header_fields_tested": [
+   "OBSERVER",
+   "EMULSION (non-Bruce only)",
+   "FILTER",
+   "COLOR",
+   "OBJECT",
+   "REMARKS"
+  ],
+  "header_fields_excluded": [
+   "INSTRUME (237 multi-observer headers disagree)",
+   "EMULSION on Bruce plates (137 headers set to fixed blue sensitive)"
+  ],
+  "headers_that_do_not_fit_the_rule": [],
+  "object_lost_or_replaced": 162,
+  "plates_whose_red_filter_is_missing_in_the_archive": 38,
+  "red_plates_that_the_archive_names": 198,
+  "with_a_wrong_time_too": [
+   "B9745b",
+   "C1068",
+   "C1678",
+   "C2143",
+   "C454",
+   "C459",
+   "C464",
+   "E162",
+   "E163",
+   "E179",
+   "E5911",
+   "E9"
+  ],
+  "wrong_time_or_filter": 579,
+  "decisive_answers": 12,
+  "decisive_as_the_catalogue": 12,
+  "F1_status": "underfilled: 9 red answers and 7 no-answers (vs 10 answers planned; 0 V answers; withdrawal threshold not met)"
+ },
+ "filter_check_done": true,
+ "filter_test_with_star_colours": {
+  "control, none, blue emulsion": {
+   "drawn": 3,
+   "answers": 3,
+   "uncertain": 0,
+   "no_answer": 0,
+   "replaced": 1,
+   "predicted": "B",
+   "as_predicted": 3,
+   "bands": {
+    "B": 3
+   },
+   "not_as_predicted": [],
+   "wavelength_from_to": [
+    0.449,
+    0.482
+   ],
+   "uncertain_plates": []
+  },
+  "control, none, panchromatic": {
+   "drawn": 5,
+   "answers": 4,
+   "uncertain": 0,
+   "no_answer": 1,
+   "replaced": 1,
+   "predicted": "V",
+   "as_predicted": 4,
+   "bands": {
+    "V": 4
+   },
+   "not_as_predicted": [],
+   "wavelength_from_to": [
+    0.515,
+    0.531
+   ],
+   "uncertain_plates": []
+  },
+  "control, red": {
+   "drawn": 5,
+   "answers": 5,
+   "uncertain": 0,
+   "no_answer": 0,
+   "replaced": 0,
+   "predicted": "R",
+   "as_predicted": 5,
+   "bands": {
+    "R": 5
+   },
+   "not_as_predicted": [],
+   "wavelength_from_to": [
+    0.654,
+    0.684
+   ],
+   "uncertain_plates": []
+  },
+  "control, ultraviolet": {
+   "drawn": 3,
+   "answers": 3,
+   "uncertain": 0,
+   "no_answer": 0,
+   "replaced": 1,
+   "predicted": "U",
+   "as_predicted": 3,
+   "bands": {
+    "U": 3
+   },
+   "not_as_predicted": [],
+   "wavelength_from_to": [
+    0.362,
+    0.369
+   ],
+   "uncertain_plates": []
+  },
+  "control, yellow, green emulsion": {
+   "drawn": 2,
+   "answers": 2,
+   "uncertain": 0,
+   "no_answer": 0,
+   "replaced": 0,
+   "predicted": "V",
+   "as_predicted": 2,
+   "bands": {
+    "V": 2
+   },
+   "not_as_predicted": [],
+   "wavelength_from_to": [
+    0.568,
+    0.579
+   ],
+   "uncertain_plates": []
+  },
+  "shifted, blue": {
+   "drawn": 5,
+   "answers": 1,
+   "uncertain": 0,
+   "no_answer": 4,
+   "replaced": 0,
+   "predicted": "B",
+   "as_predicted": 1,
+   "bands": {
+    "B": 1
+   },
+   "not_as_predicted": [],
+   "wavelength_from_to": [
+    0.487,
+    0.487
+   ],
+   "uncertain_plates": []
+  },
+  "shifted, red": {
+   "drawn": 16,
+   "answers": 9,
+   "uncertain": 0,
+   "no_answer": 7,
+   "replaced": 1,
+   "predicted": "R",
+   "as_predicted": 9,
+   "bands": {
+    "R": 9
+   },
+   "not_as_predicted": [],
+   "wavelength_from_to": [
+    0.64,
+    0.724
+   ],
+   "uncertain_plates": []
+  },
+  "shifted, ultraviolet": {
+   "drawn": 3,
+   "answers": 3,
+   "uncertain": 0,
+   "no_answer": 0,
+   "replaced": 0,
+   "predicted": "U",
+   "as_predicted": 3,
+   "bands": {
+    "U": 3
+   },
+   "not_as_predicted": [],
+   "wavelength_from_to": [
+    0.362,
+    0.372
+   ],
+   "uncertain_plates": []
+  },
+  "shifted, yellow, green emulsion": {
+   "drawn": 5,
+   "answers": 2,
+   "uncertain": 1,
+   "no_answer": 2,
+   "replaced": 0,
+   "predicted": "V",
+   "as_predicted": 2,
+   "bands": {
+    "V": 2
+   },
+   "not_as_predicted": [],
+   "wavelength_from_to": [
+    0.563,
+    0.581
+   ],
+   "uncertain_plates": [
+    "C387a 0.566"
+   ]
+  },
+  "Bruce plates of 15 October 1963": {
+   "drawn": 3,
+   "answers": 3,
+   "uncertain": 0,
+   "no_answer": 0,
+   "replaced": 0,
+   "predicted": "R",
+   "as_predicted": 3,
+   "bands": {
+    "B": 2,
+    "R": 1
+   },
+   "not_as_predicted": [],
+   "wavelength_from_to": [
+    0.453,
+    0.636
+   ],
+   "uncertain_plates": []
+  }
+ },
+ "colour_of_the_old_plates": {
+  "plates": 86,
+  "answers": 81,
+  "uncertain": 0,
+  "no_answer": 5,
+  "blue": 80,
+  "others": [
+   "G374 0.405"
+  ],
+  "wavelength_from_to": [
+   0.405,
+   0.459
+  ],
+  "uncertain_plates": []
+ },
+ "contact_or_submission": "none"
+}

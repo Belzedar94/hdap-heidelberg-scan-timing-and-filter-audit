@@ -1,0 +1,14 @@
+address,bytes,sha256,fetched_utc
+https://skydex.org/hunts.txt?id=misdated-historical-images,6461,e916ac5e6eca7bf9c68bb6888be2f309d2153f6259cdfd5b6a304087dcec3c4f,2026-12-29T00:12:27Z
+https://skydex.org/hunts/misdated-historical-images,126056,9eff7e34f58432876fe370d35c2fc4bdc549105b1be2162e132ed4e38e79d170,2026-12-29T00:12:28Z
+https://skydex.org/llms.txt,1063270,88b6e32e1ee9da0bdd5f9860c74caa0caef59619a158fef243e3f635221d452d,2026-12-29T00:12:28Z
+https://skydex.org/poss2-plate-dates-and-times.md,39599,8781a8301775ec8c1ba6d81f3dcdf5e34d68913d1e50372b6c4fa95a0c9a5c12,2026-12-28T21:26:04Z
+https://skydex.org/seven-plate-cameras-wrong-times.md,48959,46e52252fd0b86d7ec15bddfb4f26024ef56acfcdd4784bc2afcdb031700b1f6,2026-12-28T21:26:04Z
+https://skydex.org/poss1-blue-plate-timestamp-audit.md,5563,4cd4aa1c3709ec06ca824597ee380e8d9cf700d627378c189b1b9b79d9e251ce,2026-12-28T21:26:04Z
+https://skydex.org/harvard-plate-dates-and-times.md,7319,c0d463dc8a206759452fe60cac66296eb7aed65730e6c3b33d58576cc5bd92ca,2026-12-28T21:26:05Z
+https://skydex.org/harvard-fa-plate-times-1949-1954.md,6553,0e8f2ab706ece6995c83ee0e47c80ef6c51159008771f073e45644a873ec92d9,2026-12-28T21:26:05Z
+https://skydex.org/victoria-plate-spectra-dates-and-times.md,7305,9699a12380bc9c783b686a27029d48a413a5fa1b5231953841c52a2c2455ea9b,2026-12-28T21:26:05Z
+https://skydex.org/early-moon-photographs-wrong-dates.md,6089,a903e3bb8d67c6f6c5ccd258b837b4b2deb04def899d98184789a8a3c05d9809,2026-12-28T21:26:06Z
+https://skydex.org/tartu-juno-plate-1995-midpoint.md,5870,6daba053dce3dd30dbbf7e099d5702c72d960eda79591bbe21ed087cf9062972,2026-12-28T21:26:06Z
+https://skydex.org/hdap-heidelberg-catalogue-timing-audit.md,11420,c3d9897abd84e9dcb26b4f77af89fb5094bec58f5a8eb8156545612dafc690d4,2026-12-28T21:26:06Z
+https://skydex.org/applause-plate-archive-wrong-times.md,15756,116f6d17d5b7f8041d9593c3267781a4f83a9875c14d4ee648d2290be2eaba1e,2026-12-28T21:26:06Z
